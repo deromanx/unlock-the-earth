@@ -1,0 +1,83 @@
+[
+  {
+    "name": "富納富提環礁",
+    "name_en": "Funafuti Atoll",
+    "lat": -8.521,
+    "lon": 179.196,
+    "country": "吐瓦魯",
+    "region": "大洋洲",
+    "quote": "這個首都也就是主要的島嶼這個環礁叫做富納富提",
+    "context": "吐瓦魯首都所在環礁，本集採訪的主要場域",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Funafuti_airport_-_Fiji_Airways.jpg/330px-Funafuti_airport_-_Fiji_Airways.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "豐阿法萊島",
+    "name_en": "Fongafale Islet",
+    "lat": -8.517,
+    "lon": 179.201,
+    "country": "吐瓦魯",
+    "region": "大洋洲",
+    "quote": "那個好像叫豐阿法萊就是它的那個本島就是最多人住的那裡",
+    "context": "人口最集中的狹長主島，四天行程的核心地點"
+  },
+  {
+    "name": "吐瓦魯最窄點",
+    "name_en": "Narrowest Point of Fongafale",
+    "lat": -8.499,
+    "lon": 179.204,
+    "country": "吐瓦魯",
+    "region": "大洋洲",
+    "quote": "那你在那個點啊左邊就是潟湖右邊就是海",
+    "context": "主島北段陸地極窄處，來賓印象最深的地景"
+  },
+  {
+    "name": "富納富提國際機場",
+    "name_en": "Funafuti International Airport",
+    "lat": -8.525,
+    "lon": 179.196,
+    "country": "吐瓦魯",
+    "region": "大洋洲",
+    "quote": "平常的時候沒有飛機的時候就大家可能會在那邊打排球啊什麼",
+    "context": "跑道兼作居民休閒場地，汽車也能開上去"
+  },
+  {
+    "name": "開心友誼農場",
+    "name_en": "Taiwan Technical Mission Farm in Funafuti",
+    "lat": -8.522,
+    "lon": 179.197,
+    "country": "吐瓦魯",
+    "region": "大洋洲",
+    "quote": "從自己造土然後種出一片農場而且那個農場就叫開心農場",
+    "context": "臺灣技術團協助種植蔬果並定期舉辦市集"
+  },
+  {
+    "name": "富納富提填海造陸區",
+    "name_en": "Funafuti Land Reclamation Area",
+    "lat": -8.516,
+    "lon": 179.196,
+    "country": "吐瓦魯",
+    "region": "大洋洲",
+    "quote": "他們真的是填出了一個比預期還要大很多的一片地",
+    "context": "抽潟湖沙填地，以因應海平面上升"
+  },
+  {
+    "name": "前外長海中演說拍攝點與二戰砲臺",
+    "name_en": "Kofe Speech Filming Site and WWII Gun Emplacement",
+    "lat": -8.436,
+    "lon": 179.183,
+    "country": "吐瓦魯",
+    "region": "大洋洲",
+    "quote": "前外交部長然後站在這個水裡面",
+    "context": "氣候大會知名演說取景處，現場有美軍砲臺"
+  },
+  {
+    "name": "富納富提潟湖",
+    "name_en": "Funafuti Lagoon (Te Namo)",
+    "lat": -8.51,
+    "lon": 179.12,
+    "country": "吐瓦魯",
+    "region": "大洋洲",
+    "quote": "他是抽那個他們潟湖就是他們有一側是潟湖嘛",
+    "context": "填海取沙來源，也是往返離島的水域"
+  }
+]
