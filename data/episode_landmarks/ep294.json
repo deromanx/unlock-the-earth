@@ -1,0 +1,99 @@
+[
+  {
+    "name": "哈洛德百貨",
+    "name_en": "Harrods",
+    "lat": 51.4994,
+    "lon": -0.1633,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "我們公司有跟那個英國的一個有名的百貨公司叫 Harrods 合作",
+    "context": "來賓在此看到自己彩繪的地球儀陳列販售",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Harrods_%28London%29.jpg/330px-Harrods_%28London%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "日耳曼國家博物館",
+    "name_en": "Germanisches Nationalmuseum",
+    "lat": 49.4481,
+    "lon": 11.0757,
+    "country": "德國",
+    "region": "歐洲",
+    "quote": "現今最古老的那個地球儀它叫做那個地球蘋果",
+    "context": "現存古老地球儀「地球蘋果」的收藏地",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Germanisches_Nationalmuseum_Logo.svg/330px-Germanisches_Nationalmuseum_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "國家地理探索博物館",
+    "name_en": "National Geographic Museum of Exploration",
+    "lat": 38.9052,
+    "lon": -77.038,
+    "country": "美國",
+    "region": "美洲",
+    "quote": "他們最近在那個華盛頓有開一個新的博物館然後請我們公司客製",
+    "context": "委託公司製作直徑152公分的巨型地球儀"
+  },
+  {
+    "name": "加里寧格勒",
+    "name_en": "Kaliningrad",
+    "lat": 54.7104,
+    "lon": 20.4522,
+    "country": "俄羅斯",
+    "region": "歐洲",
+    "quote": "歐洲不是有一塊俄羅斯的飛地叫那個加里寧格勒嗎",
+    "context": "看地圖時發現的俄羅斯飛地與奇特海岸線",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kaliningrad_05-2017_img07_Fishery_Village.jpg/330px-Kaliningrad_05-2017_img07_Fishery_Village.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "庫爾斯沙嘴",
+    "name_en": "Curonian Spit",
+    "lat": 55.275,
+    "lon": 20.963,
+    "country": "立陶宛／俄羅斯",
+    "region": "歐洲",
+    "quote": "它有超級瘦長的那種有點像潟湖不是潟湖啦就是有點像是一個半島",
+    "context": "加里寧格勒海岸的細長沙洲地形",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mirties_sl%C4%97nis_nuo_Parnid%C5%BEio_kopos.JPG/330px-Mirties_sl%C4%97nis_nuo_Parnid%C5%BEio_kopos.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "維斯瓦沙嘴",
+    "name_en": "Vistula Spit",
+    "lat": 54.45,
+    "lon": 19.75,
+    "country": "波蘭／俄羅斯",
+    "region": "歐洲",
+    "quote": "而且它橫跨的距離超長的它從波羅的海國家連到波蘭",
+    "context": "加里寧格勒海岸延伸至波蘭的狹長沙洲",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Vistula_Lagoon.jpg/330px-Vistula_Lagoon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "勒內－勒維克島",
+    "name_en": "René-Levasseur Island",
+    "lat": 51.3833,
+    "lon": -68.7,
+    "country": "加拿大",
+    "region": "美洲",
+    "quote": "它就特別圓然後你就會想說到底這是怎麼做的然後就一個圓圓的那個小島在中間",
+    "context": "來賓描述的環湖圓形島嶼（依描述推定）",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Manicouagan-EO.JPG/330px-Manicouagan-EO.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "熊島",
+    "name_en": "Bear Island (Bjørnøya)",
+    "lat": 74.445,
+    "lon": 19.042,
+    "country": "挪威",
+    "region": "歐洲",
+    "quote": "有幾個島都會很常忽略一個叫是貝爾島就是熊島",
+    "context": "位置偏北易漏畫，是主管必查的小島",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Bjornoya_map.png/330px-Bjornoya_map.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "蘇凡納布機場",
+    "name_en": "Suvarnabhumi Airport",
+    "lat": 13.69,
+    "lon": 100.7501,
+    "country": "泰國",
+    "region": "亞洲",
+    "quote": "那個泰奶很好喝我推薦",
+    "context": "返臺轉機時推薦F區泰奶（機場依描述推定）"
+  }
+]
