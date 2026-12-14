@@ -1,0 +1,242 @@
+[
+  {
+    "name": "劍橋大學",
+    "name_en": "University of Cambridge",
+    "lat": 52.2043,
+    "lon": 0.1149,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "我是在劍橋大學念博士班",
+    "context": "本集核心，分享博士班與校園生活"
+  },
+  {
+    "name": "劍橋大學達爾文學院",
+    "name_en": "Darwin College, Cambridge",
+    "lat": 52.2009,
+    "lon": 0.1135,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "至於我當時是選 Darwin College",
+    "context": "來賓就讀的學院，談選擇原因與由來",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Darwin_College_-_geograph.org.uk_-_1333608.jpg/330px-Darwin_College_-_geograph.org.uk_-_1333608.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "康河",
+    "name_en": "River Cam",
+    "lat": 52.205,
+    "lon": 0.1145,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "一個是有沒有在河旁邊劍橋最有名的那個康河",
+    "context": "撐篙、划船賽與河上歌唱的場景",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Clare_Bridge_2003.jpg/330px-Clare_Bridge_2003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "劍橋大學評議會堂",
+    "name_en": "Senate House, Cambridge",
+    "lat": 52.2054,
+    "lon": 0.1175,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "在劍橋有一個白宮",
+    "context": "畢業典禮場地，詳述授證儀式",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Cambridge_University_Senate_House.jpg/330px-Cambridge_University_Senate_House.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "劍橋辯論社",
+    "name_en": "Cambridge Union",
+    "lat": 52.2087,
+    "lon": 0.1199,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "Cambridge Union 是一個劍橋的辯論社",
+    "context": "辯論形式、名人演講與會員制度",
+    "image": "https://upload.wikimedia.org/wikipedia/en/f/f1/Cambridge_Union_Society_Arms.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "老鷹酒吧",
+    "name_en": "The Eagle",
+    "lat": 52.2039,
+    "lon": 0.1182,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "他們是在劍橋一個非常有名的酒吧叫老鷹酒吧的 Eagle Bar",
+    "context": "DNA結構發表地與紀念牌故事",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/The_Eagle%2C_Bene%27t_Street_-_geograph.org.uk_-_797013.jpg/330px-The_Eagle%2C_Bene%27t_Street_-_geograph.org.uk_-_797013.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "劍橋大學基督學院",
+    "name_en": "Christ's College, Cambridge",
+    "lat": 52.2064,
+    "lon": 0.1224,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "Darwin 唸的是 Christ College 是基督學院",
+    "context": "達爾文與米爾頓的母校",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Christ%27s_College_First_Court%2C_Cambridge%2C_UK_-_Diliff.jpg/330px-Christ%27s_College_First_Court%2C_Cambridge%2C_UK_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "劍橋大學邱吉爾學院",
+    "name_en": "Churchill College, Cambridge",
+    "lat": 52.2129,
+    "lon": 0.1019,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "最有名的是一個叫 Churchill College",
+    "context": "鄰近理工科系，理工男生多",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Cmglee_Cambridge_Churchill_College_entrance.jpg/330px-Cmglee_Cambridge_Churchill_College_entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "劍橋大學國王學院",
+    "name_en": "King's College, Cambridge",
+    "lat": 52.2043,
+    "lon": 0.1166,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "還有像最有名的幾個學院國王學院三一學院聖約翰學院",
+    "context": "古老學院，合唱團參與河上歌唱"
+  },
+  {
+    "name": "劍橋大學三一學院",
+    "name_en": "Trinity College, Cambridge",
+    "lat": 52.207,
+    "lon": 0.1168,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "主要是兩個學院一個是 King's College 一個是 Trinity College",
+    "context": "古老學院，合唱團參與河上歌唱",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Trinity_College_-_Great_Court_02.jpg/330px-Trinity_College_-_Great_Court_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "劍橋大學格頓學院",
+    "name_en": "Girton College, Cambridge",
+    "lat": 52.2286,
+    "lon": 0.0838,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "劍橋有一個最遠的學院叫做 Girton",
+    "context": "距市中心最遠，影響畢業遊行",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Girton_College%2C_Cambridge%2C_England%2C_1890s.jpg/330px-Girton_College%2C_Cambridge%2C_England%2C_1890s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "劍橋市集廣場",
+    "name_en": "Cambridge Market Square",
+    "lat": 52.2052,
+    "lon": 0.119,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "那一塊現在就是現在劍橋的 market square",
+    "context": "學院與居民衝突後保留給村民之地"
+  },
+  {
+    "name": "劍橋計算歷史中心",
+    "name_en": "The Centre for Computing History",
+    "lat": 52.2036,
+    "lon": 0.1643,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "我非常推薦大家去的是一個叫 computer science museum",
+    "context": "推薦冷門景點，可玩古董電腦遊戲"
+  },
+  {
+    "name": "劍橋藝術學院",
+    "name_en": "Cambridge School of Art",
+    "lat": 52.2035,
+    "lon": 0.134,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "他當時是在劍橋的藝術學院當藝術的老師",
+    "context": "DNA雙螺旋繪圖者任教處"
+  },
+  {
+    "name": "牛津大學",
+    "name_en": "University of Oxford",
+    "lat": 51.7548,
+    "lon": -1.2544,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "牛津是比劍橋還早的一間大學",
+    "context": "劍橋起源與兩校划船競賽"
+  },
+  {
+    "name": "泰晤士河",
+    "name_en": "River Thames",
+    "lat": 51.475,
+    "lon": -0.23,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "那個就會搬到倫敦泰晤士河比賽",
+    "context": "劍橋與牛津年度划船賽場地"
+  },
+  {
+    "name": "莎士比亞環球劇場",
+    "name_en": "Shakespeare's Globe",
+    "lat": 51.5081,
+    "lon": -0.0972,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "像倫敦有一個很有名的叫 Shakespeare Globe",
+    "context": "仿照莎士比亞時代打造的劇場"
+  },
+  {
+    "name": "倫敦國王學院",
+    "name_en": "King's College London",
+    "lat": 51.5115,
+    "lon": -0.116,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "Rosalind Franklin 當時是在倫敦的 King's College London 做研究",
+    "context": "富蘭克林進行X光繞射研究之處"
+  },
+  {
+    "name": "坎特伯里座堂",
+    "name_en": "Canterbury Cathedral",
+    "lat": 51.2798,
+    "lon": 1.0828,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "英國一個最有名的教堂在 Canterbury 這個地方",
+    "context": "朝聖地與《坎特伯裡故事集》背景",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Canterbury_Cathedral_evening_%284902497028%29.jpg/330px-Canterbury_Cathedral_evening_%284902497028%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "倫敦衛生與熱帶醫學院",
+    "name_en": "London School of Hygiene & Tropical Medicine",
+    "lat": 51.5209,
+    "lon": -0.1307,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "所以像倫敦熱帶醫學這種或是英國有一個機構叫 MRC",
+    "context": "殖民歷史推動傳染病研究"
+  },
+  {
+    "name": "海德堡大學",
+    "name_en": "Heidelberg University",
+    "lat": 49.4106,
+    "lon": 8.7065,
+    "country": "德國",
+    "region": "歐洲",
+    "quote": "想到我的母校海德堡大學的焚書事件是學生為了挺納粹",
+    "context": "主持人母校，對比納粹時期焚書"
+  },
+  {
+    "name": "陽明大學（今陽明交通大學陽明校區）",
+    "name_en": "National Yang Ming Chiao Tung University (Yangming Campus)",
+    "lat": 25.1209,
+    "lon": 121.5146,
+    "country": "臺灣",
+    "region": "台灣",
+    "quote": "我是陽明生科系的大學四年",
+    "context": "來賓大學與碩士階段的跨領域訓練"
+  },
+  {
+    "name": "中央研究院",
+    "name_en": "Academia Sinica",
+    "lat": 25.0415,
+    "lon": 121.6145,
+    "country": "臺灣",
+    "region": "台灣",
+    "quote": "然後當完兵然後就去中研院就是做個研究助理",
+    "context": "來賓赴英前在資訊所任研究助理"
+  }
+]
