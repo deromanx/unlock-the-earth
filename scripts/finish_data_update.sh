@@ -7,6 +7,10 @@ set -u
 cd "$(dirname "$0")/.." || exit 1
 MSG="${1:-data: 更新地標資料}"
 
+# 先同步遠端（GitHub Actions 每天 RSS 更新會改 index.html 版本號、waveform.json），
+# 否則本機重算這些產生檔後 commit 時 rebase 會衝突（Ep.292，2026-11-24）
+git pull -q --rebase --autostash || { echo "ERROR: git pull 失敗，先手動處理"; exit 1; }
+
 echo "[收尾 1/6] Wikipedia 圖片（有快取）"
 python3 -u scripts/pipeline/03_fetch_wikipedia_images.py > /dev/null || echo "  WARNING: 圖片抓取部分失敗"
 echo "[收尾 2/6] 重建 landmarks_global.json"
