@@ -15,6 +15,7 @@ async function openShareCard(kind, id) {
   preview.closest('.share-stage').classList.add('loading');
 
   try {
+    await loadDetail();   // 圖卡要放金句
     const { canvas, title, link, filename } = await drawCard(kind, id);
     const blob = await new Promise((res, rej) => canvas.toBlob(b => b ? res(b) : rej(new Error('toBlob failed')), 'image/png'));
     if (lastCard?.url) URL.revokeObjectURL(lastCard.url);
@@ -169,7 +170,7 @@ async function paintEpisode(ctx, epNum) {
 
   return {
     title: `Ep.${ep.episode} ${ep.title}`,
-    link: `${SITE_URL}ep/${ep.episode}.html`,
+    link: `${SITE_URL}ep/${ep.episode}.html#globe`,
     filename: `unlock-earth-ep${ep.episode}.png`,
     cta: '轉動地球，跟著這集出發',
   };

@@ -85,7 +85,19 @@ if no_thumb:
 
 for n in main:
     if not (ROOT / f'ep/{n}.html').exists():
-        errors.append(f'缺少分享頁 ep/{n}.html（跑 scripts/build_ep_pages.py）')
+        errors.append(f'缺少分享頁 ep/{n}.html（跑 node scripts/build_site.js）')
+
+# 首頁用的核心／細節資料要和總表同一批產生，順序對不上會把金句配錯地標
+core = load('data/landmarks_core.json') or []
+detail = load('data/landmarks_detail.json') or []
+if not (len(core) == len(detail) == len(landmarks)
+        and all(c['name'] == lm['name'] and c['eps'] == [a['ep'] for a in lm['appearances']] and len(d) == len(c['eps']) + 1
+                for c, d, lm in zip(core, detail, landmarks))):
+    errors.append('landmarks_core／landmarks_detail 和 landmarks_global 對不上（跑 node scripts/build_site.js）')
+media = load('data/episode_media.json') or {}
+no_audio = sorted(n for n in main if str(n) not in media)
+if no_audio:
+    warnings.append(f'{len(no_audio)} 集沒有音檔網址，網站上不能直接播放：{no_audio[:10]}')
 
 html = (ROOT / 'index.html').read_text(encoding='utf-8')
 m = re.search(r'<meta name="data-version" content="([^"]*)">', html)
@@ -95,6 +107,10 @@ else:
     out = subprocess.run([sys.executable, str(ROOT / 'scripts/stamp_data_version.py'), '--check'], capture_output=True, text=True)
     if out.returncode != 0:
         errors.append(f'index.html 的資料版本號沒更新（跑 scripts/stamp_data_version.py）：{out.stdout.strip()}')
+
+for name in ['404.html', 'index.html', 'ep/index.html', 'css/page.css', 'css/globe.css']:
+    if (ROOT / name).stat().st_size < 500:
+        errors.append(f'{name} 幾乎是空的')
 
 for w in warnings:
     print('⚠️ ', w)

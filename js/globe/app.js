@@ -8,7 +8,9 @@ const {
 
 const PODCAST_COVER = 'https://d3mww1g1pfq2pt.cloudfront.net/Avatar/cjzryn64q34i607580oyblh1u/1616036848631.jpg';
 const SITE_URL = 'https://deromanx.github.io/unlock-the-earth/';
-const GLOBE_LIB = 'https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js';   // index.html 也有一行 preload，改版本要一起改
+// index.html 也有一行 preload，改版本時網址和 SRI 要一起改；第一個 CDN 連不上就換第二個（同一個檔，雜湊相同）
+const GLOBE_LIBS = ['https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js', 'https://unpkg.com/globe.gl@2.46.2/dist/globe.gl.min.js'];
+const GLOBE_SRI = 'sha384-1uolMBZ25k3zJcNwCLEv49+L+m2dZudqAzsoSAJfQTzDCSBxJzrMuZ2dkp/5JKiT';
 // 資料版本：scripts/stamp_data_version.py 依資料檔內容算出、寫進 index.html，資料一更新瀏覽器就不會拿到舊快取
 const DATA_V = '?v=' + (document.querySelector('meta[name="data-version"]')?.content || '1');
 const HOME_COUNTRY = '台灣';   // 主場集數遠超其他國，不參與刻度上限，填獨立的綠色（THEMES.*.home）
@@ -38,6 +40,10 @@ const ICONS = {
   download: svgIcon('<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>'),
 };
 
+// 靜態的集數清單，不需要 3D 也能看
+const FALLBACK_LINK = '<br><a href="ep/">先瀏覽所有集數 →</a>';
+// 只收得出中文國名的兩碼國碼：網址參數和本機資料都可能是任意字串，之後會放進 HTML
+const cleanCodes = list => new Set((Array.isArray(list) ? list : []).map(c => String(c).toUpperCase()).filter(c => Object.hasOwn(ZH_BY_A2, c)));
 const THEMES = {
   dark: {
     globe: '#0b1830', night: 'rgba(0,3,12,0.55)', lights: 0.95, atmosphere: '#6fb4ff',
@@ -96,7 +102,8 @@ const timeline = { on: false, playing: false, ms: 0, min: 0, max: 0, raf: 0, las
 const story = { on: false, ep: null, stops: [], i: 0, playing: true, timer: null };
 let visitedOn = false;
 let extractedEps = null;      // 已抽過地標的集數（data/extracted_eps.json）；沒抽過的顯示「地點整理中」
-let visited = new Set(JSON.parse(readStore('ute-visited') || '[]'));
+let visited = readVisited();
+let visitedShared = false;    // 正在看別人分享的足跡（?visited=）：只顯示，不覆蓋自己存的
 
 // ── 啟動 ──────────────────────────────────────────────
 init();
@@ -105,18 +112,18 @@ async function init() {
   document.querySelectorAll('[data-icon]').forEach(el => { el.innerHTML = ICONS[el.dataset.icon] || ''; });
   applyTheme(theme, false);
   if (!hasWebGL()) {
-    showFatal('你的瀏覽器不支援 3D 繪圖，請換用較新版本的 Chrome、Safari 或 Edge。');
+    showFatal(`你的瀏覽器不支援 3D 繪圖，請換用較新版本的 Chrome、Safari 或 Edge。${FALLBACK_LINK}`);
     return;
   }
 
   // 地球引擎（globe.gl，約 1.9MB）和資料同時下載；資料先到就先顯示標題和集數列表，不必等地球
-  const globeLib = loadScript(GLOBE_LIB);
+  const globeLib = loadScript(GLOBE_LIBS[0], GLOBE_SRI).catch(() => loadScript(GLOBE_LIBS[1], GLOBE_SRI));
   globeLib.catch(() => {});
   let episodes, geo, tagData, waveData;
   try {
     [episodes, landmarks, geo, extractedEps, tagData, episodeColors, waveData] = await Promise.all([
       fetchJson(`data/episodes.json${DATA_V}`),
-      fetchJson(`data/landmarks_global.json${DATA_V}`),
+      fetchJson(`data/landmarks_core.json${DATA_V}`),
       fetchJson(`data/countries.json${DATA_V}`),
       fetchJson(`data/extracted_eps.json${DATA_V}`).then(a => new Set(a)).catch(() => null),
       fetchJson(`data/episode_tags.json${DATA_V}`).catch(() => ({ tags: [], episodes: {} })),
@@ -125,11 +132,11 @@ async function init() {
     ]);
   } catch (e) {
     console.error('Failed to load data:', e);
-    showFatal('資料載入失敗，請重新整理。');
+    showFatal(`資料載入失敗，請重新整理。${FALLBACK_LINK}`);
     return;
   }
 
-  landmarks.forEach((lm, i) => { lm.id = i; });
+  landmarks.forEach((lm, i) => { lm.id = i; lm.appearances = lm.eps.map(ep => ({ ep })); });
   ix = buildIndex(episodes, landmarks);
   // 主題標籤：篩選用，也加進搜尋文字（搜「美食」找得到）
   tagList = tagData.tags;
@@ -161,9 +168,10 @@ async function init() {
   try {
     await globeLib;
   } catch (e) {
-    showFatal('地球載入失敗，請重新整理。');
+    showFatal(`地球載入失敗，請重新整理。${FALLBACK_LINK}`);
     return;
   }
+  loadDetail();
   initGlobe();
   bindEvents();
   refreshPoints();
@@ -175,6 +183,42 @@ async function init() {
 
   if (new URLSearchParams(location.search).get('visited')) loadVisitedFromUrl();
   handleDeepLink();
+}
+
+// 地標的金句、說明、圖片，以及各集音檔與時間軸：首頁用不到，地球引擎下載完才載入。
+// 使用者搶先點開面板時先顯示已有的內容，載好再補上
+let media = null;             // 集數 → { a: 音檔網址, c: [[秒, 標題], …] }
+let detailReady = null;
+function loadDetail() {
+  return detailReady ||= Promise.all([
+    fetchJson(`data/landmarks_detail.json${DATA_V}`),
+    fetchJson(`data/episode_media.json${DATA_V}`).catch(() => ({})),
+  ]).then(([detail, m]) => {
+    if (detail.length !== landmarks.length) throw new Error('landmarks_core 與 landmarks_detail 筆數不同');
+    detail.forEach(([image, ...apps], i) => {
+      const lm = landmarks[i];
+      if (image) lm.image = image;
+      lm.appearances.forEach((a, k) => { [a.quote, a.context] = apps[k] || []; });
+    });
+    media = m;
+    refreshOpenPanel();
+  }).catch(e => { console.error('Failed to load detail:', e); detailReady = null; });
+}
+
+function refreshOpenPanel() {
+  const top = detailStack.at(-1);
+  if (!top || !isDetailOpen() || story.on || visitedOn) return;
+  const body = document.getElementById('detail-body');
+  const y = body.scrollTop;
+  showEntry(top, { fly: false });
+  body.scrollTop = y;
+}
+
+function showEntry({ type, id }, opts) {
+  if (type === 'lm') showLandmark(landmarks[id], opts);
+  else if (type === 'ep') showEpisode(id, opts);
+  else if (type === 'country') showCountry(id, opts);
+  else if (type === 'visited') renderVisitedPanel();
 }
 
 function initGlobe() {
@@ -303,7 +347,7 @@ function updateDayNight() {
   if (!nightLightsImg) {
     nightLightsImg = new Image();
     nightLightsImg.onload = updateDayNight;
-    nightLightsImg.src = 'assets/earth-night.jpg';
+    nightLightsImg.src = `assets/earth-night-${IS_SMALL ? 1024 : 2048}.webp`;   // index.html 有 preload，檔名要一致
     return;
   }
   if (!nightLightsImg.complete || !nightLightsImg.naturalWidth) return;
@@ -816,6 +860,7 @@ function onCountryClick(f) {
   if (story.on) return;
   if (visitedOn) {
     if (!f.a2) return;
+    if (visitedShared) return toast('這是別人分享的足跡，結束後就能標記自己的');
     visited.has(f.a2) ? visited.delete(f.a2) : visited.add(f.a2);
     saveVisited();
     refreshHex();
@@ -849,13 +894,13 @@ function openDetail(html, entry) {
   stopAutoRotate();
 }
 
-function closeDetail() {
+function closeDetail({ keepUrl = false } = {}) {
   cancelLanding();
   if (!story.on) applyEpisodeAccent(null);
   document.getElementById('detail').classList.remove('open');
   document.body.classList.remove('has-detail');
   detailStack = [];
-  pushUrl(null);
+  if (!keepUrl) pushUrl(null);
   scheduleIdleRotate();
 }
 
@@ -863,10 +908,7 @@ function goBack() {
   detailStack.pop();
   const prev = detailStack.pop();
   if (!prev) return closeDetail();
-  if (prev.type === 'lm') showLandmark(landmarks[prev.id]);
-  else if (prev.type === 'ep') showEpisode(prev.id);
-  else if (prev.type === 'country') showCountry(prev.id);
-  else if (prev.type === 'visited') renderVisitedPanel();
+  showEntry(prev);
 }
 
 function epCover(ep) {
@@ -934,7 +976,7 @@ function showLandmark(lm, { fly = true } = {}) {
   if (co.length) setArcPairs(co.slice(0, 40).map(o => ({ from: lm, to: o, stroke: 0.22 })));
   else setArcs([lm]);
   setLabels([lm]);
-  pushUrl(lm.epNums[0] ? `ep=${lm.epNums[0]}` : null);
+  pushUrl(`lm=${encodeURIComponent(lm.name)}`);
   if (fly && lm.image && !REDUCED_MOTION && perfLevel < 2) landOn(lm);
   else if (fly) {
     const v = globe.pointOfView();
@@ -979,7 +1021,8 @@ function showEpisode(epNum, { fly = true } = {}) {
       <h2 class="d-title">${escHtml(ep.title)}</h2>
       <div class="d-actions">
         ${lms.length ? `<button class="btn btn-primary" data-act="story" data-ep="${epNum}">▶ 開始導覽 ${lms.length} 站</button>` : ''}
-        ${ep.link ? `<a class="btn btn-ghost" href="${escHtml(ep.link)}" target="_blank" rel="noopener">收聽 ↗</a>` : ''}
+        ${!media || media[epNum] ? `<button class="btn btn-ghost" data-act="play" data-ep="${epNum}">${playLabel(epNum)}</button>` : ''}
+        ${ep.link ? `<a class="btn btn-ghost" href="${escHtml(ep.link)}" target="_blank" rel="noopener">Firstory ↗</a>` : ''}
         <button class="btn btn-ghost btn-icon-only" data-act="share" data-ep="${epNum}" title="複製這集的連結" aria-label="複製這集的連結">${ICONS.link}</button>
         <button class="btn btn-ghost btn-icon-only" data-act="card" data-kind="episode" data-id="${epNum}" title="產生分享圖卡" aria-label="產生分享圖卡">${ICONS.image}</button>
       </div>
@@ -987,6 +1030,7 @@ function showEpisode(epNum, { fly = true } = {}) {
         `<button class="chip chip-tag" data-act="tag" data-tag="${escHtml(t)}"># ${escHtml(t)}</button>`).join('')}</div>` : ''}
       ${countries.length ? `<div class="chip-row">${countries.map(l =>
         `<button class="chip" data-act="country" data-c="${escHtml(l.countryKey)}">${flag(l.a2)} ${escHtml(l.countryKey)}</button>`).join('')}</div>` : ''}
+      ${chaptersHtml(epNum)}
       ${lms.length ? `<h3 class="d-section">這集去了 ${lms.length} 個地方</h3><div class="lm-list">${lmHtml}</div>`
         : isPending(epNum) ? `<p class="d-empty">這集的地點還在整理中，過幾天就會出現在地球上，先收聽吧！</p>`
         : `<p class="d-empty">這集沒有標記地點，直接收聽吧！</p>`}
@@ -1072,7 +1116,10 @@ function onDetailClick(e) {
   else if (act === 'country') showCountry(t.dataset.c);
   else if (act === 'story') startStory(Number(t.dataset.ep));
   else if (act === 'tag') { setTagFilter(t.dataset.tag); openDrawer(); }
-  else if (act === 'share') copyText(`${SITE_URL}ep/${t.dataset.ep}.html`, '已複製這集的連結 ✓');
+  else if (act === 'play') togglePlay(Number(t.dataset.ep));
+  else if (act === 'seek') playEpisode(Number(t.dataset.ep), Number(t.dataset.t));
+  else if (act === 'v-save') saveSharedVisited();
+  else if (act === 'share') copyText(`${SITE_URL}ep/${t.dataset.ep}.html#globe`, '已複製這集的連結 ✓');
   else if (act === 'card') openShareCard(t.dataset.kind, t.dataset.kind === 'episode' ? Number(t.dataset.id) : t.dataset.id);
   else if (act === 'visit') {
     const a2 = t.dataset.a2;
@@ -1095,12 +1142,14 @@ function onDetailClick(e) {
 function openDrawer() {
   document.getElementById('drawer').classList.add('open');
   document.body.classList.add('has-drawer');
+  document.getElementById('btn-episodes').setAttribute('aria-expanded', 'true');
   setIntro(false);
   if (IS_SMALL) document.getElementById('detail').classList.remove('open');
 }
 function closeDrawer() {
   document.getElementById('drawer').classList.remove('open');
   document.body.classList.remove('has-drawer');
+  document.getElementById('btn-episodes').setAttribute('aria-expanded', 'false');
 }
 
 function renderFilters() {
@@ -1116,17 +1165,43 @@ function renderFilters() {
   const yp = document.getElementById('year-pills');
   yp.innerHTML = [`<button class="pill active" data-year="">所有年份</button>`,
     ...years.map(y => `<button class="pill" data-year="${y}">${y}</button>`)].join('');
+  document.querySelectorAll('.pill').forEach(p => p.setAttribute('aria-pressed', p.classList.contains('active')));
+}
+
+function setActivePill(rowId, isActive) {
+  document.querySelectorAll(`#${rowId} .pill`).forEach(p => {
+    const on = isActive(p);
+    p.classList.toggle('active', on);
+    p.setAttribute('aria-pressed', on);
+  });
+}
+
+// 搜尋字直接對到的國家與地標，列在集數上面，點了就飛過去
+function searchHits(query) {
+  const q = query.trim().toLowerCase();
+  if (!q) return '';
+  const rank = s => { const i = (s || '').toLowerCase().indexOf(q); return i < 0 ? 9 : i ? 1 : 0; };
+  const alias = window.UTE.countryKey(query.trim());
+  const cs = [...ix.countries.values()].map(c => ({ c, r: c.key === alias ? 0 : rank(c.key) })).filter(x => x.r < 9)
+    .sort((a, b) => a.r - b.r || b.c.eps.size - a.c.eps.size).slice(0, 3);
+  const lms = landmarks.map(lm => ({ lm, r: Math.min(rank(lm.name), rank(lm.name_en)) })).filter(x => x.r < 9)
+    .sort((a, b) => a.r - b.r || b.lm.epNums.length - a.lm.epNums.length).slice(0, 6);
+  if (!cs.length && !lms.length) return '';
+  return `<div class="search-hits">${cs.map(({ c }) =>
+    `<button class="chip" data-act="country" data-c="${escHtml(c.key)}">${flag(c.a2)} ${escHtml(c.key)} <small>${c.eps.size} 集</small></button>`).join('')}${lms.map(({ lm }) =>
+    `<button class="chip chip-quiet" data-act="lm" data-lm="${lm.id}">${escHtml(lm.name)}</button>`).join('')}</div>`;
 }
 
 function renderEpList() {
   const eps = filterEpisodes(ix, filters);
   document.getElementById('ep-count').textContent = eps.length;
   const list = document.getElementById('ep-list');
+  const hits = searchHits(filters.query);
   if (!eps.length) {
-    list.innerHTML = '<p class="d-empty">找不到符合的集數</p>';
+    list.innerHTML = `${hits}<p class="d-empty">找不到符合的集數</p>`;
     return;
   }
-  list.innerHTML = eps.map(ep => {
+  list.innerHTML = hits + eps.map(ep => {
     const lms = ix.lmByEp.get(ep.episode) || [];
     const flags = [...new Set(lms.map(l => l.a2).filter(Boolean))];
     const isNew = Date.now() - Date.parse(ep.pubDate) < 30 * 864e5;
@@ -1145,7 +1220,7 @@ function renderEpList() {
 
 function setTagFilter(tag) {
   filters.tag = tag;
-  document.querySelectorAll('#tag-pills .pill').forEach(x => x.classList.toggle('active', (x.dataset.tag || null) === tag));
+  setActivePill('tag-pills', x => (x.dataset.tag || null) === tag);
   renderEpList();
   refreshPoints();
 }
@@ -1155,6 +1230,7 @@ function isPending(epNum) {
 }
 
 function onEpListClick(e) {
+  if (e.target.closest('[data-act]')) return onDetailClick(e);
   const card = e.target.closest('.ep-card');
   if (card) showEpisode(Number(card.dataset.ep));
 }
@@ -1217,7 +1293,7 @@ function countUpHero() {
     'hs-cty': [...ix.countries.values()].filter(c => c.a2).length,
   };
   const t0 = performance.now();
-  const dur = 1600;
+  const dur = REDUCED_MOTION ? 1 : 1600;
   (function step(now) {
     const p = Math.min(1, (now - t0) / dur);
     const e = 1 - (1 - p) ** 3;
@@ -1237,7 +1313,7 @@ function randomTrip() {
   const ep = pool[Math.floor(Math.random() * pool.length)];
   if (!ep) return;
 
-  closeDetail();
+  closeDetail({ keepUrl: true });   // 馬上會換成新的一集，不多留一筆瀏覽紀錄
   clearFocus();
   setIntro(false);
   const veil = document.getElementById('spin-veil');
@@ -1287,7 +1363,9 @@ async function startStory(epNum) {
   Object.assign(story, { on: true, ep, stops, i: -1, playing: true });
   document.body.classList.add('story-mode');
   document.getElementById('detail').classList.remove('open');
-  document.getElementById('story-listen').href = ep.link || '#';
+  const listen = document.getElementById('story-listen');
+  listen.dataset.ep = epNum;
+  listen.textContent = playLabel(epNum);
   document.getElementById('story-progress').innerHTML =
     stops.map((_, i) => `<button class="sp-dot" data-i="${i}" aria-label="第 ${i + 1} 站"></button>`).join('');
   setFocus({ lms: (ix.lmByEp.get(epNum) || []) });
@@ -1544,17 +1622,33 @@ function countLE(sorted, t) {   // sorted 中 <= t 的個數
 }
 
 // ── 我的足跡 ──────────────────────────────────────────
+function readVisited() {
+  try { return cleanCodes(JSON.parse(readStore('ute-visited') || '[]')); } catch (e) { return new Set(); }
+}
+
 function saveVisited() {
-  writeStore('ute-visited', JSON.stringify([...visited]));
+  if (!visitedShared) writeStore('ute-visited', JSON.stringify([...visited]));
   document.getElementById('btn-visited').dataset.count = visited.size || '';
 }
 
 function loadVisitedFromUrl() {
   const v = new URLSearchParams(location.search).get('visited');
-  visited = new Set(v.split(',').filter(Boolean));
-  saveVisited();
+  const shared = cleanCodes(v.split(','));
+  if (!shared.size) return;
+  visitedShared = [...shared].sort().join() !== [...visited].sort().join();   // 打開自己的連結就當作自己的
+  visited = shared;
   enterVisited();
   showVisitedOverlay();
+}
+
+// 把分享連結的足跡併進自己的（換手機時用自己的連結搬資料也走這裡）
+function saveSharedVisited() {
+  visited = new Set([...readVisited(), ...visited]);
+  visitedShared = false;
+  saveVisited();
+  refreshHex();
+  renderVisitedPanel();
+  toast('已加進我的足跡 ✓');
 }
 
 function enterVisited() {
@@ -1575,6 +1669,7 @@ function enterVisited() {
 function exitVisited() {
   if (!visitedOn) return;
   visitedOn = false;
+  if (visitedShared) { visitedShared = false; visited = readVisited(); saveVisited(); }
   document.body.classList.remove('visited-mode');
   document.getElementById('btn-visited').classList.remove('active');
   closeModal('visited-overlay');
@@ -1598,19 +1693,20 @@ function renderVisitedPanel() {
   openDetail(`
     <div class="d-hero d-hero-visited"><span>✈️</span></div>
     <div class="d-body">
-      <div class="d-kicker">我的足跡</div>
-      <h2 class="d-title">你解鎖了 ${pct}% 的地球</h2>
+      <div class="d-kicker">${visitedShared ? '朋友分享的足跡' : '我的足跡'}</div>
+      <h2 class="d-title">${visitedShared ? '這位旅人' : '你'}解鎖了 ${pct}% 的地球</h2>
       <div class="progress"><i style="width:${pct}%"></i></div>
       <p class="d-sub">${n} / ${TOTAL_COUNTRIES} 個國家${listened.length ? ` · 其中 ${listened.length} 國節目也去過` : ''}</p>
-      <p class="hint-box">在地球上點國家來標記，金色就是去過的地方</p>
-      ${n ? `<button class="btn btn-primary btn-block" data-act="v-result">查看我的旅人稱號 &amp; 分享 →</button>` : ''}
-      ${list.length ? `<h3 class="d-section">我的護照</h3>
+      <p class="hint-box">${visitedShared ? '金色是這位旅人去過的地方，你自己的紀錄不會被改動' : '在地球上點國家來標記，金色就是去過的地方'}</p>
+      ${visitedShared ? `<button class="btn btn-primary btn-block" data-act="v-save">全部加進我的足跡</button>` : ''}
+      ${n && !visitedShared ? `<button class="btn btn-primary btn-block" data-act="v-result">查看我的旅人稱號 &amp; 分享 →</button>` : ''}
+      ${list.length ? `<h3 class="d-section">${visitedShared ? '護照' : '我的護照'}</h3>
         <div class="stamp-grid">${list.map(c => `
           <button class="stamp-cell" data-act="v-country" data-a2="${c.a2}" title="${escHtml(c.zh)}${c.epCount ? ` · 節目去過 ${c.epCount} 集` : ' · 節目還沒去過'}">
             ${stampSvg(countryStampInfo(c.a2), { faded: !c.epCount })}
           </button>`).join('')}</div>
         <p class="d-more">章上的日期是節目第一次去那裡的那一集；灰色的章是節目還沒去過的國家</p>` : ''}
-      <button class="btn btn-ghost btn-block" data-close-visited>結束標記</button>
+      <button class="btn btn-ghost btn-block" data-close-visited>${visitedShared ? '回到我的地球' : '結束標記'}</button>
     </div>`, { type: 'visited', id: 'visited', label: '我的足跡' });
   document.querySelector('[data-close-visited]')?.addEventListener('click', exitVisited);
 }
@@ -1634,7 +1730,7 @@ function showVisitedOverlay() {
   const p = document.getElementById('v-pct');
   p.textContent = `${pct}%`;
   p.style.color = tier.color;
-  document.getElementById('v-count').textContent = `你去過 ${n} 個國家 / ${TOTAL_COUNTRIES} 個`;
+  document.getElementById('v-count').textContent = `${visitedShared ? '這位旅人' : '你'}去過 ${n} 個國家 / ${TOTAL_COUNTRIES} 個`;
   document.getElementById('v-chips').innerHTML = visitedDetails().map(c =>
     `<span class="v-stamp">${stampSvg(countryStampInfo(c.a2), { faded: !c.epCount })}</span>`).join('');
   openModal('visited-overlay');
@@ -1695,13 +1791,33 @@ function renderStats() {
 }
 
 // ── Modal ─────────────────────────────────────────────
-function openModal(id) { document.getElementById(id).classList.add('open'); }
-function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+// 開著對話框時，後面的介面設成 inert：Tab 鍵和螢幕閱讀器不會跑到背景；關掉後焦點回到原本的按鈕
+const openModals = [];   // [{ id, from }]，後開的在上面
+function openModal(id) {
+  if (!openModals.some(m => m.id === id)) openModals.push({ id, from: document.activeElement });
+  document.getElementById(id).classList.add('open');
+  syncInert();
+  document.querySelector(`#${id} .modal-card`).focus({ preventScroll: true });
+}
+function closeModal(id) {
+  const i = openModals.findIndex(m => m.id === id);
+  document.getElementById(id).classList.remove('open');
+  if (i < 0) return;
+  const [{ from }] = openModals.splice(i, 1);
+  syncInert();
+  if (from?.isConnected) from.focus({ preventScroll: true });
+}
+function syncInert() {
+  const top = openModals.at(-1)?.id;
+  for (const el of document.querySelectorAll('#globe, #topbar, #hero, #drawer, #detail, #story, #timeline, #player, .modal'))
+    el.inert = !!top && el.id !== top;
+}
 
 // ── 主題 ──────────────────────────────────────────────
 function applyTheme(t, persist = true) {
   theme = t;
   document.documentElement.dataset.theme = t;
+  if (t === 'vintage') loadSerif();
   const meta = THEME_META[t];
   document.getElementById('theme-ico').innerHTML = ICONS[meta.icon];
   document.getElementById('btn-theme').title = `目前：${meta.label}（點一下切換深色／淺色／探險地圖）`;
@@ -1714,22 +1830,60 @@ function applyTheme(t, persist = true) {
 }
 
 // ── 網址 ──────────────────────────────────────────────
+// 每打開一集／地標／國家留一筆瀏覽紀錄，手機的返回手勢會回到上一個畫面，不會直接離開網站
+let routing = false;          // 正在依網址還原畫面，這時不再寫網址
 function pushUrl(query) {
-  history.replaceState(null, '', query ? `?${query}` : location.pathname);
+  if (routing) return;
+  const url = new URL(query ? `?${query}` : location.pathname, location.href);
+  if (url.pathname + url.search !== location.pathname + location.search) history.pushState(null, '', url);
 }
 
-function handleDeepLink() {
+function readRoute() {
   const p = new URLSearchParams(location.search);
   const ep = Number(p.get('ep'));
-  const country = p.get('country');
-  if (ep && ix.epMeta.has(ep)) setTimeout(() => showEpisode(ep), 600);
-  else if (country && ix.countries.has(country)) setTimeout(() => showCountry(country), 600);
+  const country = window.UTE.countryKey(p.get('country'));
+  const lm = p.get('lm') && landmarks.find(l => l.name === p.get('lm'));
+  if (ep && ix.epMeta.has(ep)) return { type: 'ep', id: ep };
+  if (country && ix.countries.has(country)) return { type: 'country', id: country };
+  if (lm) return { type: 'lm', id: lm.id };
+  return null;
+}
+
+async function handleDeepLink() {
+  const entry = readRoute();
+  if (!entry) return;
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  await Promise.all([wait(600), Promise.race([loadDetail(), wait(2500)])]);   // 等金句和圖片，網路慢就先開
+  if (!isDetailOpen() && !story.on && !timeline.on && !visitedOn) showEntry(entry);
+}
+
+function onPopState() {
+  routing = true;
+  try {
+    [...openModals].forEach(m => closeModal(m.id));
+    stopStory();
+    if (timeline.on) exitTimeline();
+    if (visitedOn) exitVisited();
+    detailStack = [];
+    const entry = readRoute();
+    if (entry) showEntry(entry);
+    else { closeDetail(); clearFocus(); }
+  } finally { routing = false; }
+}
+
+function stopStory() {
+  if (!story.on) return;
+  clearTimeout(story.timer);
+  story.on = false;
+  document.body.classList.remove('story-mode');
 }
 
 // ── 事件 ──────────────────────────────────────────────
 function bindEvents() {
   const $ = id => document.getElementById(id);
 
+  addEventListener('popstate', onPopState);
+  bindPlayer();
   $('brand').addEventListener('click', resetHome);
   $('btn-random').addEventListener('click', randomTrip);
   $('hero-random').addEventListener('click', randomTrip);
@@ -1766,7 +1920,7 @@ function bindEvents() {
   $('region-pills').addEventListener('click', e => {
     const p = e.target.closest('.pill');
     if (!p) return;
-    $('region-pills').querySelectorAll('.pill').forEach(x => x.classList.toggle('active', x === p));
+    setActivePill('region-pills', x => x === p);
     filters.region = p.dataset.region;
     renderEpList();
     refreshPoints();
@@ -1778,7 +1932,7 @@ function bindEvents() {
   $('year-pills').addEventListener('click', e => {
     const p = e.target.closest('.pill');
     if (!p) return;
-    $('year-pills').querySelectorAll('.pill').forEach(x => x.classList.toggle('active', x === p));
+    setActivePill('year-pills', x => x === p);
     filters.year = p.dataset.year || null;
     renderEpList();
     refreshPoints();
@@ -1815,8 +1969,7 @@ function bindEvents() {
   addEventListener('keydown', e => {
     if (e.target.matches('input')) { if (e.key === 'Escape') e.target.blur(); return; }
     if (e.key === 'Escape') {
-      const modal = document.querySelector('.modal.open');
-      if (modal) return closeModal(modal.id);
+      if (openModals.length) return closeModal(openModals.at(-1).id);
       if (story.on) return exitStory();
       if (timeline.on) return exitTimeline();
       if (visitedOn) return exitVisited();
@@ -1824,12 +1977,12 @@ function bindEvents() {
       closeDrawer();
     } else if (story.on && e.key === 'ArrowRight') goStop(story.i + 1);
     else if (story.on && e.key === 'ArrowLeft') goStop(story.i - 1);
-    else if (story.on && e.key === ' ') { e.preventDefault(); toggleStoryPlay(); }
+    else if (story.on && e.key === ' ' && !e.target.closest('button, a')) { e.preventDefault(); toggleStoryPlay(); }
   });
 }
 
 function resetHome() {
-  if (story.on) { clearTimeout(story.timer); story.on = false; document.body.classList.remove('story-mode'); }
+  stopStory();
   if (timeline.on) exitTimeline();
   if (visitedOn) exitVisited();
   closeDetail();
@@ -1912,9 +2065,20 @@ function drawStars() {
 }
 
 // ── 工具 ──────────────────────────────────────────────
-function loadScript(src) {
+// 探險地圖主題才用到的明體，切過去才下載
+function loadSerif() {
+  if (document.getElementById('font-serif')) return;
+  const l = document.createElement('link');
+  l.id = 'font-serif';
+  l.rel = 'stylesheet';
+  l.href = 'https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700&display=swap';
+  document.head.appendChild(l);
+}
+
+function loadScript(src, integrity) {
   return new Promise((resolve, reject) => {
     const sc = document.createElement('script');
+    if (integrity) { sc.crossOrigin = 'anonymous'; sc.integrity = integrity; }
     sc.src = src;
     sc.onload = resolve;
     sc.onerror = reject;

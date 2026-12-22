@@ -4,32 +4,37 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>解鎖地球 — 互動旅遊地球儀</title>
-  <meta name="description" content="解鎖地球 Podcast：旅行、歷史、文化。轉動地球，探索每一集去過的地方。">
+  <meta name="description" content="轉動地球，探索《解鎖地球》每一集去過的地方：2,000 多個地標、130 多個國家。">
   <meta name="theme-color" content="#060b18">
-  <meta name="data-version" content="523ca1e778">
+  <meta name="data-version" content="a8c8d85b1c">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="解鎖地球">
   <meta property="og:title" content="解鎖地球 — 互動旅遊地球儀">
-  <meta property="og:description" content="轉動地球，探索《解鎖地球》每一集去過的地方：近 2,000 個地標、130 多個國家。">
+  <meta property="og:description" content="轉動地球，探索《解鎖地球》每一集去過的地方：2,000 多個地標、130 多個國家。">
   <meta property="og:image" content="https://deromanx.github.io/unlock-the-earth/assets/banner-2400.jpg">
   <meta property="og:url" content="https://deromanx.github.io/unlock-the-earth/">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" type="image/png" href="assets/logo-256.png">
+  <link rel="canonical" href="https://deromanx.github.io/unlock-the-earth/">
+  <link rel="icon" type="image/png" href="assets/favicon-48.png">
   <link rel="apple-touch-icon" href="assets/logo-256.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+  <!-- 網路字型和國旗樣式不擋畫面：先用系統字型顯示，下載好再換 -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&family=Noto+Sans+TC:wght@400..900&display=swap" media="print" onload="this.media='all'">
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
-  <link rel="preload" as="script" href="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js">
-  <link rel="stylesheet" href="css/globe.css?v=17">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css" media="print" onload="this.media='all'">
+  <link rel="preload" as="script" href="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js" crossorigin="anonymous" integrity="sha384-1uolMBZ25k3zJcNwCLEv49+L+m2dZudqAzsoSAJfQTzDCSBxJzrMuZ2dkp/5JKiT">
+  <link rel="preload" as="image" type="image/webp" href="assets/earth-night-1024.webp" media="(max-width: 760px)">
+  <link rel="preload" as="image" type="image/webp" href="assets/earth-night-2048.webp" media="(min-width: 760.02px)">
+  <link rel="stylesheet" href="css/globe.css?v=18">
   <script>
     // 先套主題，避免載入時閃一下深色
     try { document.documentElement.dataset.theme = localStorage.getItem('ute-theme-v2') || 'dark'; } catch (e) {}
   </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"PodcastSeries","name":"解鎖地球：旅行、歷史、文化","url":"https://deromanx.github.io/unlock-the-earth/","inLanguage":"zh-Hant","image":"https://deromanx.github.io/unlock-the-earth/assets/logo-256.png","webFeed":"https://feed.firstory.me/rss/user/cjzryn64q34i607580oyblh1u","sameAs":["https://podcasts.apple.com/tw/podcast/id1476564589","https://open.spotify.com/show/0KAH1lIkmtgoe4kPEGed4a","https://www.youtube.com/@unlocktheearthpodcast","https://www.instagram.com/unlock.the.earth.podcast/"]}</script>
 </head>
 <body class="intro">
 
@@ -40,8 +45,8 @@
 
   <!-- ── 頂部列 ── -->
   <header id="topbar">
-    <button class="brand" id="brand" title="回到起點">
-      <img src="assets/logo-256.png" alt="" class="brand-logo">
+    <button class="brand" id="brand" title="回到起點" aria-label="解鎖地球，回到起點">
+      <img src="assets/logo-192.webp" alt="" class="brand-logo" width="40" height="40">
       <span class="brand-text">
         <span class="brand-title">解鎖地球</span>
         <span class="brand-sub">旅行 · 歷史 · 文化</span>
@@ -52,7 +57,7 @@
       <button class="tool tool-primary" id="btn-random" title="隨機出發">
         <span class="tool-ico" data-icon="dice"></span><span class="tool-label">隨機出發</span>
       </button>
-      <button class="tool" id="btn-episodes" title="所有集數">
+      <button class="tool" id="btn-episodes" title="所有集數" aria-expanded="false" aria-controls="drawer">
         <span class="tool-ico" data-icon="headphones"></span><span class="tool-label">集數</span>
       </button>
       <button class="tool" id="btn-timeline" title="時間線">
@@ -87,6 +92,12 @@
       <button class="btn btn-ghost" id="hero-browse">瀏覽集數</button>
     </div>
     <button class="hero-latest" id="hero-latest" hidden></button>
+    <p class="hero-platforms">訂閱
+      <a href="https://podcasts.apple.com/tw/podcast/id1476564589" target="_blank" rel="noopener">Apple Podcasts</a>
+      <a href="https://open.spotify.com/show/0KAH1lIkmtgoe4kPEGed4a" target="_blank" rel="noopener">Spotify</a>
+      <a href="https://www.youtube.com/@unlocktheearthpodcast" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.instagram.com/unlock.the.earth.podcast/" target="_blank" rel="noopener">Instagram</a>
+    </p>
     <p class="hero-hint">拖曳轉動地球 · 點光點看地標 · 點國家看專頁</p>
     <p class="hero-wave-note" id="hero-wave-note" hidden></p>
     <p class="hero-loading" aria-live="polite">地球載入中…</p>
@@ -108,7 +119,7 @@
     </div>
     <div class="search-box">
       <span class="search-ico" aria-hidden="true">⌕</span>
-      <input type="search" id="search" placeholder="搜尋集數、地標或國家…" autocomplete="off">
+      <input type="search" id="search" placeholder="搜尋集數、地標或國家…" aria-label="搜尋集數、地標或國家" autocomplete="off">
     </div>
     <div class="pills" id="region-pills"></div>
     <div class="pills pills-scroll" id="tag-pills"></div>
@@ -138,7 +149,7 @@
       <button class="icon-btn" id="story-prev" aria-label="上一站">◀</button>
       <button class="icon-btn story-play" id="story-play" aria-label="暫停">❚❚</button>
       <button class="icon-btn" id="story-next" aria-label="下一站">▶</button>
-      <a class="btn btn-small btn-primary" id="story-listen" target="_blank" rel="noopener">收聽這集</a>
+      <button class="btn btn-small btn-primary" id="story-listen" data-act="play">▶ 收聽</button>
       <button class="btn btn-small btn-ghost" id="story-exit">結束導覽</button>
     </div>
   </section>
@@ -165,8 +176,8 @@
   </section>
 
   <!-- ── 足跡結果 ── -->
-  <div id="visited-overlay" class="modal">
-    <div class="modal-card visited-card">
+  <div id="visited-overlay" class="modal" role="dialog" aria-modal="true" aria-label="我的足跡">
+    <div class="modal-card visited-card" tabindex="-1">
       <div class="visited-illu" id="v-illu"></div>
       <div class="visited-title" id="v-title"></div>
       <div class="visited-sub" id="v-sub"></div>
@@ -183,8 +194,8 @@
   </div>
 
   <!-- ── 統計 ── -->
-  <div id="stats-modal" class="modal">
-    <div class="modal-card stats-card">
+  <div id="stats-modal" class="modal" role="dialog" aria-modal="true" aria-label="節目統計">
+    <div class="modal-card stats-card" tabindex="-1">
       <div class="modal-head">
         <h2>節目統計</h2>
         <button class="icon-btn" data-close="stats-modal" aria-label="關閉">✕</button>
@@ -194,8 +205,8 @@
   </div>
 
   <!-- ── 分享圖卡 ── -->
-  <div id="share-modal" class="modal">
-    <div class="modal-card share-card">
+  <div id="share-modal" class="modal" role="dialog" aria-modal="true" aria-label="分享圖卡">
+    <div class="modal-card share-card" tabindex="-1">
       <div class="modal-head">
         <h2>分享圖卡</h2>
         <button class="icon-btn" data-close="share-modal" aria-label="關閉">✕</button>
@@ -211,8 +222,8 @@
   </div>
 
   <!-- ── 封面地圖 ── -->
-  <div id="mosaic-modal" class="modal">
-    <div class="modal-card mosaic-card">
+  <div id="mosaic-modal" class="modal" role="dialog" aria-modal="true" aria-label="封面地圖">
+    <div class="modal-card mosaic-card" tabindex="-1">
       <div class="modal-head">
         <h2>封面地圖 <small id="mosaic-count"></small></h2>
         <button class="icon-btn" data-close="mosaic-modal" aria-label="關閉">✕</button>
@@ -227,24 +238,42 @@
   <!-- ── 降落轉場 ── -->
   <div id="landing" aria-hidden="true"><span></span></div>
 
+  <!-- ── 播放器 ── -->
+  <section id="player" aria-label="播放器">
+    <button class="icon-btn" id="pl-back" aria-label="倒退 15 秒">−15</button>
+    <button class="icon-btn pl-toggle" id="pl-toggle" aria-label="播放">▶</button>
+    <button class="icon-btn" id="pl-fwd" aria-label="快轉 30 秒">+30</button>
+    <div class="pl-main">
+      <button class="pl-title" id="pl-title"></button>
+      <div class="pl-row">
+        <span id="pl-now">0:00</span>
+        <input type="range" class="range" id="pl-seek" min="0" max="0" step="1" value="0" aria-label="播放進度">
+        <span id="pl-dur">0:00</span>
+      </div>
+    </div>
+    <button class="icon-btn" id="pl-rate" aria-label="播放速度 1 倍">1×</button>
+    <button class="icon-btn" id="pl-close" aria-label="關閉播放器">✕</button>
+  </section>
+
   <div id="tooltip" role="tooltip"></div>
-  <div id="toast"></div>
+  <div id="toast" role="status"></div>
   <div id="spin-veil"><span>🎲 命運的骰子轉動中…</span></div>
 
   <div id="loading">
     <div class="vinyl" aria-hidden="true">
-      <div class="vinyl-disc"><img class="vinyl-label" src="assets/logo-256.png" alt=""></div>
+      <div class="vinyl-disc"><img class="vinyl-label" src="assets/logo-192.webp" alt=""></div>
       <div class="vinyl-sheen"></div>
       <svg class="tonearm" viewBox="0 0 60 120"><circle cx="44" cy="14" r="10"/><circle cx="44" cy="14" r="4" class="ta-pin"/><path d="M44 14 L44 78 L22 104"/><rect x="12" y="98" width="16" height="12" rx="2" transform="rotate(38 20 104)"/></svg>
     </div>
     <p>正在解鎖地球…</p>
   </div>
 
-  <noscript><p class="fallback">本網站需要 JavaScript 才能顯示互動地球。</p></noscript>
+  <noscript><p class="fallback">本網站需要 JavaScript 才能顯示互動地球。<a href="ep/">瀏覽所有集數</a></p></noscript>
 
   <script src="js/globe/data.js?v=3"></script>
+  <script src="js/globe/player.js?v=1"></script>
   <script src="js/globe/visuals.js?v=13"></script>
-  <script src="js/globe/app.js?v=34"></script>
-  <script src="js/globe/share.js?v=7"></script>
+  <script src="js/globe/app.js?v=35"></script>
+  <script src="js/globe/share.js?v=8"></script>
 </body>
 </html>

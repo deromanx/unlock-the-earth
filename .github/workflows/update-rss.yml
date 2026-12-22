@@ -3,7 +3,7 @@ name: Update Episodes from RSS
 # 每天抓 RSS：新集數上架後，本機先 commit 的地標（scripts/add_episode.sh）會在這裡併進地球
 on:
   schedule:
-    - cron: '0 2 * * *'   # 每天 10:00 台灣時間
+    - cron: '17 1 * * *'   # 每天 09:17 台灣時間；避開整點，GitHub 整點排程常延後好幾小時
   push:
     branches: [main]
   workflow_dispatch:
@@ -29,8 +29,12 @@ jobs:
           python scripts/pipeline/04_build_landmarks.py --no-convert | grep -E "Total landmarks|Written"
           python scripts/pipeline/05_wikipedia_info.py | tail -2
 
-      - name: Build per-episode share pages
-        run: python scripts/build_ep_pages.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Build web data, episode/country pages, sitemap
+        run: node scripts/build_site.js
 
       # GitHub 的 ubuntu-latest 映像檔已不再內建 ffmpeg（2026-10-28 起封面縮圖因此失敗），自己裝
       - name: Install ffmpeg
@@ -53,7 +57,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ ep/ assets/covers/ index.html
+          git add data/ ep/ country/ sitemap.xml assets/covers/ index.html
           if git diff --cached --quiet; then
             echo "no changes"
           else

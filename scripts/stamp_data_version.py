@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FILES = ['data/episodes.json', 'data/landmarks_global.json', 'data/countries.json', 'data/landmark_info.json',
+FILES = ['data/episodes.json', 'data/landmarks_core.json', 'data/landmarks_detail.json', 'data/episode_media.json', 'data/countries.json', 'data/landmark_info.json',
          'data/extracted_eps.json', 'data/episode_tags.json', 'data/episode_colors.json', 'data/waveform.json']
 
 

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Fetch Firstory RSS and write data/episodes.json"""
+"""Fetch Firstory RSS and write data/episodes.json＋data/episode_media.json（音檔網址、段落時間軸）"""
+import html
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -29,18 +30,18 @@ def get(el, tag, ns_key=None, attr=None, default=''):
     return (found.text or default).strip()
 
 def parse_ep_number(title):
-    m = re.match(r'Ep\.(\d+)', title)
+    m = re.match(r'Ep\.(\d+)(?![\dA-Za-z])', title)   # Ep.99S 這種加集不是正集，不能跟 Ep.99 共用集數
     return int(m.group(1)) if m else None
 
 def parse_ep_type(title):
-    if re.match(r'Ep\.\d+', title): return 'main'
+    if parse_ep_number(title): return 'main'
     if '幕後' in title: return 'behind'
     if '明信片' in title: return 'postcard'
     if '無濾鏡' in title: return 'unfiltered'
     return 'special'
 
 def clean_title(title):
-    return re.sub(r'^(Ep\.\d+\s*[|｜]?\s*|《[^》]+》\s*)', '', title).strip()
+    return re.sub(r'^(Ep\.\d+(?:[A-Za-z](?=\s))?\s*[|｜]?\s*|《[^》]+》\s*)', '', title).strip()
 
 def parse_duration(s):
     if not s: return 0
@@ -63,6 +64,18 @@ def parse_date(s):
             continue
     return s[:10]
 
+CHAPTER_RE = re.compile(r'^\s*[\[(（]?((?:\d{1,2}:)?\d{1,2}:\d{2})[\])）]?\s*[-–—|｜]?\s*(\S.*?)\s*$', re.M)
+
+def parse_chapters(desc, duration):
+    """節目說明裡的「段落時間軸」→ [[秒數, 標題], …]。少於 3 段、時間沒有遞增或超過片長就當作沒有"""
+    text = re.sub(r'<br\s*/?>|</p>|</li>', '\n', desc)
+    text = html.unescape(re.sub(r'<[^>]+>', '', text))
+    out = [[parse_duration(t), title] for t, title in CHAPTER_RE.findall(text)]
+    secs = [c[0] for c in out]
+    if len(out) < 3 or any(b <= a for a, b in zip(secs, secs[1:])) or (duration and secs[-1] >= duration):
+        return []
+    return out
+
 def fetch():
     req = Request(RSS_URL, headers={'User-Agent': 'Mozilla/5.0'})
     with urlopen(req) as r:
@@ -72,6 +85,7 @@ def fetch():
     channel = root.find('channel')
 
     episodes = []
+    media = {}
     for item in channel.findall('item'):
         full_title = get(item, 'title') or get(item, 'title', 'itunes')
         link = get(item, 'link')
@@ -86,6 +100,15 @@ def fetch():
         ep_type = parse_ep_type(full_title)
         title = clean_title(full_title)
 
+        enc = item.find('enclosure')
+        audio = enc.get('url', '') if enc is not None else ''
+        if ep_type == 'main' and ep_num and audio.startswith('https://') and str(ep_num) not in media:
+            m = {'a': audio}
+            chapters = parse_chapters(get(item, 'description'), duration)
+            if chapters:
+                m['c'] = chapters
+            media[str(ep_num)] = m
+
         episodes.append({
             'episode':   ep_num,
             'type':      ep_type,
@@ -96,19 +119,23 @@ def fetch():
             'image':     image,
         })
 
-    return episodes
+    return episodes, media
 
 def main():
     out = Path(__file__).parent.parent / 'data' / 'episodes.json'
     out.parent.mkdir(parents=True, exist_ok=True)
 
     print('Fetching RSS…')
-    episodes = fetch()
+    episodes, media = fetch()
 
     with open(out, 'w', encoding='utf-8') as f:
         json.dump(episodes, f, ensure_ascii=False, separators=(',', ':'))   # 網頁一開就要下載，不縮排
 
-    print(f'✓ {len(episodes)} episodes → {out}')
+    # 播放器用：點開集數或開始播放才需要，和 episodes.json 分開，不拖慢首頁
+    (out.parent / 'episode_media.json').write_text(
+        json.dumps(media, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+
+    print(f'✓ {len(episodes)} episodes → {out}（{len(media)} 集有音檔、{sum("c" in m for m in media.values())} 集有時間軸）')
 
 if __name__ == '__main__':
     main()
