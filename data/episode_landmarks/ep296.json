@@ -1,0 +1,190 @@
+[
+  {
+    "name": "雀兒喜阿嘉莎故居",
+    "name_en": "Agatha Christie's Chelsea House (Cresswell Place)",
+    "lat": 51.4852,
+    "lon": -0.1829,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "有一個叫做雀兒喜的故居",
+    "context": "1929年阿嘉莎靠版稅獨立買下的馬廄改建住宅"
+  },
+  {
+    "name": "大英博物館",
+    "name_en": "British Museum",
+    "lat": 51.5194,
+    "lon": -0.127,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "在大英博物館那邊有在 57 號展廳有兩個象牙雕像",
+    "context": "57號展廳有阿嘉莎夫婦挖掘並用面霜修復的象牙雕像",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/British_Museum_from_NE_2.JPG/330px-British_Museum_from_NE_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "艾索康大樓",
+    "name_en": "Isokon Building (Lawn Road Flats)",
+    "lat": 51.5497,
+    "lon": -0.1629,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "她住的地方叫做這個 Isokon building",
+    "context": "二戰時阿嘉莎居所，多間諜出沒，因布萊切利一名被軍情六處偵訊"
+  },
+  {
+    "name": "聖馬丁劇院",
+    "name_en": "St Martin's Theatre",
+    "lat": 51.5105,
+    "lon": -0.1276,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "在聖馬丁劇院演的捕鼠器",
+    "context": "《捕鼠器》連演70多年的劇院"
+  },
+  {
+    "name": "倫敦郡政廳",
+    "name_en": "London County Hall",
+    "lat": 51.5014,
+    "lon": -0.1189,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "叫做倫敦郡政廳也就是以前的議會啦",
+    "context": "《控方證人》沉浸式陪審團席演出地點",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/County_Hall%2C_London_%28West_Face_-_01%29.jpg/330px-County_Hall%2C_London_%28West_Face_-_01%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "阿嘉莎克莉絲蒂雕像",
+    "name_en": "Agatha Christie Memorial",
+    "lat": 51.511,
+    "lon": -0.126,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "有一個阿嘉莎的雕像",
+    "context": "紀念捕鼠器50週年，書背含百種語言與點字",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Agatha_Christie_Memorial_%28cropped%29.jpg/330px-Agatha_Christie_Memorial_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "薩伏伊飯店",
+    "name_en": "The Savoy",
+    "lat": 51.5101,
+    "lon": -0.1204,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "有一個非常有名的飯店叫做 Savoy 薩伏伊飯店",
+    "context": "捕鼠器十週年慶祝地，阿嘉莎筆下角色皆曾入住",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Savoy_Hotel%2C_London.jpg/330px-Savoy_Hotel%2C_London.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "大英圖書館",
+    "name_en": "British Library",
+    "lat": 51.5299,
+    "lon": -0.1269,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "大英圖書館要舉辦一個阿嘉莎特展",
+    "context": "舉辦阿嘉莎特展，有東方快車車廂與打字機",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/British_library_%282825447785%29.jpg/330px-British_library_%282825447785%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "達特穆爾國家公園",
+    "name_en": "Dartmoor National Park",
+    "lat": 50.572,
+    "lon": -3.92,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "這個阿嘉莎後花園就是 Dartmoor 國家公園",
+    "context": "阿嘉莎散心寫作之地，花崗岩石堆，《西塔佛秘案》背景",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/View_to_Sharpitor_from_Meavy.JPG/330px-View_to_Sharpitor_from_Meavy.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "摩爾蘭旅店",
+    "name_en": "Moorland Hotel (Haytor)",
+    "lat": 50.5967,
+    "lon": -3.7586,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "她就常常跑到達特穆爾國家公園的一間叫做 Moorland 旅店去散心",
+    "context": "阿嘉莎完成處女作《史岱爾莊》的旅店"
+  },
+  {
+    "name": "伯格島",
+    "name_en": "Burgh Island",
+    "lat": 50.28,
+    "lon": -3.898,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "它叫做 Burgh Island 這個地方",
+    "context": "陸連島，《一個都不留》創作地，1920年代風格旅館"
+  },
+  {
+    "name": "托基",
+    "name_en": "Torquay",
+    "lat": 50.4619,
+    "lon": -3.5253,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "托基就是阿嘉莎的故鄉",
+    "context": "阿嘉莎出生成長的海濱小鎮",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Torquay_harbour_-_geograph.org.uk_-_5719656.jpg/330px-Torquay_harbour_-_geograph.org.uk_-_5719656.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "格林威別墅",
+    "name_en": "Greenway",
+    "lat": 50.3917,
+    "lon": -3.5841,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "那 Greenway 這一棟房子為什麼特別呢",
+    "context": "國民信託持有的阿嘉莎度假屋，有美軍壁畫與船屋"
+  },
+  {
+    "name": "獵犬巖",
+    "name_en": "Hound Tor",
+    "lat": 50.5963,
+    "lon": -3.7314,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "然後這邊就叫做獵犬巖",
+    "context": "達特穆爾岩石堆，《福爾摩斯》取景地"
+  },
+  {
+    "name": "冬溪屋",
+    "name_en": "Winterbrook House",
+    "lat": 51.5963,
+    "lon": -1.138,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "有一個叫做冬溪屋那個是阿嘉莎她就死在那邊",
+    "context": "阿嘉莎臨終居所，位於牛津郡，作者未造訪",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Winterbrook_House-geograph-1848557-by-Bill-Nicholls.jpg/330px-Winterbrook_House-geograph-1848557-by-Bill-Nicholls.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "布萊切利車站",
+    "name_en": "Bletchley Station",
+    "lat": 51.9958,
+    "lon": -0.737,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "我有一次在布萊切利車站",
+    "context": "阿嘉莎解釋角色名稱的由來，與解碼中心同名"
+  },
+  {
+    "name": "布萊切利莊園",
+    "name_en": "Bletchley Park",
+    "lat": 51.9978,
+    "lon": -0.741,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "剛好跟我們布萊切利莊園解密碼的莊園是同一個名字",
+    "context": "二戰英國破解Enigma密碼的地點"
+  },
+  {
+    "name": "薩里礦坑失蹤現場",
+    "name_en": "Newlands Corner, Surrey",
+    "lat": 51.2264,
+    "lon": -0.5113,
+    "country": "英國",
+    "region": "歐洲",
+    "quote": "發現了一個廢棄的汽車那個汽車還卡在礦坑的邊緣",
+    "context": "1926年阿嘉莎失蹤時汽車被發現處"
+  }
+]
