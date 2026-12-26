@@ -32,7 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 GLOBAL_F = ROOT / 'data' / 'landmarks_global.json'
 INFO_F = ROOT / 'data' / 'landmark_info.json'
 CACHE_F = ROOT / 'data' / 'wiki_cache.json'
-HEADERS = {'User-Agent': 'unlock-the-earth-site/1.0 (https://deromanx.github.io/unlock-the-earth/; deromanx@gmail.com)'}
+HEADERS = {'User-Agent': 'podcast-landmark-info/1.0'}
 MAX_KM = 50          # 條目座標離地標多遠以內才算同一個地方
 SUMMARY_CHARS = 90   # 簡介最多幾個字（取整句）
 
