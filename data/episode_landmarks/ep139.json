@@ -6,7 +6,7 @@
     "lon": 36.284,
     "country": "敘利亞",
     "region": "亞洲",
-    "quote": "然後像我在大馬斯克大學裡面上課，我的老師都沒有在包頭巾",
+    "quote": "然後像我在大馬士革大學裡面上課我的老師都沒有在包頭巾 就是這些受過西方教育的人其實他們都已經很自由 就也沒有那麼多的束縛了",
     "context": "受西方教育的老師思想開放，與宗教區語言學校形成對比"
   },
   {
@@ -16,8 +16,30 @@
     "lon": 39.8262,
     "country": "沙烏地阿拉伯",
     "region": "亞洲",
-    "quote": "那你去麥家朝聖的經驗",
+    "quote": "他們可能是過去去過也有可能是未來有計劃要去所以對他們來講 去麥加這件事情就是他們一輩子要做的事情",
     "context": "穆斯林一生必去的朝聖地，語言課造句題材",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Great_Mosque_of_Mecca1.jpg/330px-Great_Mosque_of_Mecca1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "大馬士革",
+    "name_en": "Damascus",
+    "lat": 33.5138,
+    "lon": 36.2765,
+    "country": "敘利亞",
+    "region": "亞洲",
+    "context": "來賓留學一年之地，治安極好、生活便宜，被譽為最接近天堂",
+    "quote": "因為這個城市當初也是阿拉伯帝國算是一個文化還有歷史的中心 它算是世界文化的起源",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Damascus%2C_Syria%2C_Panoramic_view_of_Damascus.jpg/330px-Damascus%2C_Syria%2C_Panoramic_view_of_Damascus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "拉塔基亞",
+    "name_en": "Latakia",
+    "lat": 35.5317,
+    "lon": 35.7901,
+    "country": "敘利亞",
+    "region": "亞洲",
+    "context": "北部海邊城市，與虔誠土耳其室友週末去玩水",
+    "quote": "有一次我們週末就約說我們去北邊的一個 Latakia 這個海邊城市玩",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Latakia_downtown_view_%28cropped%29.jpg/330px-Latakia_downtown_view_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

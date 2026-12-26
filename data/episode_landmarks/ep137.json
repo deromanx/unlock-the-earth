@@ -6,8 +6,18 @@
     "lon": 35.444,
     "country": "約旦",
     "region": "亞洲",
-    "quote": "可是我只想到佩特拉古城",
+    "quote": "照片就是有一張 就是佩特拉古城 然後我想說等一下約旦有任何其他地方嗎",
     "context": "約旦最著名的觀光景點，被調侃為大家對約旦的唯一印象",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/330px-Al_Deir_Petra.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "安曼",
+    "name_en": "Amman",
+    "lat": 31.9454,
+    "lon": 35.9284,
+    "country": "約旦",
+    "region": "亞洲",
+    "context": "約旦首都，Sophie交換一年之地，土黃色建築配霓虹燈光",
+    "quote": "應該是一個就是充滿了土黃色建築物很乾燥的光禿禿的城市這樣 其實我覺得大概 80% 的地質是這樣"
   }
 ]

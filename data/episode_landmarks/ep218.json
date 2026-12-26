@@ -6,8 +6,18 @@
     "lon": 12.599,
     "country": "丹麥",
     "region": "歐洲",
-    "quote": "他有一個那個小美人語的美人語的雕像",
-    "context": "哥本哈根地標，雕像不起眼卻是必訪景點"
+    "quote": "就是它有一個那個小美人魚的美人魚的雕像 就是它算是哥本哈根的地標嗎還是整個丹麥的地標應該都有它的代表性",
+    "context": "哥本哈根地標，港邊小銅像不起眼，找半天才找到"
+  },
+  {
+    "name": "趣伏里公園",
+    "name_en": "Tivoli Gardens",
+    "lat": 55.6737,
+    "lon": 12.5681,
+    "country": "丹麥",
+    "region": "歐洲",
+    "context": "哥本哈根世界現存第二古老主題樂園，雲霄飛車是平面的",
+    "quote": "然後再來講的就是哥本哈根一個世界上現存第二古老的主題樂園"
   },
   {
     "name": "維格蘭雕塑公園",
@@ -16,8 +26,8 @@
     "lon": 10.7,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "他有一個雕塑公園叫維格蘭",
-    "context": "奧斯陸雕塑公園，有生命之柱"
+    "quote": "它有一個很大的那種它整個公園裡面都是雕塑的 有 212 座的雕像",
+    "context": "奧斯陸雕塑公園，園內有212座雕像，地標為生命之柱"
   },
   {
     "name": "生命之柱",
@@ -26,18 +36,18 @@
     "lon": 10.7005,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "其實有一個最大最醒目就是叫生命之柱",
-    "context": "由121個人像組成的公園地標雕塑"
+    "quote": "它其實是由 121 個男生女生組成的一個雕塑作品",
+    "context": "維格蘭公園地標，由121個男女人像組成的柱狀雕塑"
   },
   {
-    "name": "霍爾門科倫跳臺",
+    "name": "霍爾門科倫滑雪跳臺",
     "name_en": "Holmenkollen Ski Jump",
     "lat": 59.964,
     "lon": 10.667,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "我們去那邊還有去看一個滑雪的跳臺",
-    "context": "奧斯陸滑雪跳臺，夏季參觀感受震撼"
+    "quote": "但是就是看那個跳台就覺得好震撼原來實際上是這麼巨大的一個建築物這樣子",
+    "context": "奧斯陸滑雪跳臺，夏季參觀，近看巨大令人震撼"
   },
   {
     "name": "松恩峽灣",
@@ -46,8 +56,8 @@
     "lon": 6.8,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "那個地方就叫做松恩峽灣區",
-    "context": "挪威縮影路線的主要峽灣，盛產鮭魚",
+    "quote": "那個地方就叫做松恩峽灣區 它也是鮭魚就是盛產的一個很重要的一個棲息地",
+    "context": "挪威縮影路線所經峽灣區，夏季可見鮭魚洄游產卵",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Sognefjord%2C_Norway.jpg/330px-Sognefjord%2C_Norway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -57,8 +67,8 @@
     "lon": 7.094,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "還有一個叫Garanger峽灣",
-    "context": "與松恩並列的世界遺產峽灣",
+    "quote": "那我們除了剛剛講的這個松恩之外還有一個叫那個 Geiranger 峽灣 這兩個都是被聯合國列為那個世界遺產",
+    "context": "與松恩峽灣同列聯合國世界遺產的峽灣",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Geirangerfjord_.jpg/330px-Geirangerfjord_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -68,40 +78,40 @@
     "lon": 14.0,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "叫Lofton Island就是洛夫頓群島",
-    "context": "北極圈內雨中騎單車的難忘經歷",
+    "quote": "所以那個還蠻有趣因為你感覺就是在世界的盡頭 然後淋著雨騎著腳踏車 然後這個世界上只有你跟大自然",
+    "context": "北極圈內熱門度假群島，雨中騎單車十多公里",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg/330px-Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "納爾維克",
+    "name": "納維克",
     "name_en": "Narvik",
     "lat": 68.438,
     "lon": 17.427,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "我們挪威最後一站是一個叫納維克的地方",
-    "context": "最北火車站所在，初見午夜太陽",
+    "quote": "那個地方就是第一次看到一個東西叫午夜的太陽 就是你晚上 12 點 晚上 12 點那個太陽還是高高在天上",
+    "context": "號稱最北火車站的不凍港，鐵礦出口地，初見午夜太陽",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Narvik_from_above.JPG/330px-Narvik_from_above.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "基律納鐵礦",
     "name_en": "Kiruna LKAB Iron Mine",
-    "lat": 67.857,
-    "lon": 20.225,
+    "lat": 67.833,
+    "lon": 20.2,
     "country": "瑞典",
     "region": "歐洲",
-    "quote": "一個叫做Kiluna的地方",
-    "context": "參觀地下鐵礦導覽，城市為礦而生"
+    "quote": "然後就是有看到各種那種很大型的採礦機具 那個大概一個機具大概兩三層樓高甚至更大那種",
+    "context": "參加地下鐵礦導覽，見巨型採礦機具，可帶礦石回家"
   },
   {
-    "name": "哥特堡",
+    "name": "哥德堡",
     "name_en": "Gothenburg",
     "lat": 57.709,
     "lon": 11.975,
     "country": "瑞典",
     "region": "歐洲",
-    "quote": "瑞典的第二大城是哥特堡",
-    "context": "因足球賽客滿，被迫住進貴價飯店",
+    "quote": "然後到了火車站才知道原來那天他們在辦足球賽 所以一堆球迷跑過來",
+    "context": "青少年足球賽住宿全滿，臨時住進郊區高價飯店",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/G%C3%B6teborg_2503_stitch_%2828573994096%29.jpg/330px-G%C3%B6teborg_2503_stitch_%2828573994096%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -111,8 +121,8 @@
     "lon": 18.054,
     "country": "瑞典",
     "region": "歐洲",
-    "quote": "他的市政廳就是每年都是在斯德哥爾摩的市政廳去搬這個諾貝爾獎",
-    "context": "諾貝爾獎頒獎場地",
+    "quote": "那包括它最有名就是諾貝爾獎它的市政廳 就是每年都是在斯德哥爾摩的市政廳去頒這個諾貝爾獎",
+    "context": "每年頒發諾貝爾獎的場地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Stockholms_stadshus_February_2026_02.jpg/330px-Stockholms_stadshus_February_2026_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -122,8 +132,8 @@
     "lon": 17.635,
     "country": "瑞典",
     "region": "歐洲",
-    "quote": "他其實是一個大學城那個城市就是一間叫烏普薩拉大學",
-    "context": "北歐最古老大學，講者最愛城市",
+    "quote": "然後它是全北歐最古老的大學 這一個學校來頭非常大 它一共出過 17 個諾貝爾獎得主",
+    "context": "全北歐最古老大學，出過17位諾獎得主，講者最愛",
     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/03/Uppsala_University_logo.svg/330px-Uppsala_University_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -133,8 +143,8 @@
     "lon": 17.631,
     "country": "瑞典",
     "region": "歐洲",
-    "quote": "我們有去參觀一個那個植物園叫林奈植物園",
-    "context": "學生寫生的人文學術氛圍",
+    "quote": "植物園就是到處就是各種不同的植物 然後有很多學生是在做植物的那個素描",
+    "context": "紀念植物學家林奈的植物園，學生在園內素描植物",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/CarlvonLinne_Garden.jpg/330px-CarlvonLinne_Garden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -144,8 +154,8 @@
     "lon": 13.0,
     "country": "瑞典",
     "region": "歐洲",
-    "quote": "叫馬爾蒙就是他們最南邊的一個城市",
-    "context": "瑞典南端城市，緊鄰松德海峽大橋",
+    "quote": "然後瑞典最後我想要講一個地方叫 Malmo 就是他們最南邊的一個城市",
+    "context": "瑞典最南端城市，有大橋通往哥本哈根",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Malm%C3%B6%E2%80%93flygbild_06_september_2014.jpg/330px-Malm%C3%B6%E2%80%93flygbild_06_september_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -155,18 +165,18 @@
     "lon": 12.829,
     "country": "瑞典",
     "region": "歐洲",
-    "quote": "有一個松德海峽大橋就是從馬爾蒙通到那個丹麥",
-    "context": "2000年7月落成，連接瑞典與丹麥"
+    "quote": "然後它那一年剛好就是有一個松德海峽大橋 就是從 Malmo 通到那個丹麥哥本哈根",
+    "context": "2000年7月落成，公路鐵路二合一連接瑞典與丹麥"
   },
   {
-    "name": "羅瓦涅米聖誕老人村",
-    "name_en": "Santa Claus Village, Rovaniemi",
+    "name": "聖誕老人村",
+    "name_en": "Santa Claus Village",
     "lat": 66.543,
     "lon": 25.847,
     "country": "芬蘭",
     "region": "歐洲",
-    "quote": "他有個地方叫做聖誕老人村",
-    "context": "北極圈線穿越的主題園區，夏季顯人工"
+    "quote": "就整個就很人工 就是它剝除了聖誕節的氣氛之後就只剩下人工的東西了",
+    "context": "北極圈線穿過園區，夏季顯人工，路標標示台北"
   },
   {
     "name": "阿克雷里",
@@ -175,8 +185,8 @@
     "lon": -18.101,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "我們先飛到他北方的一個叫雅庫萊裡的小鎮",
-    "context": "搭螺旋槳飛機遇亂流驚魂降落"
+    "quote": "直接在飛機上體驗那種大怒神 就是直接就給你下降二三幾十公尺不知道就是往下垂直掉下去",
+    "context": "冰島第二大聚落，搭螺旋槳機遇亂流驚魂降落"
   },
   {
     "name": "胡薩維克",
@@ -185,8 +195,8 @@
     "lon": -17.338,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "有個地方是他們賞鯨的聖地叫胡薩維克",
-    "context": "出海賞鯨，看到小型鯨魚"
+    "quote": "它就是有那個賞鯨船會帶著你去外海看鯨魚 真的有看到",
+    "context": "冰島賞鯨聖地，搭船出海遠看小型鯨魚"
   },
   {
     "name": "米湖",
@@ -195,8 +205,8 @@
     "lon": -17.0,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "然後有去一個什麼米湖",
-    "context": "荒蕪地形中有綠意，但小蟲極多"
+    "quote": "那個小蟲子非常非常多 牠就會你停下來要拍個照是走一停 結果一股腦往你身上全部襲來非常可怕",
+    "context": "荒蕪火山地形中有綠意，但小蟲極多"
   },
   {
     "name": "雷克雅維克",
@@ -205,8 +215,8 @@
     "lon": -21.943,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "我們從那邊搭飛機到雷克雅維克",
-    "context": "在麥當勞發現大麥克價格驚人"
+    "quote": "那時候在冰島的買大麥克一個餐就是薯條可樂一個大麥克 合台幣大概 400 多塊",
+    "context": "在麥當勞吃大麥克套餐，約合台幣400多元"
   },
   {
     "name": "藍湖溫泉",
@@ -215,7 +225,7 @@
     "lon": -22.449,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "有一個地方叫藍湖",
-    "context": "全球最大露天溫泉，白泥敷臉"
+    "quote": "因為它池底裡面就有那種白色的那種泥狀的東西 聽說是護膚聖品",
+    "context": "號稱全球最大露天溫泉，撈池底白泥敷臉"
   }
 ]

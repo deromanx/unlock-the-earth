@@ -4,9 +4,9 @@
     "name_en": "Taiwan Taoyuan International Airport",
     "lat": 25.077,
     "lon": 121.233,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "然後再從永和開車帶我到桃園",
+    "quote": "我是趕快要進去準備要報到什麼的這樣子 所以其實我在機場我就只是跟他淺淺的抱一下 然後我就離開了",
     "context": "同學開車送行至機場，來不及好好擁抱告別"
   },
   {
@@ -14,9 +14,19 @@
     "name_en": "National Dong Hwa University",
     "lat": 23.897,
     "lon": 121.543,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "因為我是東華華文所嘛我們是創作組",
+    "quote": "我覺得它很像我的研究所畢業證書 對對對 就是因為我是東華華文所嘛我們是創作組",
     "context": "作者就讀的研究所，小說視為畢業證書"
+  },
+  {
+    "name": "卡布丘",
+    "name_en": "Caboolture",
+    "lat": -27.0847,
+    "lon": 152.9511,
+    "country": "澳洲",
+    "region": "大洋洲",
+    "context": "人稱恐怖丘，曾爆出台灣人壓榨台灣人的新聞",
+    "quote": "像有一陣子新聞爆出那個恐怖丘就卡布丘的那個台灣人壓榨台灣人的事情"
   }
 ]

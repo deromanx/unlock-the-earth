@@ -6,7 +6,7 @@
     "lon": 97.749,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "緬甸北部 臘旭",
+    "quote": "所以我們就覺得臘戌這一座城市我們覺得好特別啊為什麼 什麼人都有啊",
     "context": "來賓家鄉，華人佔八成的緬北城市，因戰爭被迫離開",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Lashio_sight_IMG_0595.JPG/330px-Lashio_sight_IMG_0595.JPG"
   },
@@ -17,7 +17,7 @@
     "lon": 96.083,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "我之前去緬甸玩的時候最遠最北就是走到曼德勒",
+    "quote": "其實我之前去緬甸玩的時候最遠最北就是走到曼德勒 那臘戌還在往上嘛對不對",
     "context": "上下緬甸的分界，與臘戌的距離對照",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Mandalay%2C_Myanmar.jpg/330px-Mandalay%2C_Myanmar.jpg"
   },
@@ -28,7 +28,7 @@
     "lon": 98.5,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "滇緬公路早期的時候也是二戰的時候也是它成為一條補給的非常重要的路",
+    "quote": "滇緬公路早期的時候也是 二戰的時候也是它成為一條補給的非常重要的路",
     "context": "二戰補給要道，帶動臘戌華人聚集"
   },
   {
@@ -36,9 +36,9 @@
     "name_en": "Huaxin Street",
     "lat": 24.998,
     "lon": 121.509,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我去吃那個南勢角的緬甸華興街裡面的",
+    "quote": "華新街的各位沒有我猜他們應該也是高度的在地化 畢竟 華新街那邊的緬甸社群應該是已經深耕多年了",
     "context": "新北中和緬甸社群聚集地，口味高度在地化"
   },
   {
@@ -48,7 +48,18 @@
     "lon": 99.88,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "我覺得說泰北做這個孤軍的這些事情讓更多人看見孤軍",
+    "quote": "所以泰北跟緬北就是有一點點這樣的區別是 泰北好像被很多人看見說有這一段故事",
     "context": "孤軍後裔知名度較高，與緬北對照"
+  },
+  {
+    "name": "東枝",
+    "name_en": "Taunggyi",
+    "lat": 20.78,
+    "lon": 97.033,
+    "country": "緬甸",
+    "region": "亞洲",
+    "context": "逃難途經的山城，山多雨後路滑車上不去",
+    "quote": "那個東枝的那個因為東枝它屬於大山比較多 那所以我們就是那個車就是你知道下過雨那個那個路又滑",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Shwe_Bone_Pwint_Pagoda%2C_Taunggyi%2CShan.jpg/330px-Shwe_Bone_Pwint_Pagoda%2C_Taunggyi%2CShan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

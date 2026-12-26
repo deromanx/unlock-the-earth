@@ -6,8 +6,8 @@
     "lon": 18.956,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "其實有一次我就是去挪威很北邊的一個城市,它叫做極光,它就是一個極光小鎮,然後叫做特羅姆色",
-    "context": "北極圈極光小鎮，作者自行追極光、吃最北漢堡王",
+    "quote": "其實有一次我就是去挪威很北邊的一個城市 它叫做極光 它就是一個極光小鎮",
+    "context": "北極圈極光小鎮，來賓走到海邊追極光、吃最北漢堡王",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Troms%C3%B8_sentrum_%285835702754%29.jpg/330px-Troms%C3%B8_sentrum_%285835702754%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,7 +17,7 @@
     "lon": 10.752,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "奧斯陸在挪威應該算是比較南端的城市",
+    "quote": "然後奧斯陸它基本上就有點像是在一個山坡上這樣子 所以它只有市中心那一區是一個平地",
     "context": "來賓交換地點，介紹地形、氣候與生活",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Nationaltheatret_evening.jpg/330px-Nationaltheatret_evening.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -28,7 +28,7 @@
     "lon": 7.114,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "就是可以看峽灣的地方它叫做佛賴木",
+    "quote": "然後那時候我們就被卡在我剛剛說的那個小鎮就是可以看峽灣的地方它叫做 Flåm",
     "context": "挪威縮影行程小鎮，遇火車罷工受困"
   },
   {
@@ -38,7 +38,7 @@
     "lon": 10.743,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "叫做卡爾約翰大道",
+    "quote": "對他們就會在那個市中心最大條的那條人行街道上叫做卡爾約翰大道 在那邊就是走",
     "context": "奧斯陸國慶日遊行的步行大道，通往皇宮"
   },
   {
@@ -48,28 +48,28 @@
     "lon": 10.727,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "然後走到皇宮",
+    "quote": "他們其實也都是只會在那個國慶日的時候出來跟你揮揮手站在皇宮裡面",
     "context": "國慶日遊行終點，國王向民眾揮手"
   },
   {
-    "name": "講壇巖",
+    "name": "聖壇岩",
     "name_en": "Preikestolen (Pulpit Rock)",
     "lat": 58.986,
     "lon": 6.19,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "第一個就是聖壇巖,它就是一個很像講臺的那個地方",
-    "context": "挪威三大奇巖之一，斷崖平臺景點"
+    "quote": "然後第一個就是聖壇岩 它就是一個很像講台的那個地方",
+    "context": "挪威三大奇岩之一，斷崖平台景點"
   },
   {
-    "name": "奇蹟巖",
+    "name": "奇蹟岩",
     "name_en": "Kjeragbolten",
     "lat": 59.034,
     "lon": 6.594,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "第二個是奇蹟巖,這個很多人應該都有聽過就是他就是一顆石頭夾在兩個山的中間",
-    "context": "三大奇巖之一，卡在兩山壁間的巨石",
+    "quote": "然後第二個是奇蹟岩這個很多人應該都有聽過就是它就是一顆石頭夾在兩個山的中間的那顆石頭",
+    "context": "三大奇岩之一，卡在兩山壁間的巨石",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kjerakbolten_Freddy_Fish.jpg/330px-Kjerakbolten_Freddy_Fish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -79,8 +79,8 @@
     "lon": 6.74,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "第三個就叫做巨人之蛇,然後它是一個很像舌頭",
-    "context": "三大奇巖之一，凸出山壁的舌狀岩石",
+    "quote": "然後第三個就叫做巨人之舌 然後它是一個很像舌頭 然後就是一個很尖的就凸出來",
+    "context": "三大奇岩之一，凸出山壁的舌狀岩石",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Trolltunga_2017.jpg/330px-Trolltunga_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -90,7 +90,7 @@
     "lon": 5.322,
     "country": "挪威",
     "region": "歐洲",
-    "quote": "然後帶你到西邊的城市叫貝爾根",
+    "quote": "對它就是會從奧斯陸然後帶你到西邊的城市叫貝爾根",
     "context": "挪威縮影行程的西岸終點城市",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Bergen_panorama_at_night_-_panoramio_%281%29.jpg/330px-Bergen_panorama_at_night_-_panoramio_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

@@ -6,7 +6,18 @@
     "lon": -0.206,
     "country": "英國",
     "region": "歐洲",
-    "quote": "定居在溫布頓那一區這樣子",
+    "quote": "溫布頓確實很多山 所以就是我們沒有住在山上我們住在大概山腰的部分",
     "context": "來賓在倫敦的定居地，位於山丘，以網球聞名"
+  },
+  {
+    "name": "倫敦",
+    "name_en": "London",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "country": "英國",
+    "region": "歐洲",
+    "context": "來賓居住13年的城市，大倫敦綠地面積達47%",
+    "quote": "所以就是倫敦很有趣的一點是它的綠地面積是 47%",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/330px-London_Skyline_%28125508655%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

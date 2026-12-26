@@ -6,19 +6,19 @@
     "lon": 32.859,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "一個是安卡拉，就是他們的首都",
+    "quote": "我去過兩個城市念書 一個是安卡拉 就是他們的首都",
     "context": "講者交換學生就讀地，政變時遭轟炸",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ankara_from_bus_station.jpg/330px-Ankara_from_bus_station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "塔克辛廣場",
+    "name": "塔克西姆廣場",
     "name_en": "Taksim Square",
     "lat": 41.037,
     "lon": 28.985,
     "country": "土耳其",
-    "region": "亞洲",
-    "quote": "伊斯坦堡的一個很有名的廣場叫塔克星廣場",
-    "context": "曾發生自殺炸彈攻擊，講者初到時親歷"
+    "region": "歐洲",
+    "quote": "因為其實我到土耳其的大概第一個月第二個月的時候就遇到伊斯坦堡的一個很有名的廣場叫塔克辛廣場",
+    "context": "講者初到一兩個月時發生自殺炸彈攻擊"
   },
   {
     "name": "貝西克塔什",
@@ -26,8 +26,8 @@
     "lat": 41.042,
     "lon": 29.007,
     "country": "土耳其",
-    "region": "亞洲",
-    "quote": "我們喝酒的地方叫做北希克塔什，它是伊斯坦堡靠海的一個區",
+    "region": "歐洲",
+    "quote": "然後到那邊的時候我們喝酒的地方叫做 Beşiktaş Beşiktaş 它是一個 伊斯坦堡靠海的一個區這樣子",
     "context": "政變當晚講者喝酒與避難的臨海街區"
   },
   {
@@ -37,8 +37,8 @@
     "lon": 29.034,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "在那個博士普魯斯的大橋上面，跨海峽大橋上面，就有個軍人是被斬首的",
-    "context": "政變中軍方封鎖，士兵遭民眾攻擊"
+    "quote": "然後有一個蠻扯的事情是在那個博斯普魯斯的大橋上面 跨海峽大橋上面 就有一個軍人是被斬首的",
+    "context": "政變中軍方封鎖，有軍人遭民眾斬首"
   },
   {
     "name": "阿塔圖克機場",
@@ -46,19 +46,40 @@
     "lat": 40.976,
     "lon": 28.814,
     "country": "土耳其",
-    "region": "亞洲",
-    "quote": "Atatutu機場，舊的IST機場，好像是被恐攻的時候",
-    "context": "2016年遭恐怖攻擊，講者友人在場"
+    "region": "歐洲",
+    "quote": "他們那個時候就是 Atatürk 機場 舊的 IST 機場 好像是被 被恐攻的時候",
+    "context": "遭恐攻時講者在附近，友人在候機室"
   },
   {
     "name": "西門町",
     "name_en": "Ximending",
     "lat": 25.042,
     "lon": 121.508,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我去西門町找朋友，我從西門町捷運站出來的時候，不是有廣場嗎",
+    "quote": "我回到台灣了我明明回到台灣然後去西門町找朋友 我從西門町那個捷運站出來的時候不是有個廣場嗎",
     "context": "講者回臺後因人多反射性恐懼",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/%E5%BE%9E%E5%B1%88%E8%87%A3%E6%B0%8F%E8%A5%BF%E9%96%80%E9%96%80%E5%B8%82%E5%88%B0%E9%8C%A2%E6%AB%83%E5%8F%B0%E5%8C%97%E4%B8%AD%E8%8F%AF%E6%96%B0%E9%A4%A8_20211204.jpg/330px-%E5%BE%9E%E5%B1%88%E8%87%A3%E6%B0%8F%E8%A5%BF%E9%96%80%E9%96%80%E5%B8%82%E5%88%B0%E9%8C%A2%E6%AB%83%E5%8F%B0%E5%8C%97%E4%B8%AD%E8%8F%AF%E6%96%B0%E9%A4%A8_20211204.jpg"
+  },
+  {
+    "name": "伊斯坦堡",
+    "name_en": "Istanbul",
+    "lat": 41.008,
+    "lon": 28.978,
+    "country": "土耳其",
+    "region": "歐洲",
+    "context": "講者讀碩士的城市，親歷2016年政變",
+    "quote": "我滿開心的滿滿的伊斯坦堡這城市真的很 我覺得旅行來說真的非常非常棒",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "土耳其大國民議會",
+    "name_en": "Grand National Assembly of Turkey",
+    "lat": 39.911,
+    "lon": 32.851,
+    "country": "土耳其",
+    "region": "亞洲",
+    "context": "政變時遭轟炸的國會大廈",
+    "quote": "還用轟炸他們國會大廈 其實很妙啊你想喔 就是政變為什麼要轟炸國會大廈而不是轟炸總統府"
   }
 ]

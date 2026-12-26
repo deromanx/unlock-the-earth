@@ -2,12 +2,12 @@
   {
     "name": "海德堡",
     "name_en": "Heidelberg",
-    "lat": 49.3988,
-    "lon": 8.6724,
+    "lat": 49.4122,
+    "lon": 8.71,
     "country": "德國",
     "region": "歐洲",
-    "quote": "海德堡的確是一個漂亮舒服的小鎮",
-    "context": "來賓定居的大學小城，節目背景，氣候與景色受讚賞",
+    "quote": "因為海德堡的確是一個漂亮舒服的小鎮 而且像你說的一樣天氣其實真的是蠻好",
+    "context": "來賓定居、主持人留學的小城，天氣好、依山傍水",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/K%C3%B6nigstuhl%2C_Heidelberg%2C_U-17.jpg/330px-K%C3%B6nigstuhl%2C_Heidelberg%2C_U-17.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,8 +17,8 @@
     "lon": 8.7085,
     "country": "德國",
     "region": "歐洲",
-    "quote": "winter's tussle 就是在海賊堡的一個酒吧街",
-    "context": "海德堡舊城酒吧街，夜晚喧鬧，主持人曾住在此"
+    "quote": "Untere Straße 就是在海德堡的一個酒吧街 其實我在之前節目上有講到說 我住在酒吧街裡面",
+    "context": "海德堡舊城酒吧街，夜晚喧鬧，主持人住在此"
   },
   {
     "name": "內卡河",
@@ -27,8 +27,8 @@
     "lon": 8.7,
     "country": "德國",
     "region": "歐洲",
-    "quote": "海賊王因為這邊不是那個 neca 就是一條河嗎",
-    "context": "流經海德堡的河，夏季水上活動很多"
+    "quote": "對就是海德堡因為這邊不是那個 Neckar 就是一條河嗎 然後夏天的時候水上活動真的很多",
+    "context": "流經海德堡的小河，夏季划船等水上活動很多"
   },
   {
     "name": "黑森林",
@@ -37,8 +37,8 @@
     "lon": 8.2,
     "country": "德國",
     "region": "歐洲",
-    "quote": "越野滑雪其實就是你可以把它想像我們去黑森林好了",
-    "context": "以越野滑雪為例，說明冬季戶外活動"
+    "quote": "越野滑雪其實就是你可以把它想像我們去黑森林好了 然後在黑森林那邊呢 它就是積了很多雪在地上",
+    "context": "以越野滑雪為例，雪地開出滑道，租借便宜"
   },
   {
     "name": "科隆中央車站",
@@ -47,17 +47,28 @@
     "lon": 6.9588,
     "country": "德國",
     "region": "歐洲",
-    "quote": "結果沒想到要開進科隆火車站的時候呢",
-    "context": "列車因前方故障與越軌事件被困一個半小時"
+    "quote": "結果沒想到要開進科隆火車站的時候呢 結果車長跟我們講說 前面月台的有一台火車突然壞掉",
+    "context": "去比利時途中進站受阻，前後軌道出狀況卡一個半小時"
   },
   {
-    "name": "臺北駐慕尼黑經濟文化辦事處",
-    "name_en": "Taipei Economic and Cultural Office in Munich",
+    "name": "駐德國台北代表處慕尼黑辦事處",
+    "name_en": "Taipeh Vertretung in der Bundesrepublik Deutschland, Büro München",
     "lat": 48.1496,
     "lon": 11.6155,
     "country": "德國",
     "region": "歐洲",
-    "quote": "我就打電話去給慕尼黑的德國辦事處問說",
-    "context": "以停留簽證辦理僅需3到5天對比德國行政效率"
+    "quote": "然後我那時候就打電話去給慕尼黑的德國辦事處問說 請問這樣的停留簽證要辦多久你猜要多久",
+    "context": "幫先生辦台灣停留簽證僅需3到5天，對比德國6到8週"
+  },
+  {
+    "name": "卡爾斯魯厄（卡魯）",
+    "name_en": "Karlsruhe",
+    "lat": 49.0069,
+    "lon": 8.4037,
+    "country": "德國",
+    "region": "歐洲",
+    "context": "來賓先前居住的大學城，離海德堡約50分鐘車程",
+    "quote": "沒有沒有沒有其實之前先在卡魯我不知道大家認不認識其實卡魯也是一個離海德堡 大概 50 分鐘車程的地方",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Karlsruhe_asv2022-10_img07_Schloss_Karlsruhe.jpg/330px-Karlsruhe_asv2022-10_img07_Schloss_Karlsruhe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

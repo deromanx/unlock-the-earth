@@ -6,7 +6,7 @@
     "lon": 35.91,
     "country": "約旦",
     "region": "亞洲",
-    "quote": "在約旦的首都安曼的一個山頂上的古蹟",
+    "quote": "就是他們在約旦的首都安曼的一個山頂上的古蹟 在那裡做了一個 live concert",
     "context": "約旦首都山城，Coldplay演唱會取景，交通上下坡不便"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 35.473,
     "country": "約旦",
     "region": "亞洲",
-    "quote": "它是地球上已露出的陸地最低點",
+    "quote": "它蠻酷的地方是它是地球上已露出的陸地最低點",
     "context": "海拔-424公尺，高鹽度，建議住五星級飯店"
   },
   {
@@ -26,8 +26,8 @@
     "lon": 35.444,
     "country": "約旦",
     "region": "亞洲",
-    "quote": "他雖然已經是這麼網紅的一個景點但我去的時候還是覺得It's worth it",
-    "context": "納巴泰王朝首都，巖壁神殿古城，至少需三天",
+    "quote": "它裡面有非常非常多的神殿然後古陵墓還有羅馬競技場還有修道院 然後全部幾乎都是直接就是從岩壁上面鑿出來的",
+    "context": "納巴泰王朝首都，岩壁鑿出的古城，建議排三天",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/330px-Al_Deir_Petra.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -37,7 +37,7 @@
     "lon": 35.451,
     "country": "約旦",
     "region": "亞洲",
-    "quote": "大家會拍的景點就是那一個叫做Treasury",
+    "quote": "它號稱有寶藏在裡面嘛對不對 就是大家會拍的都是一個那個很漂亮很雄偉的神殿",
     "context": "佩特拉最著名的打卡神殿"
   },
   {
@@ -47,7 +47,7 @@
     "lon": 35.456,
     "country": "約旦",
     "region": "亞洲",
-    "quote": "Petra旁邊有一個Little Petra小佩特拉",
+    "quote": "但 Petra 旁邊有一個 little Petra 小佩特拉 它是一個比較小的古蹟",
     "context": "附近較小的古蹟，騎馬行程目的地"
   },
   {
@@ -57,8 +57,8 @@
     "lon": 35.42,
     "country": "約旦",
     "region": "亞洲",
-    "quote": "約旦它其實有一座非常漂亮雄偉的沙漠叫做瓦蒂倫沙漠",
-    "context": "電影取景沙漠，貝都因營地，巖山高聳"
+    "quote": "但是瓦地倫的岩山是可以到幾千公尺的 它是認真的一個山",
+    "context": "電影取景沙漠，貝都因營地，岩山高聳"
   },
   {
     "name": "亞倫之墓",
@@ -67,18 +67,18 @@
     "lon": 35.396,
     "country": "約旦",
     "region": "亞洲",
-    "quote": "亞倫有一個陵墓然後據說那個陵墓就在佩特拉的附近",
-    "context": "布克哈特藉口獻祭山羊而發現佩特拉"
+    "quote": "總之亞倫有一個陵墓 然後據說那個陵墓就在佩特拉的附近這樣子",
+    "context": "瑞士探險家藉口獻祭山羊，途中發現佩特拉"
   },
   {
     "name": "阿布辛貝神殿",
-    "name_en": "Abu Simbel",
+    "name_en": "Abu Simbel Temples",
     "lat": 22.337,
     "lon": 31.626,
     "country": "埃及",
     "region": "非洲",
-    "quote": "阿布星輩是他發現的",
-    "context": "布克哈特沿尼羅河上行發現的古蹟"
+    "quote": "然後因為阿布辛貝 就像佩特拉一樣其實埃及大部分的古蹟都是埋在沙子底下就是",
+    "context": "同一位探險家沿尼羅河上行近蘇丹邊界時發現"
   },
   {
     "name": "約旦河",
@@ -87,7 +87,18 @@
     "lon": 35.545,
     "country": "約旦",
     "region": "亞洲",
-    "quote": "它唯一的水源來源就是約旦河",
+    "quote": "但因為近幾年就是約旦河周圍的國家都在取約旦河的水來灌溉他們的土地",
     "context": "死海唯一水源，被上游國家取水灌溉"
+  },
+  {
+    "name": "瓦地穆薩",
+    "name_en": "Wadi Musa",
+    "lat": 30.322,
+    "lon": 35.479,
+    "country": "約旦",
+    "region": "亞洲",
+    "context": "佩特拉所在山區小鎮，夜晚涼爽，作者住三晚",
+    "quote": "因為佩特拉它其實也是一個山城 它在一個地方叫做 Wadi Musa 然後它也是一個山區",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Wadi_Musa%2C_Jordan.jpg/330px-Wadi_Musa%2C_Jordan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

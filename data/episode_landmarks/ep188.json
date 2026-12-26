@@ -6,7 +6,7 @@
     "lon": -1.308,
     "country": "英國",
     "region": "歐洲",
-    "quote": "就是有地方叫Winchester",
+    "quote": "就為什麼會特別提到 Winchester 是因為它曾經是英國的首都 Winchester 以前是英國的首都",
     "context": "中世紀英格蘭首都，旅程起點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Winchester_Montage.jpg/330px-Winchester_Montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": -1.3195,
     "country": "英國",
     "region": "歐洲",
-    "quote": "那張圓桌到現在還在",
+    "quote": "所以到現場你到現在還是可以看得到那張圓桌 它就直接在牆壁上",
     "context": "牆上懸掛號稱亞瑟王的圓桌"
   },
   {
@@ -27,7 +27,7 @@
     "lon": -1.3133,
     "country": "英國",
     "region": "歐洲",
-    "quote": "你同樣可以看到有一個很大教堂",
+    "quote": "然後它除了剛剛我講說 Winchester 的 cathedral 可以去看 它很大一個 然後它長得很英國教堂",
     "context": "主教座堂，河岸草地步道旁"
   },
   {
@@ -37,7 +37,7 @@
     "lon": -1.4,
     "country": "英國",
     "region": "歐洲",
-    "quote": "它有全世界最長的碼頭鐵路",
+    "quote": "它是一個很有趣的地方就是 它有全世界最長的碼頭鐵路",
     "context": "可徒步走入海中的碼頭鐵軌",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Hythe_Pier_May_2026.jpg/330px-Hythe_Pier_May_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -48,17 +48,17 @@
     "lon": -1.58,
     "country": "英國",
     "region": "歐洲",
-    "quote": "全英國最新的國家公園叫做新森林國家公園",
+    "quote": "它有一個全英國最新的國家公園叫做新森林國家公園叫 New Forest",
     "context": "歷史悠久的森林，童話靈感來源"
   },
   {
-    "name": "林赫斯特",
+    "name": "林德赫斯特",
     "name_en": "Lyndhurst",
     "lat": 50.8708,
     "lon": -1.5467,
     "country": "英國",
     "region": "歐洲",
-    "quote": "你可以到一個叫Lindhurst",
+    "quote": "你可以到一個叫做 Lyndhurst 它這算是國家公園的正中心的一個行政中心",
     "context": "新森林行政中心，愛麗絲原型居住地"
   },
   {
@@ -68,7 +68,7 @@
     "lon": -1.4044,
     "country": "英國",
     "region": "歐洲",
-    "quote": "像Southampton 南安普頓",
+    "quote": "Southampton 在那邊是港口區 就是一個很大海灣 然後那邊有蠻多的有名的沙灘",
     "context": "港口城市，前往外島的出發點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/View_across_Ocean_Village_Marina_%28geograph_5432669%29.jpg/330px-View_across_Ocean_Village_Marina_%28geograph_5432669%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -79,7 +79,7 @@
     "lon": -1.0912,
     "country": "英國",
     "region": "歐洲",
-    "quote": "普茲茅斯很有名的軍港",
+    "quote": "它是普茲茅斯就是一個英國 你可以把它講做英國海軍的根據地",
     "context": "英國海軍本營，可看軍艦",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Portsmouth_Guildhall_-_geograph.org.uk_-_5431834.jpg/330px-Portsmouth_Guildhall_-_geograph.org.uk_-_5431834.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -90,7 +90,7 @@
     "lon": -1.3047,
     "country": "英國",
     "region": "歐洲",
-    "quote": "英格蘭最大的外島之地叫Isle of White",
+    "quote": "他們那邊有一個很有名的叫懷特島音樂祭叫 The Festival of Isle of Wight",
     "context": "以音樂節聞名的外島",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/IsleOfWightFromTheISS.jpg/330px-IsleOfWightFromTheISS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -101,7 +101,7 @@
     "lon": -1.7945,
     "country": "英國",
     "region": "歐洲",
-    "quote": "你可以走到一個地方叫Southbury",
+    "quote": "它以前的舊名不是叫 Salisbury 它的舊名稱叫做 New Sarum New Sarum",
     "context": "大憲章與最高尖塔所在城市",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/The_Wardrobe%2C_Salisbury.jpg/330px-The_Wardrobe%2C_Salisbury.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -112,8 +112,8 @@
     "lon": -1.8033,
     "country": "英國",
     "region": "歐洲",
-    "quote": "有New Sarum就一定會有Old Sarum",
-    "context": "索爾茲伯裡前身的古居住地",
+    "quote": "但是到後來慢慢慢慢那個居民南遷 他們就到 Old Sarum 這個地方 然後定居",
+    "context": "索爾茲伯里前身的古居住地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Aerial_photograph_of_Old_Sarum_site%2C_on_departure_from_Old_Sarum_airfield.jpg/330px-Aerial_photograph_of_Old_Sarum_site%2C_on_departure_from_Old_Sarum_airfield.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -123,8 +123,8 @@
     "lon": -1.7978,
     "country": "英國",
     "region": "歐洲",
-    "quote": "其中一個正本是放在Southbury Cascade",
-    "context": "藏大憲章正本，英國最高尖塔",
+    "quote": "而且 Salisbury 的那個大教堂本身就很漂亮 它是有目前英格蘭境內的教堂裡面最高的尖塔",
+    "context": "藏大憲章正本，英格蘭最高尖塔",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/SalisburyCathedral-wyrdlight-EastExt.jpg/330px-SalisburyCathedral-wyrdlight-EastExt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -134,8 +134,8 @@
     "lon": -1.8262,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在巨石鎮開趴",
-    "context": "夏至開放，作者親身參與派對",
+    "quote": "你知道每年的時候也只有這個時候巨石陣會開放 把所有的圍欄都撤掉 讓人可以進去",
+    "context": "夏至限定開放入內，大飛親身參與派對",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/330px-Stonehenge2007_07_30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -145,7 +145,7 @@
     "lon": -2.359,
     "country": "英國",
     "region": "歐洲",
-    "quote": "巴斯很有名是什麼 溫泉大澡堂",
+    "quote": "巴斯很有名是什麼溫泉浴 就是溫泉大澡堂 然後有羅馬人留下來的遺跡",
     "context": "羅馬浴場，倫敦一日遊熱門點"
   },
   {
@@ -155,7 +155,7 @@
     "lon": -2.3671,
     "country": "英國",
     "region": "歐洲",
-    "quote": "那個很壯觀的Royal Crescent",
+    "quote": "有很壯觀的那個 Royal Crescent 那個就是一個半圓形的建築物那邊",
     "context": "巴斯半圓形建築"
   },
   {
@@ -165,7 +165,7 @@
     "lon": -2.1977,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他們一個地方叫做Golden Hill",
+    "quote": "我真的去過現場真的跟那個電影那個老畫面一模一樣沒有變過 它就是一個往下彎的一條路它有點坡度",
     "context": "老電影經典結尾取景的下坡石板路"
   },
   {
@@ -175,8 +175,8 @@
     "lon": -1.8808,
     "country": "英國",
     "region": "歐洲",
-    "quote": "就是我的老本營之一 博恩茅斯",
-    "context": "夏季海灘度假城市，作者留學處"
+    "quote": "它在夏天的時候我現在剛跟尚傑講它是一個完美的天堂 它有全 England 最長的海灘就是白沙海灘",
+    "context": "夏季海灘度假城市，大飛留學處"
   },
   {
     "name": "普爾",
@@ -185,7 +185,7 @@
     "lon": -1.9872,
     "country": "英國",
     "region": "歐洲",
-    "quote": "普爾跟博文毛斯其實是一個都會區",
+    "quote": "然後它有名的地方是在於說普爾它除了是傳統上 也是羅馬人的貿易路線跟港口之一",
     "context": "港口與海灣，奧運帆船比賽地"
   },
   {
@@ -195,7 +195,7 @@
     "lon": -1.9411,
     "country": "英國",
     "region": "歐洲",
-    "quote": "叫Sandbanks",
+    "quote": "不愧是常年多年全英國地價最貴的地方 不是倫敦 在這個地方",
     "context": "名人豪宅區，英國地價最貴之地"
   },
   {
@@ -205,7 +205,7 @@
     "lon": -1.9606,
     "country": "英國",
     "region": "歐洲",
-    "quote": "它叫Bron Sea Island",
+    "quote": "就是在 Brownsea Island 上面創立童子軍在 1912 年我沒有記錯喔",
     "context": "世界童軍運動發源地"
   },
   {
@@ -215,7 +215,7 @@
     "lon": -2.45,
     "country": "英國",
     "region": "歐洲",
-    "quote": "你會去到一個地方叫做諸羅紀海岸",
+    "quote": "那為什麼會這樣命名就是因為這邊當初發現了很多恐龍化石 都是侏羅紀時候的",
     "context": "化石豐富的世界自然遺產海岸"
   },
   {
@@ -225,7 +225,7 @@
     "lon": -2.0576,
     "country": "英國",
     "region": "歐洲",
-    "quote": "有一個地方叫庫夫卡索",
+    "quote": "就是羅馬人的遺跡他們現在是一個毀壞的城堡但是因為它毀壞 它是一個破的城堡 它又是一個電影場景",
     "context": "毀壞的古堡，常作電影場景"
   },
   {
@@ -235,7 +235,7 @@
     "lon": -2.28,
     "country": "英國",
     "region": "歐洲",
-    "quote": "阿博爾勞倫斯的墓 就是那邊的人",
+    "quote": "對所以如果你對那個傳說有興趣的話 像我自己也去看過他的墓雖然這個也是超冷門的",
     "context": "阿拉伯的勞倫斯葬於此"
   }
 ]

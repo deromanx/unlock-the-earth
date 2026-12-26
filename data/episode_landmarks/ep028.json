@@ -6,8 +6,8 @@
     "lon": 138.946,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "我去的那個城鎮叫哇咪那",
-    "context": "Ben 轉機三次抵達的西巴布亞山區小鎮，是探訪部落的據點",
+    "quote": "因為我去的那個城鎮叫 Wamena 然後一下飛機那個整個感覺就是不一樣",
+    "context": "Ben 從峇里島轉三次機抵達的巴布亞省小鎮，完全沒有訊號",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Wamena%2C_Papua%2C_Indonesia_2019_09.jpg/330px-Wamena%2C_Papua%2C_Indonesia_2019_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,8 +17,8 @@
     "lon": 138.98,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "其實一下車就是他一個牌子上面寫Suroba",
-    "context": "第一個造訪的入門級部落，遇見酋長並住進茅草屋"
+    "quote": "那其實它比較應該說入門階級的吧 它其實搭公車只要半個小時",
+    "context": "第一個造訪的入門級部落，遇見酋長並住進內有帳篷的茅草屋"
   },
   {
     "name": "歐比亞部落",
@@ -27,18 +27,18 @@
     "lon": 138.97,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "第二個就是歐比亞",
-    "context": "觀光化程度更高的第二個部落，竟然有免費 WiFi"
+    "quote": "因為我剛剛不是說在那個 Wamena 那個小鎮是完全沒有收訊的嗎 結果我到那個 Obia 有 wifi",
+    "context": "比蘇羅巴更深山也更觀光化的第二個部落，竟有免費 WiFi"
   },
   {
     "name": "吉巴馬小巴站",
-    "name_en": "Kibama Bus Station",
+    "name_en": "Jibama",
     "lat": -4.085,
     "lon": 138.94,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "他名字叫吉巴馬",
-    "context": "前往部落搭乘小巴的起點，溝通困難"
+    "quote": "因為那個公車站其實還滿好玩的它名字叫吉巴馬",
+    "context": "瓦梅納搭小巴前往部落的車站，問路半小時沒人聽懂"
   },
   {
     "name": "巴列姆山谷",
@@ -47,7 +47,17 @@
     "lon": 138.95,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "他們叫那個就是三谷節吧",
-    "context": "每年八月舉辦全球最大傳統原住民節慶的所在地"
+    "quote": "他們叫那個就是山谷節吧 每年八月都吸引世界各地的那種攝影師或是遊客",
+    "context": "每年八月舉辦全球最大傳統原住民節慶「山谷節」，吸引各地攝影師"
+  },
+  {
+    "name": "峇里島",
+    "name_en": "Bali",
+    "lat": -8.34,
+    "lon": 115.09,
+    "country": "印尼",
+    "region": "亞洲",
+    "context": "台灣人去印尼的首選，有人甚至不知道它屬於印尼；Ben 由此轉機",
+    "quote": "而且最扯的是還有人說我沒去過印尼 我只去過峇里島 對這個真的我每次聽到我就說 那你知道峇里島是印尼的一部分嗎"
   }
 ]

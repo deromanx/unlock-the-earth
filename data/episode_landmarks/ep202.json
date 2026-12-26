@@ -6,7 +6,7 @@
     "lon": 2.304,
     "country": "法國",
     "region": "歐洲",
-    "quote": "譬如說塞納河邊緣",
+    "quote": "那如果你不是可以出示這樣證明的你可能甚至沒有辦法進入那些區塊 譬如說塞納河邊緣 因為那邊可能會辦開幕式嘛",
     "context": "奧運開幕式舉辦處，期間實施人流管制"
   },
   {
@@ -16,7 +16,18 @@
     "lon": 2.3125,
     "country": "法國",
     "region": "歐洲",
-    "quote": "我想讓大皇宮拿來拿比賽，那我們就在這邊擊劍吧",
+    "quote": "我想讓大皇宮拿來辦比賽 那我們就在這邊擊劍吧",
     "context": "舉例說明巴黎奧運以城市地標作為賽場"
+  },
+  {
+    "name": "巴黎",
+    "name_en": "Paris",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "country": "法國",
+    "region": "歐洲",
+    "context": "來賓旅居近七年，談工作文化、罷工與城市性格",
+    "quote": "巴黎是一個它自己特色非常非常強烈的地方 包括什麼包括它的街景它的樣子是非常一致的",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

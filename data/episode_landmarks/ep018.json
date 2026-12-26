@@ -6,7 +6,7 @@
     "lon": -1.645,
     "country": "西班牙",
     "region": "歐洲",
-    "quote": "西班牙北部有一個地方叫潘普洛納",
+    "quote": "但是大家應該都會知道奔牛節 如果聽過奔牛節的話那就是奔牛節的城市",
     "context": "講者交換學生就讀的城市，以奔牛節聞名",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Monumento_a_los_Fueros_%28Pamplona%29.jpg/330px-Monumento_a_los_Fueros_%28Pamplona%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": -1.789,
     "country": "法國",
     "region": "歐洲",
-    "quote": "凌晨一點我在法國邊境下車了",
+    "quote": "然後他們就說不行 他們就說下車 所以凌晨一點我在法國邊境下車了",
     "context": "夜巴被查護照，被帶往警局的整夜驚險經歷"
   },
   {
@@ -27,7 +27,7 @@
     "lon": 13.044,
     "country": "奧地利",
     "region": "歐洲",
-    "quote": "我就說薩斯堡",
+    "quote": "然後就到薩爾斯堡的時候我就住他爸媽那 他爸媽就是一對老夫妻都退休了",
     "context": "住進沙發主人爸媽家，看見人生第一場雪"
   },
   {
@@ -37,7 +37,7 @@
     "lon": -3.704,
     "country": "西班牙",
     "region": "歐洲",
-    "quote": "一個是馬德里一個就是帕布洛娜",
+    "quote": "然後我媽覺得馬德里是大城市她覺得比較危險",
     "context": "姐妹校城市之一，講者哥哥曾在此念碩士",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Madrid_-_Sky_Bar_360%C2%BA_%28Hotel_Riu_Plaza_Espa%C3%B1a%29%2C_vistas_19.jpg/330px-Madrid_-_Sky_Bar_360%C2%BA_%28Hotel_Riu_Plaza_Espa%C3%B1a%29%2C_vistas_19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -46,9 +46,9 @@
     "name_en": "Taichung",
     "lat": 24.148,
     "lon": 120.674,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "她曾經在臺中交換的一個人",
+    "quote": "結果沒想到是他們那個女生是曾經在台中 台中 然後交換的一個人",
     "context": "奧地利沙發主人曾在臺中交換",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Taichung_skyline.png/330px-Taichung_skyline.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -59,7 +59,7 @@
     "lon": -0.128,
     "country": "英國",
     "region": "歐洲",
-    "quote": "英國倫敦的故事就是",
+    "quote": "因為倫敦就是很貴 就是就算你住青旅你也還是覺得很貴",
     "context": "第一次沙發衝浪，住在狹小房間五天",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/330px-London_Skyline_%28125508655%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

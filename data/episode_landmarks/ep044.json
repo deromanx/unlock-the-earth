@@ -6,8 +6,8 @@
     "lon": -119.206,
     "country": "美國",
     "region": "美洲",
-    "quote": "辦在內華達，美國內華達，黑石沙漠的一個短期派對的那種感覺",
-    "context": "本集主題，火人節舉辦地，沙漠中的臨時城市"
+    "quote": "火人節它就是辦在內華達美國內華達黑石沙漠的一個短期派對那種感覺",
+    "context": "本集主題，沙漠中七萬人的臨時嬉皮城市"
   },
   {
     "name": "火人節人類洗車營",
@@ -16,8 +16,8 @@
     "lon": -119.206,
     "country": "美國",
     "region": "美洲",
-    "quote": "它就寫Human Car Wash，人類的洗車這樣子",
-    "context": "迷路時遇到的營地，人幫人沖洗"
+    "quote": "這裡是我們的 human car wash camp 就是裡面就是人洗人的意思 所以你可以拿水去洗另外一個人",
+    "context": "沙塵暴迷路時遇到的營地，人幫人洗澡"
   },
   {
     "name": "雷諾",
@@ -26,18 +26,18 @@
     "lon": -119.814,
     "country": "美國",
     "region": "美洲",
-    "quote": "從San Francisco到內華達的首都，是Reno嘛",
-    "context": "前往火人節的中轉城市，需再開車進沙漠",
+    "quote": "差不多從 San Francisco 到內華達的首都是 Reno 嘛 差不多 5 個小時",
+    "context": "從舊金山開車約5小時，再塞車12小時進火人節",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Reno%2C_Nevada_%2816931715632%29.jpg/330px-Reno%2C_Nevada_%2816931715632%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "基隆外木山海埔新生地",
-    "name_en": "Waimushan Haipu Reclaimed Land, Keelung",
-    "lat": 25.185,
-    "lon": 121.693,
-    "country": "臺灣",
+    "name_en": "Waimushan Reclaimed Land, Keelung",
+    "lat": 25.159,
+    "lon": 121.711,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "基隆西岸的那個基隆外幕山海埔新生地",
+    "quote": "而且最特別的是音樂會它是舉辦在基隆西岸的基隆外木山海埔新生地",
     "context": "流浪到基隆音樂會的舉辦地點"
   },
   {
@@ -45,29 +45,29 @@
     "name_en": "Baimiweng Fort",
     "lat": 25.1555,
     "lon": 121.734,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "白米甕砲臺",
+    "quote": "那基隆西岸它除了就是我們大家都知道的那些自然景觀之外 還有許多就是歷史場景啊宗教景觀像是白米甕砲台仙洞巖基隆燈塔王爺廟築港出張所等等",
     "context": "基隆西岸的歷史場景之一"
   },
   {
     "name": "仙洞巖",
     "name_en": "Xiandong Rock Temple",
-    "lat": 25.1356,
-    "lon": 121.7538,
-    "country": "臺灣",
+    "lat": 25.1406,
+    "lon": 121.7414,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "仙洞演",
+    "quote": "那基隆西岸它除了就是我們大家都知道的那些自然景觀之外 還有許多就是歷史場景啊宗教景觀像是白米甕砲台仙洞巖基隆燈塔王爺廟築港出張所等等",
     "context": "基隆西岸的宗教景觀"
   },
   {
     "name": "基隆燈塔",
     "name_en": "Keelung Lighthouse",
-    "lat": 25.191,
-    "lon": 121.75,
-    "country": "臺灣",
+    "lat": 25.1437,
+    "lon": 121.7445,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "基隆燈塔",
+    "quote": "那基隆西岸它除了就是我們大家都知道的那些自然景觀之外 還有許多就是歷史場景啊宗教景觀像是白米甕砲台仙洞巖基隆燈塔王爺廟築港出張所等等",
     "context": "基隆西岸歷史景點之一",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2018_Keelung_Lighthouse_f.jpg/330px-2018_Keelung_Lighthouse_f.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

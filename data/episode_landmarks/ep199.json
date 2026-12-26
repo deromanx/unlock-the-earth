@@ -1,13 +1,13 @@
 [
   {
-    "name": "金沙酒店",
+    "name": "濱海灣金沙酒店",
     "name_en": "Marina Bay Sands",
     "lat": 1.2834,
     "lon": 103.8607,
     "country": "新加坡",
     "region": "亞洲",
-    "quote": "去那個金沙酒店還有那個Super Tree那個附近非常可怕",
-    "context": "作為新加坡高度發展的城市奇觀代表",
+    "quote": "你知道特別是我去年去的時候去那個金沙酒店還有那個 super tree 那附近 非常可怕就是你會感覺到說",
+    "context": "新加坡高度發展的城市奇觀代表",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Marina_Bay_Sands_%28I%29.jpg/330px-Marina_Bay_Sands_%28I%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,7 +17,7 @@
     "lon": 103.8636,
     "country": "新加坡",
     "region": "亞洲",
-    "quote": "去那個金沙酒店還有那個Super Tree那個附近非常可怕",
+    "quote": "你知道特別是我去年去的時候去那個金沙酒店還有那個 super tree 那附近 非常可怕就是你會感覺到說",
     "context": "與金沙酒店並列的城市景觀奇觀"
   },
   {
@@ -27,8 +27,8 @@
     "lon": 103.8485,
     "country": "新加坡",
     "region": "亞洲",
-    "quote": "我有看過那影片蠻震撼在新加坡的那個應該是叫National Museum",
-    "context": "館內影片呈現李光耀宣佈獨立的畫面"
+    "quote": "我有看過一個影片蠻震撼在新加坡的那個 應該是叫 national museum 還是就是他們的",
+    "context": "館內影片呈現李光耀於獨立後落淚演說"
   },
   {
     "name": "樟宜機場",
@@ -37,8 +37,8 @@
     "lon": 103.9915,
     "country": "新加坡",
     "region": "亞洲",
-    "quote": "新加坡現在是有四個航廈哦",
-    "context": "討論機場航廈多、通關自動化且繁忙",
+    "quote": "然後他們還在蓋第五航廈啦 新加坡機場應該蠻繁忙的 非常繁忙而且很快速幾乎是什麼鬼東西都有",
+    "context": "四個航廈、還在蓋第五航廈，非常繁忙",
     "image": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Changi_Airport_logo.svg/330px-Changi_Airport_logo.svg.png"
   }
 ]

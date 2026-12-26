@@ -6,27 +6,27 @@
     "lon": 99.623,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "美思樂是太北孤軍華人村最大的地方",
+    "quote": "然後後來才知道說其實美斯樂這個地方其實不只美斯樂只是美斯樂是泰北孤軍華人村最大的地方",
     "context": "泰北孤軍後裔最大華人村，節目核心地點"
   },
   {
     "name": "帕黨村",
-    "name_en": "Pha Dang Village",
-    "lat": 20.348,
-    "lon": 99.887,
+    "name_en": "Ban Pha Tang",
+    "lat": 19.98,
+    "lon": 100.43,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "帕黨村是在泰國跟遼國的邊界",
-    "context": "孤軍與泰共交火戰場所在的邊境華人村"
+    "quote": "帕黨村是在泰國跟寮國的邊界 帕黨村是曾經孤軍跟泰共交火的戰場就在帕黨村 其中一個戰場就在帕黨村",
+    "context": "泰寮邊界華人村，孤軍與泰共交火戰場"
   },
   {
     "name": "102高地",
-    "name_en": "Hill 102 (Doi Pha Dang)",
-    "lat": 20.355,
-    "lon": 99.878,
+    "name_en": "Noen 102",
+    "lat": 19.98,
+    "lon": 100.44,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "帕黨村的有一個叫做102高地",
+    "quote": "因為那地方是看雲海看風景很漂亮的景點 但過去那個地方是 殺戮戰場",
     "context": "昔日戰場，今為看雲海景點"
   },
   {
@@ -36,7 +36,7 @@
     "lon": 99.833,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "我就在青萊那邊 我就親自到了美思了",
+    "quote": "你說從清萊的市區 搭雙條車上山 先搭公車到半山腰再轉雙條車上到美斯樂",
     "context": "前往美斯樂的轉運起點"
   },
   {
@@ -46,18 +46,19 @@
     "lon": 100.083,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "因為這是所謂的金三角區域",
+    "quote": "因為這是所謂的金三角區域對不對 它就在金三角邊區 毒品的種植跟販運其實在這邊過去曾經有一段輝煌的歷史",
     "context": "鴉片產區，孤軍曾護運並後轉型種茶"
   },
   {
     "name": "考科考牙山",
-    "name_en": "Khao Khor",
+    "name_en": "Khao Kho",
     "lat": 16.633,
     "lon": 101.083,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "最終就是在考科考牙山戰役",
-    "context": "孤軍協助泰國擊敗泰共的關鍵戰役"
+    "quote": "所以他前後大概參加過了六場戰役 然後最終就是在考科考牙山戰役順利的把 把泰共給打爆了這樣",
+    "context": "孤軍協助泰國擊敗泰共的關鍵戰役",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Kho_Mountain.jpg/330px-Kho_Mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "大其力",
@@ -66,7 +67,7 @@
     "lon": 99.883,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "他們是在大麒麟打勝仗",
+    "quote": "就是到那個地方叫哪裡啊 大其力啊 大其力他們是在大其力打勝仗",
     "context": "孤軍大勝緬軍、震驚東南亞之地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Wat_Phra_Dhatu_Doi_Wao_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B9%80%E0%B8%A7%E0%B8%B2_%28October_2021%29_-_img_07.jpg/330px-Wat_Phra_Dhatu_Doi_Wao_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B9%80%E0%B8%A7%E0%B8%B2_%28October_2021%29_-_img_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

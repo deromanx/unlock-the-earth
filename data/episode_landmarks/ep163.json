@@ -6,7 +6,7 @@
     "lon": -1.404,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我們的母港是南安普敦",
+    "quote": "對起始點都在那裡乘客上下或者是像我們船員要回家或是上船都是基本上就是在南安普敦",
     "context": "郵輪12天航程的起訖母港，船員乘客上下船處",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/View_across_Ocean_Village_Marina_%28geograph_5432669%29.jpg/330px-View_across_Ocean_Village_Marina_%28geograph_5432669%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": -3.2,
     "country": "英國",
     "region": "歐洲",
-    "quote": "很多客人來真的就是有想要想走郵輪就是為了要去那個奧克尼群島",
+    "quote": "想走遊輪就是為了要去那個奧克尼群島 因為那裡真的是你好像很難抵達欸",
     "context": "航線最北點，風大天冷，乘客特地為此搭船"
   },
   {
@@ -27,8 +27,8 @@
     "lon": 0.107,
     "country": "法國",
     "region": "歐洲",
-    "quote": "會停法國的第二大港叫做The Huff",
-    "context": "返航前停靠港，美國乘客由此一日遊巴黎",
+    "quote": "對對對然後就是我們會回去南安普敦之前會停法國的第二大港叫做 Le Havre",
+    "context": "返航南安普敦前停靠港，乘客由此一日遊巴黎",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Panorama_of_Le_Havre%2C_September_2019.jpg/330px-Panorama_of_Le_Havre%2C_September_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -38,7 +38,7 @@
     "lon": -4.225,
     "country": "英國",
     "region": "歐洲",
-    "quote": "Inverness就是算是基本上算是整個蘇格蘭最北邊的一個大城市",
+    "quote": "Inverness 就是算是 基本上算是整個蘇格蘭最北邊的一個大城市",
     "context": "蘇格蘭高地航點，蘇格蘭最北大城",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Inverness_Castle%2C_Scotland_-_Diliff.jpg/330px-Inverness_Castle%2C_Scotland_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -49,7 +49,7 @@
     "lon": -4.252,
     "country": "英國",
     "region": "歐洲",
-    "quote": "蘇格蘭就是會有Glasgow啊",
+    "quote": "然後再往上會有一些很特別的蘇格蘭就是會有 Glasgow 就是因為蘇格蘭兩大城一個是愛丁堡一個就是 Glasgow 這樣",
     "context": "蘇格蘭兩大城之一，航線停靠港",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Glasgow_-_aerial_-_2025-04-17_14.jpg/330px-Glasgow_-_aerial_-_2025-04-17_14.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -60,7 +60,7 @@
     "lon": -3.188,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我們就一樣會走愛丁堡啊就是很多人愛丁堡很多人去過",
+    "quote": "然後我們都一樣會走愛丁堡 就是很多人 愛丁堡很多人去過但是就是也是遊客的熱愛景點之一",
     "context": "遊客熱愛的蘇格蘭景點，航線停靠港",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Skyline_of_Edinburgh.jpg/330px-Skyline_of_Edinburgh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -71,7 +71,7 @@
     "lon": -5.93,
     "country": "英國",
     "region": "歐洲",
-    "quote": "北愛爾蘭首都叫做Belfast",
+    "quote": "像利物浦然後有一個是在北愛爾蘭的北愛爾蘭首都叫做 Belfast",
     "context": "北愛爾蘭首府，航線停靠港",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Belfast_Skyline_City_Quays.png/330px-Belfast_Skyline_City_Quays.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -82,8 +82,8 @@
     "lon": -8.299,
     "country": "愛爾蘭",
     "region": "歐洲",
-    "quote": "一個是COVE就是COBH",
-    "context": "愛爾蘭停靠港之一",
+    "quote": "就會還會有兩個港口就是開到愛爾蘭去 一個是 Cobh",
+    "context": "愛爾蘭停靠港之一，愛爾蘭念法近cove",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Cobh.jpg/330px-Cobh.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -93,7 +93,7 @@
     "lon": -6.26,
     "country": "愛爾蘭",
     "region": "歐洲",
-    "quote": "另外一個就是大家熟悉的都柏林",
+    "quote": "然後另外一個就是大家熟悉的都柏林 這兩個是我們會停的愛爾蘭港口",
     "context": "愛爾蘭停靠港之一"
   },
   {
@@ -103,18 +103,18 @@
     "lon": -2.992,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在網上就是會有利物圖啊就是有些大家比較熟悉的",
-    "context": "航線上的英國港口"
+    "quote": "然後再往上就是會有利物浦啊就是有些大家比較熟悉的",
+    "context": "航線上大家較熟悉的英國港口"
   },
   {
     "name": "根西島",
     "name_en": "Guernsey",
     "lat": 49.455,
     "lon": -2.536,
-    "country": "英國",
+    "country": "英國皇家屬地",
     "region": "歐洲",
-    "quote": "經過Gurrency一個島叫Gurrency",
-    "context": "航線經過的英倫海峽島嶼"
+    "quote": "然後就是再往上會經過 Guernsey 一個島叫 Guernsey",
+    "context": "從南安普敦北上途經的島嶼"
   },
   {
     "name": "巴黎",
@@ -123,8 +123,8 @@
     "lon": 2.352,
     "country": "法國",
     "region": "歐洲",
-    "quote": "很多美國人來就是為了要去巴黎巴黎一日遊",
-    "context": "從勒哈佛出發的熱門一日遊行程",
+    "quote": "所以很多美國人來就是為了要去巴黎 巴黎一日遊 對對對他們就是報那個行程然後就是一定要去趟巴黎這樣",
+    "context": "從勒哈佛出發的熱門一日遊，行程最貴200多美金",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

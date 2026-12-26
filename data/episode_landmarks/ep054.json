@@ -6,8 +6,8 @@
     "lon": -43.126,
     "country": "巴西",
     "region": "美洲",
-    "quote": "然後在沙漠裡面的千島湖對不對",
-    "context": "雨季沙丘間形成千島湖，作者獨自租車前往",
+    "quote": "所以它是一個很奇特的景色 所以如果你找一個至高點的話你看下去就是沙漠裡面有湖 然後沙漠旁邊是海這樣",
+    "context": "雨季時沙漠窪地積水成千島湖，沙漠旁就是海；作者獨自租車前往",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Len%C3%A7%C3%B3is_Maranhenses_2018.jpg/330px-Len%C3%A7%C3%B3is_Maranhenses_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,8 +17,8 @@
     "lon": -44.303,
     "country": "巴西",
     "region": "美洲",
-    "quote": "有一個叫做South Louis的城市",
-    "context": "前往沙漠湖泊景點的出發城市，需再開車數小時"
+    "quote": "就是我那時候已經在北方但還有一個更北 就是基本上是巴西最北的那個地方 有一個叫做 São Luís 的城市",
+    "context": "巴西最北部城市，作者半夜抵達後再開車三四小時到沙漠湖泊景點"
   },
   {
     "name": "歐魯普雷圖",
@@ -27,8 +27,8 @@
     "lon": -43.504,
     "country": "巴西",
     "region": "美洲",
-    "quote": "那個小鎮它非常的漂亮",
-    "context": "寶石小鎮，疑為帝王topaz產地，作者在寶石店遇黑幫老大",
+    "quote": "那個小鎮它非常的漂亮 裡面是很歐洲的那種房子的樣子 然後東西都小小然後很精緻",
+    "context": "出產帝王玉的歐式寶石小鎮，作者在寶石店地窖遇黑幫老大般的老闆",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Conjunto_arquitet%C3%B4nico_e_urban%C3%ADstico_de_Ouro_Preto.JPG/330px-Conjunto_arquitet%C3%B4nico_e_urban%C3%ADstico_de_Ouro_Preto.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

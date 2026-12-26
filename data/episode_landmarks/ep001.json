@@ -6,29 +6,29 @@
     "lon": 102.6191,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "永珍的凱旋門屌打巴黎凱旋門一百倍",
+    "quote": "但是它的風格本身是很寮式 而且很佛教元素的 你走進去看它那個裡面很多佛雕就是那種佛祖",
     "context": "永珍必訪地標，四面皆門、融合佛教浮雕，門票親民",
     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/330px-Vientiane_-_Patuxai_-_0003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "塔鑾寺",
+    "name": "塔鑾",
     "name_en": "Pha That Luang",
-    "lat": 17.9885,
-    "lon": 102.636,
+    "lat": 17.9763,
+    "lon": 102.6347,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "塔鸞就是一個金到極限的金",
+    "quote": "可是那塔鑾的金真的是 你看到它是一個很勻稱它不會反光 它是那種霧面金",
     "context": "永珍金碧輝煌的佛寺，霧面金很有質感",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pha_That_Luang%2C_July_2023.jpg/330px-Pha_That_Luang%2C_July_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "泰寮友誼大橋",
     "name_en": "Thai–Lao Friendship Bridge",
-    "lat": 17.8975,
-    "lon": 102.7343,
+    "lat": 17.8786,
+    "lon": 102.7136,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "我們就徒步過橋",
+    "quote": "那穿過那個泰寮友誼大橋 其實這個世界上還蠻多這種友誼大橋的存在 那泰寮友誼大橋就是澳洲蓋的",
     "context": "徒步跨越湄公河過境，由澳洲出資興建"
   },
   {
@@ -38,8 +38,8 @@
     "lon": 102.742,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "它有個城市叫郎開",
-    "context": "泰寮邊境城市，火車終點站",
+    "quote": "因為泰寮的邊境它是用湄公河切開 所以廊開在這一端 永珍就在另外一端",
+    "context": "泰寮邊境城市，火車終點站，與永珍隔湄公河",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nong_Khai_Old_City_Hall.jpg/330px-Nong_Khai_Old_City_Hall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -49,7 +49,7 @@
     "lon": 103.1029,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "到一個叫武裡南的地方",
+    "quote": "欸如果你去過吳哥窟的話你可能會覺得那邊很 low 因為它就是一個小吳哥窟就縮小這樣子",
     "context": "旅程第一站，有小吳哥風格的高棉寺廟遺跡",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Administration_building%2C_Buriram_Hospital_-_%E0%B8%AD%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2_%E0%B8%A3%E0%B8%9E.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C.jpg/330px-Administration_building%2C_Buriram_Hospital_-_%E0%B8%AD%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A3%E0%B8%AD%E0%B8%B3%E0%B8%99%E0%B8%A7%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%81%E0%B9%88%E0%B8%B2_%E0%B8%A3%E0%B8%9E.%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%A1%E0%B8%A2%E0%B9%8C.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -60,7 +60,7 @@
     "lon": 2.295,
     "country": "法國",
     "region": "歐洲",
-    "quote": "你有去過凱旋門巴黎凱旋門嗎",
+    "quote": "沒有因為巴黎的凱旋門我跟你講 旁邊的那個圓環就是川流不息 因為就會塞到很煩",
     "context": "與永珍凱旋門比較，門票與環境",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg/330px-Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -69,9 +69,20 @@
     "name_en": "Beitou",
     "lat": 25.1368,
     "lon": 121.506,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "有一天我們去北投",
-    "context": "帶寮國朋友諾耶遊臺灣，第一次吃麥當勞"
+    "quote": "然後後來有一天我們去北投 大家就一起去這樣 然後到了北投車站出來之後要吃午餐",
+    "context": "帶寮國朋友 Noi 遊台灣，第一次吃麥當勞"
+  },
+  {
+    "name": "永珍",
+    "name_en": "Vientiane",
+    "lat": 17.9757,
+    "lon": 102.6331,
+    "country": "寮國",
+    "region": "亞洲",
+    "context": "寮國首都，車少清閒、有生活感的小清新城市",
+    "quote": "然後路邊就是小小咖啡廳然後行道樹 然後大家你知道吧就是自在在那邊走路",
+    "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/330px-Vientiane_-_Patuxai_-_0003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

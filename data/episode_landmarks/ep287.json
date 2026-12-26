@@ -6,8 +6,8 @@
     "lon": -21.942,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "你們是從雷克亞維克出發",
-    "context": "自駕露營車環島的起點與終點",
+    "quote": "然後我們就從雷克雅維克先住了一天 然後我們就開始順時針的方向走冰島",
+    "context": "環島起點先住一天，最後一天回到此地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Reykjav%C3%ADk%2C_view_from_Hallgr%C3%ADmskirkja_%282%29.jpg/330px-Reykjav%C3%ADk%2C_view_from_Hallgr%C3%ADmskirkja_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,28 +17,28 @@
     "lon": -22.605,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "我們就搭到它的最大的機場KEF",
-    "context": "抵達冰島的機場，租車後折返處理車底問題"
+    "quote": "因為我們就搭到那個 它的最大的那個機場 KEF",
+    "context": "抵達的最大機場，首日開車去接 Joy"
   },
   {
     "name": "海豹海灘",
-    "name_en": "Seal Beach (Ytri Tunga)",
-    "lat": 64.8,
-    "lon": -23.0,
+    "name_en": "Ytri Tunga",
+    "lat": 64.804,
+    "lon": -23.081,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "海豹最常出沒的海灘",
-    "context": "安靜觀賞野生海豹，只需付停車費"
+    "quote": "然後它有一個地方是海豹最常出沒的海灘 然後那個海灘的體驗我覺得超讚的",
+    "context": "安靜區觀賞野生海豹逾一小時，只付停車費"
   },
   {
-    "name": "基爾丘山",
+    "name": "教會山",
     "name_en": "Kirkjufell",
     "lat": 64.943,
     "lon": -23.307,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "那個露營區在教會山附近",
-    "context": "露營區鄰近的知名景點"
+    "quote": "然後那邊的話就是在那個露營區在教會山附近 就是也是一個很有名的其中一個景點",
+    "context": "第二晚露營區鄰近的知名景點"
   },
   {
     "name": "阿克雷里",
@@ -47,8 +47,8 @@
     "lon": -18.088,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "北邊有一個比較大的鎮叫做阿克雷裡",
-    "context": "北部大鎮，逢週年慶典，體驗社區泳池"
+    "quote": "反正它是北邊算是比較大的小鎮 然後我們剛好到的那一天是他們那個小鎮不知道幾週年的 festival",
+    "context": "北部大鎮逢週年慶，垃圾桶穿毛衣、紅燈是愛心"
   },
   {
     "name": "阿克雷里社區游泳池",
@@ -57,8 +57,8 @@
     "lon": -18.093,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "冰島他們覺得最好玩的社區游泳池",
-    "context": "體驗在地人泡池與滑水道"
+    "quote": "他就提到說為什麼大家會很推那個 swimming pool 是因為他們的滑水道很好玩",
+    "context": "與居民泡 38 度戶外池，滑水道玩四五趟"
   },
   {
     "name": "眾神瀑布",
@@ -67,8 +67,8 @@
     "lon": -17.55,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "那個小鎮很接近眾神瀑布",
-    "context": "壯麗瀑布，僅簡短提及"
+    "quote": "眾神瀑布就是很壯麗 就是基本上應該都會去",
+    "context": "壯麗瀑布，基本上都會去，僅簡短提及"
   },
   {
     "name": "米湖地熱區",
@@ -77,8 +77,8 @@
     "lon": -16.808,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "那個地熱區我們去的時候已經黃昏了",
-    "context": "黃昏粉紅天空下宛如外星的地熱區"
+    "quote": "就是正常人拍照可能都藍天然後配就是地上在冒煙的那些地熱 但我們去的時候因為黃昏所以剛好是粉紅色的天空",
+    "context": "黃昏粉紅天空與大月亮下，宛如外太空"
   },
   {
     "name": "胡薩維克",
@@ -87,38 +87,38 @@
     "lon": -17.338,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "我們有到他的一個小鎮叫做Hukavik",
-    "context": "賞鯨小鎮，搭木船出海看座頭鯨"
+    "quote": "反正就是賞鯨 就是看鯨魚的小鎮 所以算蠻有名的",
+    "context": "賞鯨小鎮，搭木船出海三小時，見到三次座頭鯨"
   },
   {
-    "name": "海雀海角",
-    "name_en": "Puffin Cape (Latrabjarg)",
-    "lat": 65.5,
-    "lon": -24.53,
+    "name": "海鸚海角",
+    "name_en": "Hafnarhólmi",
+    "lat": 65.537,
+    "lon": -13.817,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "為了要去看那個puffing最常出現的那個海角",
-    "context": "開兩小時車前往卻沒看到海雀"
+    "quote": "而且我們就為了要去看那個 puffin 最常出現的那個海角 我們需要再從我們原本地方開車開兩個小時去",
+    "context": "開兩小時陡下山路前往，飄雨中沒看到海鸚"
   },
   {
     "name": "冰川健行地點",
-    "name_en": "Glacier hike (Vatnajokull area)",
+    "name_en": "",
     "lat": 64.0,
     "lon": -16.8,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "我們冰川劍情是選五個小時的",
-    "context": "五小時冰川健行，含冰斧冰爪與攀降"
+    "quote": "因為那個冰會有白色的 然後藍色的黑色的 黑色就是有一些那個泥沙在上面",
+    "context": "五小時健行，配冰斧冰爪、喝山泉水、體驗攀降"
   },
   {
     "name": "冰河湖",
-    "name_en": "Jokulsarlon Glacier Lagoon",
+    "name_en": "Jökulsárlón Glacier Lagoon",
     "lat": 64.048,
     "lon": -16.18,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "比如說看冰河湖",
-    "context": "南部大景點，見證冰川融化"
+    "quote": "然後以前其實都是冰但現在融化超快 所以我覺得看冰河湖跟冰川的時候你就會覺得你真的要趕快來冰島",
+    "context": "南部大景點，見證冰川快速融化"
   },
   {
     "name": "格利穆爾瀑布",
@@ -127,8 +127,8 @@
     "lon": -21.254,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "好像是冰島第二高的瀑布叫Glimmer",
-    "context": "健行約三十分鐘，景色如仙境"
+    "quote": "然後那時候我們在第一天的時候其實有健行去一個好像是冰島第二高的瀑布叫 Glymur",
+    "context": "首日健行約三十分鐘，像仙境，心中 top one"
   },
   {
     "name": "雷克雅達魯爾野溪溫泉",
@@ -137,17 +137,37 @@
     "lon": -21.2,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "最後一個野溪溫泉",
-    "context": "健行一小時抵達免費野溪溫泉"
+    "quote": "我們就真的到了野溪溫泉真的差不多走一個多小時 但是找到那種很感動耶 你就會覺得可以泡溫泉了",
+    "context": "健行一小時抵達免費野溪溫泉，只付停車費"
   },
   {
-    "name": "紅色小屋",
-    "name_en": "Red Church (Hofsosskirkja area)",
-    "lat": 65.0,
-    "lon": -19.0,
+    "name": "驗光小紅屋",
+    "name_en": "",
+    "lat": 64.85,
+    "lon": -23.3,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "大家都說很像梁世麗的小紅屋",
-    "context": "路邊小紅屋頂，原為教堂，等車離開拍照"
+    "quote": "大家都說很像驗視力的小紅屋 就是你去配眼鏡的時候",
+    "context": "像驗光機畫面的紅屋頂，原是教堂，等車時結識印度夫妻"
+  },
+  {
+    "name": "阿克雷里最老冰淇淋店",
+    "name_en": "Brynja",
+    "lat": 65.6712,
+    "lon": -18.0857,
+    "country": "冰島",
+    "region": "歐洲",
+    "context": "據說冰島最老冰淇淋店，吃起來像台中豐仁冰",
+    "quote": "然後那個小鎮還有一間據說是冰島最老的冰淇淋店 但是我們去吃覺得還好"
+  },
+  {
+    "name": "冰島陰莖博物館",
+    "name_en": "Icelandic Phallological Museum",
+    "lat": 64.1486,
+    "lon": -21.9367,
+    "country": "冰島",
+    "region": "歐洲",
+    "context": "展示各種生物陰莖，門票逾千元台幣作罷",
+    "quote": "而且它有一個是陰莖博物館就是超酷的 就是各種生物的雞雞"
   }
 ]

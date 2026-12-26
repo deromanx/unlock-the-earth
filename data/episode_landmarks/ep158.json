@@ -6,7 +6,7 @@
     "lon": 31.001,
     "country": "埃及",
     "region": "非洲",
-    "quote": "其實前面的半年在坦塔",
+    "quote": "一般人不會知道它就是介於開羅跟亞歷山卓中間的一個小小的農業城市因為那個是我大學就在坦塔大學附設的語言中心我在那邊讀書",
     "context": "講者初到埃及留學的農業小城，位於開羅與亞歷山卓之間"
   },
   {
@@ -16,7 +16,18 @@
     "lon": 31.0,
     "country": "埃及",
     "region": "非洲",
-    "quote": "就是尼羅河三角洲那個地帶",
+    "quote": "對也不是天龍國但是他們的確把那個地方就是尼羅河三角洲那個地帶農業城市那個地帶他們把他們叫做 Falaheen",
     "context": "農業地帶，開羅人稱當地人為法拉興（農夫）"
+  },
+  {
+    "name": "開羅",
+    "name_en": "Cairo",
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "country": "埃及",
+    "region": "非洲",
+    "context": "講者生活十年的城市，生活步調慢、貧富差距明顯",
+    "quote": "對我就是吃飯睡覺要工作啊 跟大家其實差不多只是我的地點剛好是在開羅而已",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg/330px-Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

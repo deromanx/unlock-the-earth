@@ -2,12 +2,12 @@
   {
     "name": "故宮南院",
     "name_en": "Southern Branch of the National Palace Museum",
-    "lat": 23.4693,
-    "lon": 120.3098,
-    "country": "臺灣",
+    "lat": 23.4728,
+    "lon": 120.2922,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "上週末才從故宮南院回來",
-    "context": "本集核心，浮世繪特展與南院特色、定位介紹",
+    "quote": "但是南院會更多一些亞洲的感覺 比如說你看很喜歡這個亞洲織品展 那它是想要成為一個亞洲的藝術文化中心",
+    "context": "本集核心，浮世繪特展、亞洲藝術文化定位與建築",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Southern_Branch_of_the_National_Palace_Museum_main_building_and_zhimei_bridge.jpg/330px-Southern_Branch_of_the_National_Palace_Museum_main_building_and_zhimei_bridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -15,10 +15,10 @@
     "name_en": "National Palace Museum",
     "lat": 25.1024,
     "lon": 121.5485,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "北院的觀光客團客特別多",
-    "context": "與南院比較，翠玉白菜、肉形石等鎮館之寶所在",
+    "quote": "然後北院的觀光客團客特別多 對因為大家可能觀光團就直接一整車拉到故宮",
+    "context": "與南院比較，團客多，翠玉白菜、毛公鼎等所在",
     "image": "https://upload.wikimedia.org/wikipedia/en/thumb/7/73/National_Palace_Museum_logo.svg/330px-National_Palace_Museum_logo.svg.png"
   },
   {
@@ -28,7 +28,7 @@
     "lon": 139.7745,
     "country": "日本",
     "region": "亞洲",
-    "quote": "他這條東海道53次呢他的起點是日本橋",
+    "quote": "你就是走到就是它這條東海道 53 次呢它的起點是日本橋在江戶東京那邊",
     "context": "東海道五十三次的起點"
   },
   {
@@ -38,8 +38,8 @@
     "lon": 135.7715,
     "country": "日本",
     "region": "亞洲",
-    "quote": "終點是這個京都的三條大橋",
-    "context": "東海道五十三次終點，鴨川旁"
+    "quote": "然後終點是這個京都的三條大橋 這個大一定都會經過因為它就在鴨川鼎鼎有名的橫越鴨川那邊",
+    "context": "東海道五十三次終點，橫越鴨川，經改建仍有舊痕跡"
   },
   {
     "name": "鴨川",
@@ -48,8 +48,8 @@
     "lon": 135.771,
     "country": "日本",
     "region": "亞洲",
-    "quote": "鴉川又是著名的景點",
-    "context": "三條大橋下的河川，今昔對比",
+    "quote": "因為以前鴨川可能旁邊是草原啊或什麼 現在可能就商店街了",
+    "context": "三條大橋下的河川，浮世繪與今昔對比",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kamogawa_sakura.jpg/330px-Kamogawa_sakura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -59,7 +59,7 @@
     "lon": 139.1553,
     "country": "日本",
     "region": "亞洲",
-    "quote": "你有去過那個啊小田園",
+    "quote": "你有去過那個小田原宿 喔對對對對對 然後那個小田原也是一站",
     "context": "東海道驛站之一，主持人旅程經過"
   },
   {
@@ -69,7 +69,7 @@
     "lon": 139.7978,
     "country": "日本",
     "region": "亞洲",
-    "quote": "吉原遊擴的部分",
+    "quote": "像是比較有名的比如說比較色色的呢就是吉原遊廓的部分 那遊廓裡面會有一些遊女 然後也會有一些藝伎",
     "context": "江戶花街，美人繪與大首繪的題材來源",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Cherry_Blossom_Time_in_Nakanocho_of_the_Yoshiwara_LACMA_16.14.48.jpg/330px-Cherry_Blossom_Time_in_Nakanocho_of_the_Yoshiwara_LACMA_16.14.48.jpg"
   },
@@ -80,7 +80,7 @@
     "lon": 139.7623,
     "country": "日本",
     "region": "亞洲",
-    "quote": "來自出光美術館的這個江戶民所圖屏風",
+    "quote": "因為大家之後有去這個出光美術館的時候 你可以帶一個這個放大鏡 去看一下",
     "context": "借展江戶名所圖屏風的來源館",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Imperial_Garden_Theater%2C_Tokyo.jpg/330px-Imperial_Garden_Theater%2C_Tokyo.jpg"
   },
@@ -91,8 +91,8 @@
     "lon": 139.8016,
     "country": "日本",
     "region": "亞洲",
-    "quote": "我還是蠻想要去東京的這個北齋美術館",
-    "context": "主持人想再看北齋作品的地點"
+    "quote": "像剛剛講到的這個北齋美術館它就是這個日本非常知名非常厲害的建築師 妹島和世的作品",
+    "context": "妹島和世設計，想去東京再看北齋作品"
   },
   {
     "name": "東京車站",
@@ -101,7 +101,7 @@
     "lon": 139.7671,
     "country": "日本",
     "region": "亞洲",
-    "quote": "東京車站的這個建築設計師是陳也金武",
+    "quote": "東京車站的這個建築設計師是辰野金吾他是活躍於明治時代的一個非常重要的一個近代的建築師",
     "context": "辰野金吾代表作，與臺灣建築相呼應",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Tokyo-STA_Marunouchi-Entrance_2023.jpg/330px-Tokyo-STA_Marunouchi-Entrance_2023.jpg"
   },
@@ -112,27 +112,27 @@
     "lon": 144.229,
     "country": "日本",
     "region": "亞洲",
-    "quote": "要到北海道的王走",
-    "context": "與嘉義舊監獄同為賓州式木造監獄"
+    "quote": "然後裡面因為它裡面的一些重要角色全部都是重刑犯 然後就是關在這個網走監獄",
+    "context": "與嘉義舊監獄同為賓州式木造監獄，黃金神威舞台"
   },
   {
     "name": "嘉義舊監獄（獄政博物館）",
     "name_en": "Chiayi Old Prison (Museum of Prison Arts)",
     "lat": 23.485,
     "lon": 120.459,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "嘉義舊監獄監獄改成的博物館",
-    "context": "全球僅二的賓州式木造監獄建築"
+    "quote": "它是這個世界現存的這個唯二保留完整的木造賓州式建築",
+    "context": "全球僅二保存完整的賓州式木造監獄建築"
   },
   {
     "name": "嘉義市立美術館",
     "name_en": "Chiayi Art Museum",
-    "lat": 23.4797,
-    "lon": 120.451,
-    "country": "臺灣",
+    "lat": 23.4793,
+    "lon": 120.4428,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我很喜歡嘉義勢力美術館非常漂亮",
+    "quote": "它是一個原本的這個建築物是一個算是棕色嗎土黃色的一個建築可是它有很多 Tiffany藍的這個窗框很漂亮",
     "context": "前身為菸酒公賣局嘉義分局，玻璃帷幕改造"
   },
   {
@@ -140,9 +140,9 @@
     "name_en": "National Museum of Taiwan Literature",
     "lat": 22.9915,
     "lon": 120.2035,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "臺灣文學館呢他的前身臺南周廳",
+    "quote": "那台灣文學館它的前身 台南州廳 它就是台灣可以看到這個辰野金吾式建築的一個代表性的作風",
     "context": "辰野式建築，前身為臺南州廳"
   },
   {
@@ -150,19 +150,19 @@
     "name_en": "National Taiwan Museum",
     "lat": 25.0425,
     "lon": 121.5152,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "臺灣博物館他的本館呢他之前就是臺灣總督府博物館",
-    "context": "日治時期總督府博物館建築"
+    "quote": "還有像台灣博物館 它的本館它之前就是台灣總督府博物館",
+    "context": "本館前身為臺灣總督府博物館"
   },
   {
-    "name": "臺灣博物館鐵道部園區",
+    "name": "臺博館鐵道部園區",
     "name_en": "National Taiwan Museum Railway Department Park",
     "lat": 25.0477,
     "lon": 121.5147,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "臺灣博物館的鐵道園區之前是臺灣總督府交通局鐵道園",
+    "quote": "然後台灣博物館的鐵道園區之前是台灣總督府交通局鐵道部",
     "context": "前身為總督府交通局鐵道部"
   },
   {
@@ -170,9 +170,9 @@
     "name_en": "National Taiwan Museum Nanmen Park",
     "lat": 25.0343,
     "lon": 121.5189,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "南門園區則是臺灣總督府專賣局臺北南門工廠",
+    "quote": "那南門園區則是台灣總督府專賣局台北南門工廠",
     "context": "前身為專賣局臺北南門工廠"
   },
   {
@@ -180,30 +180,30 @@
     "name_en": "National Center of Photography and Images",
     "lat": 25.0493,
     "lon": 121.5115,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "國家攝影文化中心你有印象嗎",
-    "context": "前身為大阪商船臺北支店，國美館分館"
+    "quote": "對它這個之前是 原來是這個大阪商船株式會社台北支店",
+    "context": "前身為大阪商船臺北支店，國美館臺北館"
   },
   {
     "name": "國立臺灣美術館",
     "name_en": "National Taiwan Museum of Fine Arts",
     "lat": 24.1403,
     "lon": 120.6637,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "廉池的話也是國美館典場",
-    "context": "典藏林玉山〈蓮池〉等國寶"
+    "quote": "現在我們節目播出的時候它現在應該是在台南做展出啦 但它是被台中的國美館做典藏這樣子",
+    "context": "典藏黃土水〈甘露水〉、林玉山〈蓮池〉等國寶"
   },
   {
     "name": "臺北市立美術館",
     "name_en": "Taipei Fine Arts Museum",
     "lat": 25.0724,
     "lon": 121.5249,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我之前就是去北美館看展",
-    "context": "展出膠彩畫特展，門票僅30元"
+    "quote": "然後北美館的門票才 30 塊 對所以我就覺得這個 30 塊其實跟 0 是沒有什麼差別的",
+    "context": "展出臺灣膠彩畫特展，門票僅30元"
   },
   {
     "name": "聖索菲亞大教堂",
@@ -211,9 +211,9 @@
     "lat": 41.0086,
     "lon": 28.9802,
     "country": "土耳其",
-    "region": "亞洲",
-    "quote": "拜占庭人的世界奇觀是聖索貝亞大教堂",
-    "context": "對比土耳其門票昂貴，需另購套票",
+    "region": "歐洲",
+    "quote": "但是聖索菲亞大教堂現在是需要門票的 然後它的門票是 25 歐",
+    "context": "門票25歐，重要文物移至隔壁館需另購",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/330px-Hagia_Sophia_%28228968325%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -222,8 +222,18 @@
     "lat": 41.0054,
     "lon": 28.9768,
     "country": "土耳其",
-    "region": "亞洲",
-    "quote": "另外一個是藍色清真寺",
+    "region": "歐洲",
+    "quote": "另外一個是藍色清真寺就是鄂圖曼土耳其人的世界奇觀",
     "context": "鄂圖曼世界奇觀，清真寺免門票"
+  },
+  {
+    "name": "地下水宮殿",
+    "name_en": "Basilica Cistern",
+    "lat": 41.0084,
+    "lon": 28.9779,
+    "country": "土耳其",
+    "region": "歐洲",
+    "context": "伊斯坦堡打卡景點，需另購四位數台幣門票",
+    "quote": "然後還有比如說伊斯坦堡有一個很有名的打卡景點就是地下水宮殿呢 也是要再另外買票"
   }
 ]

@@ -6,7 +6,7 @@
     "lon": 58.44,
     "country": "土庫曼",
     "region": "亞洲",
-    "quote": "大部分觀光客進去土庫曼是為了要看地獄之門",
+    "quote": "地獄之門在那個土庫曼的沙漠中 它其實它大概是一個美式足球場的大小",
     "context": "沙漠中燃燒逾50年的天然氣坑，作者在附近蒙古包過夜"
   },
   {
@@ -16,28 +16,28 @@
     "lon": 58.326,
     "country": "土庫曼",
     "region": "亞洲",
-    "quote": "你就可以看到就是一堆白色的建築物很多都是大理石建造的",
+    "quote": "所以你就可以看到就是一堆白色的建築物很多都是大理石建造的 主要是因為他兩任的獨裁者都很喜歡白色",
     "context": "白色大理石首都，破紀錄建築林立，作者在此跨年"
   },
   {
-    "name": "室內摩天輪（阿拉姆娛樂中心）",
+    "name": "阿萊姆文化娛樂中心（室內摩天輪）",
     "name_en": "Alem Cultural and Entertainment Center",
-    "lat": 37.986,
-    "lon": 58.347,
+    "lat": 37.8986,
+    "lon": 58.2992,
     "country": "土庫曼",
     "region": "亞洲",
-    "quote": "它有全世界最大的室內摩天輪",
+    "quote": "室內的摩天輪 對它是高 57 米 所以我們就去那個地方跨年",
     "context": "高57米的世界最大室內摩天輪，作者於此跨年"
   },
   {
-    "name": "地毯博物館",
+    "name": "土庫曼地毯博物館",
     "name_en": "Turkmen Carpet Museum",
-    "lat": 37.929,
-    "lon": 58.389,
+    "lat": 37.924,
+    "lon": 58.3779,
     "country": "土庫曼",
     "region": "亞洲",
-    "quote": "然後它有全世界最大的手工地毯在它的博物館內",
-    "context": "收藏世界最大手工地毯的博物館"
+    "quote": "然後它有全世界最大的手工地毯在它的博物館內 它的面積是 300 平方公尺",
+    "context": "收藏300平方公尺世界最大手工地毯的博物館"
   },
   {
     "name": "阿什哈巴德噴泉群",
@@ -46,27 +46,28 @@
     "lon": 58.376,
     "country": "土庫曼",
     "region": "亞洲",
-    "quote": "15 公頃的噴泉",
+    "quote": "15 公頃的噴泉 對有 27 座 所以是世界上最多噴泉池建在一起的地方",
     "context": "佔地15公頃、27座噴泉的世界紀錄噴泉池"
   },
   {
-    "name": "阿什哈巴德體育場（馬形雕像）",
-    "name_en": "Olympic Stadium, Ashgabat",
+    "name": "阿什哈巴德奧林匹克體育場（馬形雕像）",
+    "name_en": "Ashgabat Olympic Stadium",
     "lat": 37.896,
     "lon": 58.368,
     "country": "土庫曼",
     "region": "亞洲",
-    "quote": "它的體育場內也有金氏紀紀錄列為全世界最高的馬型雕像",
-    "context": "擁有金氏紀錄最高馬形雕像的體育場"
+    "quote": "然後它的體育場內也有金氏世界紀錄列為全世界最高的馬型雕像",
+    "context": "擁有金氏紀錄最高馬形雕像的體育場",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Saparmurat_Turkmenbashi_Olympic_Stadium.jpg/330px-Saparmurat_Turkmenbashi_Olympic_Stadium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "土庫曼廣播電視塔（星形建築）",
-    "name_en": "Turkmenistan Television Tower",
-    "lat": 37.881,
-    "lon": 58.296,
+    "name": "土庫曼電視塔（星形建築）",
+    "name_en": "Turkmenistan Tower",
+    "lat": 37.8625,
+    "lon": 58.2381,
     "country": "土庫曼",
     "region": "亞洲",
-    "quote": "它有一個廣播電臺是全世界最大的新型建築",
+    "quote": "它有一個廣播電台是全世界最大的星型建築 星型是不是 就是個星星的形狀",
     "context": "高211米的星形世界紀錄建築，只能從外面看"
   },
   {
@@ -76,17 +77,17 @@
     "lon": 58.38,
     "country": "土庫曼",
     "region": "亞洲",
-    "quote": "他們有個教育部就設計成像一本書的樣子",
-    "context": "白色大理石書本造型的政府建築"
+    "quote": "對然後他們政府機關的建築物又設計的非常漂亮像他們有個 教育部就設計成像一本書的樣子 然後也是全白",
+    "context": "白色書本造型的政府建築，不能拍照"
   },
   {
-    "name": "古爾根奇",
+    "name": "庫尼亞-烏爾根奇",
     "name_en": "Konye-Urgench",
     "lat": 42.318,
     "lon": 59.157,
     "country": "土庫曼",
     "region": "亞洲",
-    "quote": "它是那個思路上非常重要的城市",
-    "context": "絲路重鎮世界遺產，政府主推的景點"
+    "quote": "像它有之前古波斯首都 Urgench 它是那個絲路上非常重要的城市",
+    "context": "古波斯首都、絲路重鎮，政府主推的世界遺產"
   }
 ]

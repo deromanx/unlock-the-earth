@@ -1,12 +1,12 @@
 [
   {
-    "name": "木祖祖",
+    "name": "姆祖祖",
     "name_en": "Mzuzu",
     "lat": -11.465,
     "lon": 34.02,
     "country": "馬拉威",
     "region": "非洲",
-    "quote": "我在母族族",
+    "quote": "姆祖祖其實還算蠻安全的 除了蚊子之外其實人不太會對你怎樣 人其實蠻好馬拉威人普遍來說都蠻好",
     "context": "講者工作與生活的馬拉威北部第三大城",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/MzuzuMalawi.JPG/330px-MzuzuMalawi.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,27 +17,28 @@
     "lon": 34.5,
     "country": "馬拉威",
     "region": "非洲",
-    "quote": "你知道馬拉威有個湖,叫馬拉威湖",
+    "quote": "然後那邊也是馬拉威人的海灘啊就大家都會 如果要去海邊就是去湖邊度假這樣子",
     "context": "佔國土約五分之一，當地人度假的湖邊海灘"
   },
   {
-    "name": "里摳馬島",
+    "name": "利科馬島",
     "name_en": "Likoma Island",
     "lat": -12.073,
     "lon": 34.738,
     "country": "馬拉威",
     "region": "非洲",
-    "quote": "然後其實湖中間有個小島",
+    "quote": "然後島上其實也有居民 然後也有醫院 所以我們那時候就必須要就是去那個島上的醫院",
     "context": "為勘查愛滋病計畫搭小艇前往，暈船並被困過夜"
   },
   {
-    "name": "卡塔貝",
-    "name_en": "Kande Beach",
-    "lat": -10.99,
-    "lon": 34.25,
+    "name": "恩卡塔灣",
+    "name_en": "Nkhata Bay",
+    "lat": -11.607,
+    "lon": 34.296,
     "country": "馬拉威",
     "region": "非洲",
-    "quote": "一個地方叫卡塔貝",
-    "context": "前往小島的湖邊出發點"
+    "quote": "要從姆祖祖然後去一個地方叫 Nkhata Bay 就是一個湖邊就是往北再往北開",
+    "context": "從姆祖祖搭貨車前往、搭船去小島的湖邊出發點",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Nkatha_Bay_from_above.jpg/330px-Nkatha_Bay_from_above.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

@@ -6,7 +6,7 @@
     "lon": 38.747,
     "country": "衣索比亞",
     "region": "非洲",
-    "quote": "阿迪斯阿貝巴他就是伊索比亞的首都",
+    "quote": "它其實就是 Addis 其實是新的意思 那 Ababa 是花的意思 所以它就是叫做一個新的花的意思",
     "context": "講者工作與生活的城市，物價、交通、治安",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Addis_in_night.jpg/330px-Addis_in_night.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,8 +17,8 @@
     "lon": 38.761,
     "country": "衣索比亞",
     "region": "非洲",
-    "quote": "全國的東正教信徒他們都會集中到阿里撒貝巴的Meskel廣場",
-    "context": "Meskel節慶燒大木堆的慶祝地點",
+    "quote": "那在這天基本上 全國的東正教信徒他們都會集中到阿迪斯阿貝巴的 Meskel 廣場這裡",
+    "context": "Meskel節慶燒巨大稻草堆的慶祝地點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Meskal_Square_%2811237676556%29.jpg/330px-Meskal_Square_%2811237676556%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -28,7 +28,7 @@
     "lon": 40.3,
     "country": "衣索比亞",
     "region": "非洲",
-    "quote": "有個地方叫做Danaquil Depression",
+    "quote": "他們在境內的東北方有個地方叫做 Danakil Depression 那這個地方它是全世界最熱的一個地方",
     "context": "全世界最熱之地，火山與鹽湖",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Map_Danakil.jpg/330px-Map_Danakil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -39,7 +39,7 @@
     "lon": 39.047,
     "country": "衣索比亞",
     "region": "非洲",
-    "quote": "有個很有名的石頭教堂叫做Lalibela",
+    "quote": "那這個石頭教堂它不是建造而成的 它是把它雕刻出來的 它是在地底上找到一塊很大的石頭",
     "context": "向下雕鑿而成的地下石頭教堂"
   },
   {
@@ -49,8 +49,8 @@
     "lon": 38.04,
     "country": "衣索比亞",
     "region": "非洲",
-    "quote": "其實有很大一條西緬山脈",
-    "context": "以山地地形抵抗義大利入侵，可健行",
+    "quote": "如果你們仔細看衣索比亞的話其實有很大一條西緬山脈它其實是全非洲第二高的山峰",
+    "context": "講者稱為非洲第二高的山脈，可去健行",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Bwahit%2C_view_onto_Kidis_Yared_4453m.JPG/330px-Bwahit%2C_view_onto_Kidis_Yared_4453m.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -60,7 +60,27 @@
     "lon": 36.0,
     "country": "衣索比亞",
     "region": "非洲",
-    "quote": "在伊索比亞南方有全世界最著名的獵純族",
+    "quote": "對它就叫做 Mursi 它叫做裂唇族 那裂唇族他們從小大家就不斷把那圓盤慢慢放大",
     "context": "莫爾西族以唇盤聞名，南部部落區"
+  },
+  {
+    "name": "耶加雪菲",
+    "name_en": "Yirgacheffe",
+    "lat": 6.16,
+    "lon": 38.205,
+    "country": "衣索比亞",
+    "region": "非洲",
+    "context": "南部靠近哈瓦薩的咖啡產區，泉水滋養",
+    "quote": "它其實就是在衣索比亞南部靠近 Hawassa 這個大城 它附近有一大片很大很大的一個就是咖啡山莊"
+  },
+  {
+    "name": "哈馬爾族聚居地（圖爾米）",
+    "name_en": "Turmi",
+    "lat": 4.97,
+    "lon": 36.49,
+    "country": "衣索比亞",
+    "region": "非洲",
+    "context": "哈馬爾族染橘髮，成年跳牛與鞭打儀式",
+    "quote": "哈馬爾這個部落它就是 他們會成年女性他們會把自己頭髮染成橘色的"
   }
 ]

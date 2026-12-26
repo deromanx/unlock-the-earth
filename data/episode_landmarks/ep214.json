@@ -6,7 +6,7 @@
     "lon": 139.669,
     "country": "日本",
     "region": "亞洲",
-    "quote": "自由之丘賣這種小物的雜貨店是一條街",
+    "quote": "他就會去自由之丘買 因為自由之丘賣這種小物的雜貨店是一條街 讓你看到飽",
     "context": "雜貨小物與甜點咖啡廳聚集的城南高級住宅區"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 139.762,
     "country": "日本",
     "region": "亞洲",
-    "quote": "它叫文京區，文就是文學的文，京就是京都的京",
+    "quote": "你知道那個地方最一開始的孔廟啊或是學校一開始就是在那個地方所以那邊真的就是文的中心",
     "context": "東大周邊文京區，文人與吃茶店的學術街區"
   },
   {
@@ -26,17 +26,17 @@
     "lon": 139.762,
     "country": "日本",
     "region": "亞洲",
-    "quote": "以本鄉來說它環繞的東大這校區",
-    "context": "主持人曾交換留學，校園格局像臺大"
+    "quote": "我對東大的印象就是它的建築物還有它整個格局長得還蠻像台大的",
+    "context": "來賓曾在此交換留學，校園格局像臺大"
   },
   {
-    "name": "倉島神社",
+    "name": "湯島天神",
     "name_en": "Yushima Tenman-gu",
     "lat": 35.708,
     "lon": 139.769,
     "country": "日本",
     "region": "亞洲",
-    "quote": "據說所有考上東大的人都一定要去那個神社",
+    "quote": "那個神社叫湯島神社 是一個據說所有考上東大的人都一定要去那個神社 為什麼考上東大一定要去那是文昌帝君",
     "context": "祈求考試順利的天神，繪馬眾多"
   },
   {
@@ -46,8 +46,8 @@
     "lon": 139.714,
     "country": "日本",
     "region": "亞洲",
-    "quote": "那邊的感覺就很像停在三四十年前",
-    "context": "副都心線新設站，保留昭和懷舊風情的住宅區"
+    "quote": "然後你去到那個地方之後你就會發現那邊的感覺就很像停在三四十年前",
+    "context": "副都心線晚開站，街區保留四五十年前懷舊樣貌"
   },
   {
     "name": "三軒茶屋",
@@ -56,17 +56,17 @@
     "lon": 139.67,
     "country": "日本",
     "region": "亞洲",
-    "quote": "三軒茶屋這一個詞它以前真的是三間茶屋在那裡",
+    "quote": "比方說像因為三軒茶屋這一個詞它以前真的是三間茶屋在那裡 三間連在一起這樣子",
     "context": "新舊並存、村上春樹《1Q84》場景、新鮮人落腳處"
   },
   {
     "name": "世田谷公園",
     "name_en": "Setagaya Park",
-    "lat": 35.644,
-    "lon": 139.658,
+    "lat": 35.642,
+    "lon": 139.678,
     "country": "日本",
     "region": "亞洲",
-    "quote": "我也介紹了它一個很大的四田穀公園",
+    "quote": "然後我也介紹了它一個很大的世田谷公園 因為那邊的人就是會沿著那個世田谷公園去生活",
     "context": "三軒茶屋居民生活所倚的大公園"
   },
   {
@@ -76,7 +76,7 @@
     "lon": 139.774,
     "country": "日本",
     "region": "亞洲",
-    "quote": "日本橋為什麼是日本橋",
+    "quote": "然後現在的日本橋就很多以前的銀行改建成飯店跟咖啡廳",
     "context": "銀行與證交所重鎮，老舖林立，舊銀行改建咖啡廳"
   },
   {
@@ -86,7 +86,7 @@
     "lon": 139.65,
     "country": "日本",
     "region": "亞洲",
-    "quote": "我自己去高原市有的時候想要去看看古著",
+    "quote": "你知道那個古著一條街開到什麼程度你知道嗎 開到你每一家店都有選物風格",
     "context": "古著一條街，每家店風格強烈"
   },
   {
@@ -96,7 +96,7 @@
     "lon": 139.751,
     "country": "日本",
     "region": "亞洲",
-    "quote": "像港區那邊什麼三代的那種很多喔",
+    "quote": "我跟你講港區人有些他們真的是 爸媽會告訴你你只能跟港區人結婚的",
     "context": "東京頂級富人區，講究三代血統"
   },
   {
@@ -106,8 +106,8 @@
     "lon": 139.7,
     "country": "日本",
     "region": "亞洲",
-    "quote": "我自己是以新宿當作主要的車站",
-    "context": "主持人生活圈核心，西側主要車站",
+    "quote": "我自己是以新宿當作主要的車站 那新宿什麼都有",
+    "context": "來賓生活圈核心，西側主要車站",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/JRE_Shinjuku-STA_South.jpg/330px-JRE_Shinjuku-STA_South.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -117,7 +117,7 @@
     "lon": 139.767,
     "country": "日本",
     "region": "亞洲",
-    "quote": "東邊有一個東京車站",
+    "quote": "你如果去過東京你知道山手線左邊西邊有一個新宿車站東邊有一個東京車站",
     "context": "與新宿相距17分鐘，說明東京之大",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Tokyo-STA_Marunouchi-Entrance_2023.jpg/330px-Tokyo-STA_Marunouchi-Entrance_2023.jpg"
   },
@@ -128,7 +128,7 @@
     "lon": 139.777,
     "country": "日本",
     "region": "亞洲",
-    "quote": "朋友來一到那邊就說那我在上野我們約個吃飯",
+    "quote": "但如果是住東邊的人他假設他是以上野當作主要的車站 那他所有東西都在上野解決",
     "context": "東邊居民的主要車站",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Ueno_park.jpg/330px-Ueno_park.jpg"
   },
@@ -139,7 +139,7 @@
     "lon": 139.745,
     "country": "日本",
     "region": "亞洲",
-    "quote": "我很喜歡拍東京鐵塔",
+    "quote": "一個是東京鐵塔因為我很喜歡拍東京鐵塔 所以我就把東京跑遍各個不同的角度",
     "context": "書中專章收錄各角度與季節點燈",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/330px-Tokyo_Tower_2023.jpg"
   },
@@ -148,9 +148,9 @@
     "name_en": "Yangmingshan",
     "lat": 25.156,
     "lon": 121.549,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "觀光客要在第一次來就去陽明山幾乎不可能",
+    "quote": "所以陽明山你很少看到觀光客那邊比較像是台北人的陽明山 假日休閒的踏青的地方",
     "context": "以臺北人的臺北作比喻",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Mount_Qixing_under_clear_sky_on_13th_February_2016.jpg/330px-Mount_Qixing_under_clear_sky_on_13th_February_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -159,9 +159,9 @@
     "name_en": "Gongguan",
     "lat": 25.014,
     "lon": 121.534,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我可能會帶他去公館走走",
+    "quote": "我可能會帶他去公館走走 因為公館比較像是台北人的台北",
     "context": "臺北人的臺北之例"
   },
   {
@@ -169,9 +169,9 @@
     "name_en": "Linjiang Street Night Market",
     "lat": 25.03,
     "lon": 121.554,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我可能會帶他去臨江街",
+    "quote": "比方說我就不會去士林夜市我可能會帶他去臨江街 因為那邊其實逛起來比較舒服不會有那種觀光客塞滿的感覺",
     "context": "較不擁擠的在地夜市",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Linjiang_Street_Night_Market.jpg/330px-Linjiang_Street_Night_Market.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -180,9 +180,9 @@
     "name_en": "Guting Station",
     "lat": 25.026,
     "lon": 121.523,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我可能會帶她去古亭站那邊找個酒吧喝酒",
+    "quote": "然後我可能會帶她去古亭站那邊找個酒吧喝酒 古亭站確實 對不對那邊就很適合台北人嘛就不會是觀光客",
     "context": "在地人喝酒之處",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Cross-platform_transfer_at_Guting_station_April_2026.jpg/330px-Cross-platform_transfer_at_Guting_station_April_2026.jpg"
   },
@@ -191,9 +191,9 @@
     "name_en": "Beitou",
     "lat": 25.137,
     "lon": 121.499,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "你也比較少看到觀光客會去北投",
+    "quote": "然後或者說像北投 你也比較少看到觀光客會去北投",
     "context": "臺北人的臺北例子"
   }
 ]

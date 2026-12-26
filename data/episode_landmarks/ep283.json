@@ -6,18 +6,18 @@
     "lon": 27.5476,
     "country": "白俄羅斯",
     "region": "歐洲",
-    "quote": "獨立國家廣場樓下就是百貨公司",
+    "quote": "對但它是一個圓形的商店街就是圓形然後一層一層下去的 圓形的地下商店街你知道嗎",
     "context": "蘇維埃風格大廣場，地下圓形商店街保留復古氛圍",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Gouvernementbelarus.JPG/330px-Gouvernementbelarus.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "白俄羅斯偉大衛國戰爭博物館",
     "name_en": "Belarusian State Museum of the History of the Great Patriotic War",
-    "lat": 53.9186,
-    "lon": 27.5398,
+    "lat": 53.9087,
+    "lon": 27.5442,
     "country": "白俄羅斯",
     "region": "歐洲",
-    "quote": "明斯克其實最有名的就是他的戰爭獨立廣場還有一個戰爭博物館",
+    "quote": "然後一大堆坦克就直接擺到飛機啊 等一些殘骸直接全部都放在博物館裡面 所以博物館非常巨大的",
     "context": "展示抵抗納粹德國的歷史，館內擺滿坦克與飛機殘骸"
   },
   {
@@ -27,7 +27,7 @@
     "lon": 26.4731,
     "country": "白俄羅斯",
     "region": "歐洲",
-    "quote": "可以去那兩個古堡我覺得是蠻值得看的",
+    "quote": "它一開始立陶宛大公國幫它蓋的這個城堡",
     "context": "立陶宛大公國時期建造的世界遺產古堡"
   },
   {
@@ -37,8 +37,8 @@
     "lon": 26.6937,
     "country": "白俄羅斯",
     "region": "歐洲",
-    "quote": "這兩個古堡都是算15世紀16世紀之類的",
-    "context": "另一座立陶宛式古堡，與明斯克風格迥異"
+    "quote": "它其實是東歐最早有一個巴洛克教堂風格的一個城堡 因為它城堡裡面它算是有教堂有城堡有宮殿",
+    "context": "拉濟維烏家族城堡，東歐最早的巴洛克風格，含教堂與宮殿"
   },
   {
     "name": "斯特魯維測地弧",
@@ -47,7 +47,7 @@
     "lon": 26.05,
     "country": "白俄羅斯",
     "region": "歐洲",
-    "quote": "他是跨很多國家就對他很跨大概十個國家",
+    "quote": "它就是它是跨很多國家就對了它橫跨了大概 10 個國家",
     "context": "跨十國的世界遺產，白俄羅斯境內有數個測量點"
   },
   {
@@ -57,8 +57,8 @@
     "lon": 37.2615,
     "country": "俄羅斯",
     "region": "歐洲",
-    "quote": "土耳其航空是到VKO",
-    "context": "講者抵達莫斯科的機場，後來跑錯機場",
+    "quote": "但反正我去我一開始坐土耳其航空是到 VKO 然後我那時候要去明斯克的時候我應該要去 SVO",
+    "context": "講者搭土航抵達此機場，赴明斯克時又誤跑來此",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Vnukovo_International_Airport_by_Sentinel-2%2C_2020-05-11_%28cropped%29.jpg/330px-Vnukovo_International_Airport_by_Sentinel-2%2C_2020-05-11_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -68,7 +68,29 @@
     "lon": 37.4146,
     "country": "俄羅斯",
     "region": "歐洲",
-    "quote": "然後就坐到那個SVO機場",
+    "quote": "然後好好然後我就風塵僕僕的就坐到那個好不容易坐快兩個小時的車 差點暈倒然後就坐到那個 SVO 機場",
     "context": "講者本應搭機赴明斯克的機場，兩小時車程後才抵達"
+  },
+  {
+    "name": "明斯克",
+    "name_en": "Minsk",
+    "lat": 53.9006,
+    "lon": 27.559,
+    "country": "白俄羅斯",
+    "region": "歐洲",
+    "context": "白俄羅斯首都，二戰被毀後由蘇聯重建，保留蘇維埃建築",
+    "quote": "明斯克其實在二戰的時候 他整個被德軍毀滅 所以他其實是蘇聯戰後幫他重建的",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/View_of_Minsk_%28180819%29_09.jpg/330px-View_of_Minsk_%28180819%29_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "比亞沃維耶扎原始森林",
+    "name_en": "Belovezhskaya Pushcha",
+    "lat": 52.7,
+    "lon": 23.85,
+    "country": "白俄羅斯",
+    "region": "歐洲",
+    "context": "與波蘭共有的世界遺產森林，需安排較多天",
+    "quote": "最主要的原因它有一個森林 那個森林是跟波蘭共有的",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Bialowieza_National_Park_in_Poland0029.JPG/330px-Bialowieza_National_Park_in_Poland0029.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

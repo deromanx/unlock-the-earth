@@ -6,7 +6,7 @@
     "lon": 44.009,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "你可以飛艾比爾",
+    "quote": "在艾比爾就是他們的算他們的首都啦 所以它算是一個很高度自治的地方",
     "context": "庫德斯坦自治區首府，作者入境伊拉克的起點與退路",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Shar_Park%2C_Hawler%2C_Erbil_Governorate%2C_Iraq.jpg/330px-Shar_Park%2C_Hawler%2C_Erbil_Governorate%2C_Iraq.jpg"
   },
@@ -17,7 +17,7 @@
     "lon": 44.421,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "第一站我就到了巴比倫",
+    "quote": "巴比倫其實就剩巴比倫城 然後還有外面的最重要巴比倫牆跟巴比倫城 然後還有它兩頭獅子",
     "context": "古巴比倫城門、城牆與重建中的遺址，第一站",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ishtar_Gate.jpg/330px-Ishtar_Gate.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -28,7 +28,7 @@
     "lon": 44.425,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "他蓋在巴比倫的門旁邊",
+    "quote": "然後重點是他就是很個人崇拜所以他在他的那個行宮裡面都會刻他的各種他的崇拜文",
     "context": "海珊仿巴比倫王自建宮殿，刻滿個人崇拜文"
   },
   {
@@ -38,7 +38,7 @@
     "lon": 44.336,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "拿捷夫是那個阿里他埋葬的地方",
+    "quote": "那為什麼是 Najaf 因為 Najaf 是那個 阿里他埋葬的地方",
     "context": "什葉派聖地，阿里陵墓所在，朝聖者眾多",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Shrine_of_Imam_Ali_Najaf_August_2023.jpg/330px-Shrine_of_Imam_Ali_Najaf_August_2023.jpg"
   },
@@ -49,7 +49,7 @@
     "lon": 44.024,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "卡拉巴赫是因為就是阿里他兒子Hossain死在那裡",
+    "quote": "它其實是戰死在旁邊的一個小城 但他就是把它搬到卡爾巴拉比較大一點就對了 他在那邊建一個很大的清真寺這樣",
     "context": "侯賽因殉難地，什葉派聖地與阿舒拉節核心",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Karbala_City_3.jpg/330px-Karbala_City_3.jpg"
   },
@@ -60,17 +60,17 @@
     "lon": 43.876,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "他是有一扇然後他是螺旋的建築",
+    "quote": "他說他建的這個塔就是代表說他想要站在這個塔上可以看到整個薩邁拉城",
     "context": "阿拔斯王朝螺旋宣禮塔，造訪時正逢整修"
   },
   {
-    "name": "法魯加",
+    "name": "費盧傑",
     "name_en": "Fallujah",
     "lat": 33.349,
     "lon": 43.786,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "接下來我有去一個另外一城叫費傑瑪",
+    "quote": "還有一堆就是整個都一堆彈孔那種的 哇就是快被夷為平地那種 就是整個牆都已經被打爛這樣子",
     "context": "遭美軍與ISIS戰火重創的城市，今已復甦",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/%D8%A7%D9%84%D9%81%D9%84%D9%88%D8%AC%D8%A9.jpg/330px-%D8%A7%D9%84%D9%81%D9%84%D9%88%D8%AC%D8%A9.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -81,17 +81,27 @@
     "lon": 44.39,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "他在巴格達有建立他自己的保護區",
+    "quote": "就是美軍當美軍推翻海珊的時候 他在巴格達建立他自己的保護區",
     "context": "美軍佔領時期設立的使館與政府特區，今開放參觀"
   },
   {
-    "name": "兩伊戰爭紀念碑",
-    "name_en": "Martyr's Monument (Baghdad)",
-    "lat": 33.297,
-    "lon": 44.388,
+    "name": "勝利拱門（雙刀）",
+    "name_en": "Victory Arch (Swords of Qādisīyah)",
+    "lat": 33.3085,
+    "lon": 44.384,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "他有一個兩伊戰爭的一個紀念碑",
+    "context": "綠區內兩把交叉巨刀地標，號稱象徵和平",
+    "quote": "就是兩把刀插著 它是說象徵著和平的意義 但我是看不出來到底哪裡有和平意義"
+  },
+  {
+    "name": "兩伊戰爭烈士紀念碑",
+    "name_en": "Al-Shaheed Monument",
+    "lat": 33.3436,
+    "lon": 44.4465,
+    "country": "伊拉克",
+    "region": "亞洲",
+    "quote": "然後中間有伊拉克的國旗的象徵 然後你走到下面它是刻了大概幾萬人的名字 就是那時候戰死的",
     "context": "半圓球造型，刻有陣亡將士姓名"
   },
   {
@@ -101,7 +111,7 @@
     "lon": 44.3821,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "巴格達的博物館",
+    "quote": "進去以後他就是你就可以看到從美索不達米亞開始的文明 然後一直到兩河流域的文明然後開始到伊斯蘭的文明",
     "context": "收藏美索不達米亞至伊斯蘭文明文物"
   },
   {
@@ -111,7 +121,7 @@
     "lon": 43.13,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "摩蘇爾當年是IS就是佔領的大本營",
+    "quote": "摩蘇爾當年是 IS 就是佔領的大本營",
     "context": "ISIS昔日大本營，作者未能前往",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%B5%D9%84.jpg/330px-%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D8%B5%D9%84.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -122,7 +132,7 @@
     "lon": 44.402,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "算是他們最好的飯店叫巴比倫飯店",
+    "quote": "但是其實很可憐就是說裡面其實有常住一群韓國人 因為韓國人他們幫那個巴格達修建機場",
     "context": "安檢嚴密的五星飯店，住有韓國工程師"
   },
   {
@@ -132,7 +142,17 @@
     "lon": 44.235,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "我到了巴格達機場全部人都入關了",
-    "context": "作者入境受阻、被海關扣留三小時之處"
+    "quote": "就是比如說我到了巴格達機場 全部人都入關囉 然後海關還在那邊看我",
+    "context": "作者入境受阻、在海關卡關近三小時之處"
+  },
+  {
+    "name": "一千零一夜雕像",
+    "name_en": "Shahrazad and Shahryar Statue",
+    "lat": 33.314,
+    "lon": 44.409,
+    "country": "伊拉克",
+    "region": "亞洲",
+    "context": "巴格達描繪一千零一夜說故事場景的雕像",
+    "quote": "其實那個雕像講的就是 1001 夜這個故事 有人在那邊講故事 有一個在翻書的感覺"
   }
 ]

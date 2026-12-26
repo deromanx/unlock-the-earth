@@ -6,8 +6,8 @@
     "lon": -50.0,
     "country": "格陵蘭",
     "region": "美洲",
-    "quote": "它就是可以直接走到冰蓋的邊緣，然後你就看著冰蓋在你前方",
-    "context": "可徒步走到冰蓋邊緣，行程起點"
+    "quote": "它就是可以直接走到冰蓋的邊緣 然後你就看著冰蓋在你前方 就是巨大的冰就是立在你的前面",
+    "context": "翻過冰磧丘與苔原，走到約60公尺高的冰蓋邊緣"
   },
   {
     "name": "坎格魯蘇克",
@@ -16,8 +16,8 @@
     "lon": -50.69,
     "country": "格陵蘭",
     "region": "美洲",
-    "quote": "通常Kangaloose Walk是我們從格陵蘭以外的任何的國家進去的一個門戶",
-    "context": "格陵蘭主要國際門戶，氣候穩定、有機場",
+    "quote": "所以通常 Kangerlussuaq 是我們從格陵蘭以外的任何的國家進去的一個門戶",
+    "context": "格陵蘭主要國際門戶，氣候穩定、有機場與軍事基地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Kangerlussuaq%2C_Greenland.jpg/330px-Kangerlussuaq%2C_Greenland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -27,7 +27,7 @@
     "lon": -51.1,
     "country": "格陵蘭",
     "region": "美洲",
-    "quote": "Illulisat，然後也是我們這次旅遊的重點",
+    "quote": "其實 Ilulissat 它是想像成高雄海港 然後只不過它的高雄海港外面全部都是冰山",
     "context": "冰峽灣所在，本集旅程重點城鎮",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/The_colors_from_Ilulissat_-_Greenland._-_panoramio.jpg/330px-The_colors_from_Ilulissat_-_Greenland._-_panoramio.jpg"
   },
@@ -38,7 +38,7 @@
     "lon": -50.0,
     "country": "格陵蘭",
     "region": "美洲",
-    "quote": "它以它的冰霞灣列入UNESCO",
+    "quote": "所以它是整個格陵蘭第一個列入世界遺產 UNESCO 的地方 它以它的冰峽灣列入 UNESCO",
     "context": "世界遺產，冰山崩落奇景與健行步道"
   },
   {
@@ -48,18 +48,18 @@
     "lon": -50.2,
     "country": "格陵蘭",
     "region": "美洲",
-    "quote": "它會有一個叫做愛奇冰河，Akiglaser",
-    "context": "搭船可近距離目睹冰山崩落的冰川"
+    "quote": "然後他們說照著現在加速的全球暖化速度 可能 20 年後 這個 glacier 已經不會再崩冰了",
+    "context": "搭船近看冰川崩落，冰緣因暖化逐年退縮"
   },
   {
     "name": "奧卡茨克",
     "name_en": "Oqaatsut",
-    "lat": 69.368,
-    "lon": -51.05,
+    "lat": 69.3444,
+    "lon": -51.0028,
     "country": "格陵蘭",
     "region": "美洲",
-    "quote": "那邊只有45個的居民",
-    "context": "因紐特人小漁村，船長鎮長接待"
+    "quote": "它是比較像是當地因紐特人的保留的一個城鎮 然後那邊只有 45 個的居民",
+    "context": "僅45人的因紐特小鎮，鎮長兼旅店老闆開船接待"
   },
   {
     "name": "努克",
@@ -68,7 +68,7 @@
     "lon": -51.739,
     "country": "格陵蘭",
     "region": "美洲",
-    "quote": "往南的話就是格林蘭的首都，就是Nuke",
+    "quote": "所以可能西南方的那個 Nuuk 它本身集結了更多的文化跟人文 所以那邊反而是最多人居住的首都",
     "context": "格陵蘭首都，人文中心，此行未前往",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Nuuk%2C_Greenland_skyline_aerial_view.jpg/330px-Nuuk%2C_Greenland_skyline_aerial_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -79,7 +79,7 @@
     "lon": -23.0,
     "country": "格陵蘭",
     "region": "極地",
-    "quote": "它是一個世界上現在最大的國家公園",
+    "quote": "對那東半部比較人少有人去是因為它是一個世界上現在最大的國家公園",
     "context": "全球最大國家公園，需申請許可才可進入"
   }
 ]

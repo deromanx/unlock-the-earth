@@ -6,7 +6,7 @@
     "lon": 44.065,
     "country": "索馬利蘭",
     "region": "非洲",
-    "quote": "但是我在索馬利蘭首都哈克撒的時候悠閒自在的",
+    "quote": "但我在索馬利蘭首都 Hargeisa 的時候 悠閒自在的 對 超級悠閒自在的",
     "context": "索馬利蘭首都，街頭金飾攤、治安良好、物價與飲食",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/HargeisaDrone.jpg/330px-HargeisaDrone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": 45.014,
     "country": "索馬利蘭",
     "region": "非洲",
-    "quote": "然後還有就是到港口的那個都市Pemirah",
+    "quote": "但是就是去那邊就是享受 45 度的高溫 在亞丁灣的海邊走一走",
     "context": "亞丁灣港口城市，酷熱，有異國建築",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Berbera_6666.png/330px-Berbera_6666.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -28,19 +28,19 @@
     "lon": 43.473,
     "country": "索馬利蘭",
     "region": "非洲",
-    "quote": "Zella是從果到精一個非常重要的貿易港",
+    "quote": "到現在 Zeila 雖然不是一個很正式的大港口 但是有非常多的石油偷渡都是在那邊發生",
     "context": "古貿易港，如今為走私黑港與小漁村",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Zeila%2C_Somaliland.jpg/330px-Zeila%2C_Somaliland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "拉斯吉爾巖洞壁畫",
+    "name": "拉斯吉爾岩畫",
     "name_en": "Laas Geel",
-    "lat": 9.7842,
-    "lon": 44.3481,
+    "lat": 9.7809,
+    "lon": 44.4436,
     "country": "索馬利蘭",
     "region": "非洲",
-    "quote": "那巖壁畫是最早可以追溯到我覺得是西元前四五百年",
-    "context": "峭壁凹洞中的古老巖壁畫，記錄生活與狩獵"
+    "quote": "那個岩壁畫就是在一個也不算山洞它就是一個峭壁上面 然後你就可以看到說 當時的人他們去記錄他們的生活",
+    "context": "露天峭壁凹洞中的古老岩畫，描繪畜牧與生活"
   },
   {
     "name": "亞丁灣",
@@ -49,7 +49,7 @@
     "lon": 48.0,
     "country": "葉門／索馬利蘭",
     "region": "非洲",
-    "quote": "而且他是在雅甸灣的那個位置他其實就是要進紅海",
+    "quote": "對 而且它是在那個亞丁灣的那個位置 它其實就是要進紅海 要進紅海之前一定會進入亞丁灣",
     "context": "通往紅海的要道，索馬利蘭地緣優勢所在",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Envisat_image_of_the_Gulf_of_Aden_ESA219526.jpg/330px-Envisat_image_of_the_Gulf_of_Aden_ESA219526.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

@@ -6,7 +6,7 @@
     "lon": -0.127,
     "country": "英國",
     "region": "歐洲",
-    "quote": "第一個發生的地標喔是在西敏寺這個地方",
+    "quote": "那所以在西敏寺你就可以看到加冕典禮的重頭戲會發生的地方跟這些所有的建築細節 那裡還有歷代的皇室我剛剛說過的這些所有的國王女王他們的墳墓都在西敏寺裡面",
     "context": "加冕典禮舉行地，歷史與儀式脈絡詳述"
   },
   {
@@ -16,7 +16,7 @@
     "lon": -0.142,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我可能會建議大家如果可以的話可以考慮到白金漢宮的正前方",
+    "quote": "如果可以盡量擠在白金漢宮的正前方你能站的位置 因為你會看到這個黃金馬車這樣子出去",
     "context": "推薦加冕典禮當天觀禮地點"
   },
   {
@@ -26,7 +26,7 @@
     "lon": -0.076,
     "country": "英國",
     "region": "歐洲",
-    "quote": "當然就是倫敦塔因為倫敦塔就是放這些國王皇冠珠寶的地方",
+    "quote": "那另外還有哪裡當然就是倫敦塔 因為倫敦塔就是放這些國王皇冠珠寶的地方",
     "context": "收藏王室皇冠珠寶，另有皇家小教堂",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tower_of_London_from_the_Shard_%288515883950%29.jpg/330px-Tower_of_London_from_the_Shard_%288515883950%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -37,8 +37,8 @@
     "lon": -0.607,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在溫沙裡面也有一個聖喬治小教堂",
-    "context": "皇室特用教堂，哈利在此結婚"
+    "quote": "所以在溫莎裡面也有一個聖喬治小教堂",
+    "context": "皇家特用教堂；哈利在溫莎結婚"
   },
   {
     "name": "巴斯大教堂",
@@ -47,27 +47,27 @@
     "lon": -2.359,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他是在巴斯大教堂登基",
-    "context": "第一位英格蘭國王在此登基"
+    "quote": "因為當時巴斯那邊還有以前羅馬的遺跡 所以當時巴斯是蓋得比較漂亮的 所以國王就選漂亮的地方登基",
+    "context": "10世紀Edgar王在此登基，為首位加冕國王"
   },
   {
-    "name": "西敏宮",
+    "name": "西敏宮（國會大廈）",
     "name_en": "Palace of Westminster",
     "lat": 51.5,
     "lon": -0.125,
     "country": "英國",
     "region": "歐洲",
-    "quote": "大家就到了這個西敏宮這邊就是今天大家看到大笨中這個地方的大廳裡面",
+    "quote": "就是今天大家看到大笨鐘這個地方的大廳裡面有一個超華麗的大國宴廳 然後在這個國宴廳裡面還有一隻騎兵走進來",
     "context": "喬治四世奢華加冕晚宴舉辦處"
   },
   {
-    "name": "維多利亞與艾伯特博物館",
+    "name": "維多利亞與亞伯特博物館",
     "name_en": "Victoria and Albert Museum",
     "lat": 51.497,
     "lon": -0.172,
     "country": "英國",
     "region": "歐洲",
-    "quote": "其實在Victoria and Albert V&A博物館裡面呢",
+    "quote": "另外呢你如果好奇歷代這些國王皇后的文物 其實在 Victoria and Albert V&A 博物館裡面",
     "context": "收藏維多利亞時期加冕文物",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Victoria_and_Albert_Museum_Logo.svg/330px-Victoria_and_Albert_Museum_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -78,7 +78,17 @@
     "lon": -3.2,
     "country": "英國",
     "region": "歐洲",
-    "quote": "所以你如果到蘇格蘭的時候在蘇格蘭城堡裡面就可以看到這一顆石頭",
+    "quote": "所以就把這顆石頭先借給蘇格蘭城堡 所以你如果到蘇格蘭的時候 你在蘇格蘭城堡裡面就可以看到這一顆石頭",
     "context": "真理之石借展存放處"
+  },
+  {
+    "name": "西敏公學",
+    "name_en": "Westminster School",
+    "lat": 51.4988,
+    "lon": -0.1287,
+    "country": "英國",
+    "region": "歐洲",
+    "context": "西敏寺隔壁學校，學生曾在加冕椅上刻字",
+    "quote": "因為在西敏寺的隔壁就是西敏公校 那它從很久以前就有小朋友在那上學"
   }
 ]

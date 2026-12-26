@@ -6,17 +6,17 @@
     "lon": 19.04,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "城堡區是在布達",
+    "quote": "但它就是一個四平八穩的建築物 它其實沒有高塔沒有尖塔",
     "context": "布達的主要景點，建築四平八穩無尖塔，現為博物館，夜間打光"
   },
   {
-    "name": "國會大廈",
+    "name": "匈牙利國會大廈",
     "name_en": "Hungarian Parliament Building",
     "lat": 47.507,
     "lon": 19.046,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "國會大廈也是布拉佩斯非常非常有名的建築物",
+    "quote": "然後國會大廈其實一開始蓋的時候是為了要奧匈帝國 這整個大帝國的行政中樞所以他蓋得非常非常的大",
     "context": "原為奧匈帝國行政中樞而建，夜間金色打光"
   },
   {
@@ -26,18 +26,18 @@
     "lon": 19.035,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "從那邊都可以直接看到國會大廈",
+    "quote": "從漁人堡的那個就是坐在那個拱形的陽台上面或那個台階上面 然後拍照後面就是國會大廈這樣子",
     "context": "城堡區塔樓群，熱門網美拍照點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hal%C3%A1szb%C3%A1stya_2017.jpg/330px-Hal%C3%A1szb%C3%A1stya_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "自由女神像",
-    "name_en": "Liberty Statue",
+    "name": "自由女神像（蓋勒特山）",
+    "name_en": "Liberty Statue, Gellért Hill",
     "lat": 47.486,
     "lon": 19.046,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "布達佩斯也有一個自由女神像",
+    "quote": "然後她那個女神手上拿著一片很大的棕櫚樹葉 像是翅膀一樣這樣子",
     "context": "蓋勒特山丘上手持棕櫚葉的女神像，可俯瞰全城"
   },
   {
@@ -47,7 +47,7 @@
     "lon": 19.043,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "那個山其實就叫吉列山",
+    "quote": "就是布達佩斯最近的一個高山丘 所以你可以從那個地方看到整個布達佩斯",
     "context": "自由女神像所在山丘，步道輕鬆好走"
   },
   {
@@ -57,28 +57,29 @@
     "lon": 19.052,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "那個地方是一個有名的溫泉",
+    "quote": "然後那個地方是一個有名的溫泉 然後那一個比較少觀光客去大部分是本地人去",
     "context": "山腳飯店旁的溫泉，多為本地人前往"
   },
   {
-    "name": "英雄廣場",
-    "name_en": "Heroes' Square",
-    "lat": 47.515,
-    "lon": 19.078,
+    "name": "塞切尼溫泉浴場",
+    "name_en": "Széchenyi Thermal Bath",
+    "lat": 47.5186,
+    "lon": 19.0823,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "在Hero Square就是英雄廣場那邊有另外一個很大的SPA澡堂",
-    "context": "附近大型溫泉浴場，週六晚有泳池派對"
+    "quote": "就是英雄廣場那邊有另外一個很大的 spa 澡堂這樣 然後甚至他們每週六晚上都有辦 spa 裡面的電音派對",
+    "context": "英雄廣場旁大型澡堂，每週六晚有泳池電音派對",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Budapest_Sz%C3%A9chenyi_Baths_R02.jpg/330px-Budapest_Sz%C3%A9chenyi_Baths_R02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "紐約咖啡宮",
+    "name": "紐約咖啡館",
     "name_en": "New York Café",
     "lat": 47.499,
     "lon": 19.071,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "大部分人想到布華佩斯大概都會想到就是那個紐約公咖啡館",
-    "context": "華麗飯店咖啡廳，適合拍照打卡"
+    "quote": "然後飯店一樓的大廳有就是一個咖啡廳這樣子 然後好像是世界前十大華麗咖啡廳之一這樣子",
+    "context": "華麗飯店一樓咖啡廳，適合拍照打卡"
   },
   {
     "name": "聖伊什特萬大教堂",
@@ -87,7 +88,7 @@
     "lon": 19.054,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "最常見的是在Saint Basilica大教堂那個主教座堂前面",
+    "quote": "最常見的是在 Saint Basilica 大教堂那個主教座堂前面那邊有一個廣場",
     "context": "前方廣場常舉辦各式市集",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Budapest_Szent_Istvan_Bazilika_R01.jpg/330px-Budapest_Szent_Istvan_Bazilika_R01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -98,17 +99,17 @@
     "lon": 19.06,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "這個市集他在每個六日都有",
+    "quote": "然後這個市集它在每個 六日都有 然後它就是創意市集",
     "context": "週末創意手作市集"
   },
   {
-    "name": "斯慕普拉廢墟酒吧",
+    "name": "辛普拉廢墟酒吧",
     "name_en": "Szimpla Kert",
     "lat": 47.497,
     "lon": 19.064,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "其實是廢墟酒吧",
+    "quote": "它其實是一個公寓 然後在二戰的時候被轟炸到了 然後其實它就變沒辦法住人",
     "context": "二戰受損公寓改成酒吧，週末有農夫與創意市集",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Szimpla_Kert_Trabant.jpg/330px-Szimpla_Kert_Trabant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -119,17 +120,17 @@
     "lon": 19.047,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "我覺得算是蠻值得去走一走的一個島",
-    "context": "多瑙河休閒島，有免費動物園與游泳池"
+    "quote": "然後那個島以前其實是貴族的打獵勝地 因為以前沒有橋到那個島上面所以要去都要坐船",
+    "context": "多瑙河休閒島，有免費動物醫院式動物園與游泳池"
   },
   {
-    "name": "造船島",
+    "name": "老布達島（島節音樂祭會場）",
     "name_en": "Óbuda Island (Sziget)",
     "lat": 47.554,
     "lon": 19.055,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "一個叫做造船島，造船島就是Seagate",
+    "quote": "然後 Sziget 其實也是中歐最大的音樂節 然後就有點像我們的春浪春吶這樣子",
     "context": "舉辦中歐最大音樂節Sziget"
   },
   {
@@ -139,28 +140,28 @@
     "lon": 19.249,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "有一站是在匈牙利就是Hungarian Ring",
+    "quote": "大概在八月的左右八月初八月中左右會巡迴賽會賽到匈牙利",
     "context": "八月F1賽事，市區人潮暴增",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Hungaroring2026.svg/330px-Hungaroring2026.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "布達佩斯爵士俱樂部",
     "name_en": "Budapest Jazz Club",
-    "lat": 47.505,
-    "lon": 19.067,
+    "lat": 47.5138,
+    "lon": 19.0497,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "我自己蠻喜歡去一個爵士酒吧",
+    "quote": "然後他每天都會邀不同的人 不同的爵士樂手去表演 那個都是售票演出",
     "context": "每天售票爵士演出，票價親民"
   },
   {
-    "name": "瓦茨街",
-    "name_en": "Váci Street",
-    "lat": 47.495,
-    "lon": 19.05,
+    "name": "布達佩斯時尚街",
+    "name_en": "Deák Ferenc utca",
+    "lat": 47.4973,
+    "lon": 19.0526,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "在布達佩斯爵有一條藍布拉大道不過它叫做Fashion Street",
+    "quote": "布達佩斯也有一條蘭布拉大道 不過它叫做 fashion street 啦它叫 fashion street",
     "context": "精品徒步街，餐廳又貴又難吃"
   },
   {
@@ -170,7 +171,7 @@
     "lon": 19.045,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "布達佩斯其實是一個被多瑙河貫穿的城市",
+    "quote": "所以晚上的時候你在多瑙河沿岸看所有建築物就是一片的金色",
     "context": "分隔布達與佩斯，沿岸夜景與派對船"
   },
   {
@@ -180,7 +181,7 @@
     "lon": 19.06,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "所有的觀光客大部分活動的區域都在佩斯",
+    "quote": "然後佩斯這邊就是所有的觀光客大部分活動的區域都在佩斯這個地區這樣子",
     "context": "多瑙河東岸，觀光與住宿中心"
   },
   {
@@ -190,7 +191,28 @@
     "lon": 19.028,
     "country": "匈牙利",
     "region": "歐洲",
-    "quote": "多瑙河的左邊這邊是叫做布達",
+    "quote": "那布達是比較老城區 也不是說老城就是它它不是商業區 不是觀光區",
     "context": "多瑙河西岸，非商業區，城堡所在"
+  },
+  {
+    "name": "馬提亞斯教堂",
+    "name_en": "Matthias Church",
+    "lat": 47.5016,
+    "lon": 19.0342,
+    "country": "匈牙利",
+    "region": "歐洲",
+    "context": "城堡區多尖塔教堂，常被誤認為城堡",
+    "quote": "大部分人都會誤以為那個教堂是城堡 因為那個教堂是有尖塔的 而且超多尖塔的",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/MatyasTemplomFotoThalerTamas20162.JPG/330px-MatyasTemplomFotoThalerTamas20162.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "布達佩斯地鐵1號線",
+    "name_en": "Millennium Underground (M1)",
+    "lat": 47.503,
+    "lon": 19.06,
+    "country": "匈牙利",
+    "region": "歐洲",
+    "context": "歐陸最古老地鐵，車廂車站皆為瓷磚牆",
+    "quote": "然後車廂跟車站全部都是瓷磚牆壁 然後是骨瓷磚 然後其實還蠻可愛的"
   }
 ]

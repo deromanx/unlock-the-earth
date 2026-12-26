@@ -6,7 +6,7 @@
     "lon": -0.137,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他當時就決定要到這個英國的南部有一個非常時髦的城市叫做Brighton",
+    "quote": "那所以呢他當時就決定要到這個英國的南部有一個非常時髦的城市叫做 Brighton",
     "context": "洗頭王創業並成為時尚海濱城市的名人",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/At_Brighton%2C_East_Sussex_2024_019.jpg/330px-At_Brighton%2C_East_Sussex_2024_019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": -0.1372,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他在那邊蓋了一個模仿中國式的宮殿",
+    "quote": "叫 Brighton Pavilion 裡面有很多假的中國元素",
     "context": "喬治四世建造的仿中式宮殿，二戰曾作醫院"
   },
   {
@@ -27,27 +27,27 @@
     "lon": -0.1385,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在Brighton博物館裡面有一幅他的這個肖像畫",
+    "quote": "在 Brighton 博物館裡面有一幅他的肖像畫",
     "context": "收藏洗頭王穆罕默德肖像畫"
   },
   {
-    "name": "七姐妹峭壁",
+    "name": "七姊妹斷崖",
     "name_en": "Seven Sisters Cliffs",
-    "lat": 50.7637,
-    "lon": 0.153,
+    "lat": 50.753,
+    "lon": 0.172,
     "country": "英國",
     "region": "歐洲",
-    "quote": "一個知名的景點叫七姐妹峭壁",
+    "quote": "她離一個知名的景點叫七姊妹峭壁 Seven Sisters 它是哈利波特其中一個拍攝的景點",
     "context": "哈利波特拍攝景點，位於布萊頓附近"
   },
   {
-    "name": "紅磚街",
+    "name": "紅磚巷",
     "name_en": "Brick Lane",
     "lat": 51.5215,
     "lon": -0.0716,
     "country": "英國",
     "region": "歐洲",
-    "quote": "所以這個Brick Lane也有很多很多的這個Bangladesh的食物",
+    "quote": "到了那邊你就會看到很多的這個 Bangladesh 的餐廳在那邊就是這個原因",
     "context": "從法國、猶太到孟加拉移民聚居的街區"
   },
   {
@@ -57,7 +57,7 @@
     "lon": -0.205,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在Notting Hill這邊當時就有很多的這個房東",
+    "quote": "就是當時 Notting Hill 發生了這些 集體毆打跟暴力事件這樣子",
     "context": "1958年種族暴動與嘉年華的發源地"
   },
   {
@@ -67,7 +67,7 @@
     "lon": -0.2,
     "country": "英國",
     "region": "歐洲",
-    "quote": "所以很多人來倫敦的時候在9月多的時候還是也會想要去體驗這個Notting Hill Festival",
+    "quote": "而且它的嘉年華是非常非常熱鬧 而且充滿了這些加勒比海啊 獨特風格",
     "context": "以加勒比海文化促進族群融合的嘉年華",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notting_Hill_Carnival_2018_%283%29.jpg/330px-Notting_Hill_Carnival_2018_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -78,7 +78,7 @@
     "lon": -0.1156,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在倫敦你如果想體驗加勒比海菜有一站叫Brixton",
+    "quote": "Brixton 那邊就有很多加勒比海的後裔在那 所以那邊有很多的加勒比海烤雞",
     "context": "加勒比海後裔聚居地，有烤雞與美食"
   },
   {
@@ -88,7 +88,7 @@
     "lon": -0.1294,
     "country": "英國",
     "region": "歐洲",
-    "quote": "離他不遠旁邊有一個公園叫Tavistock Square",
+    "quote": "離它不遠旁邊有一個公園叫 Tavistock Square 裡面也有一個甘地的紀念雕像",
     "context": "設有甘地紀念雕像的公園"
   },
   {
@@ -98,8 +98,8 @@
     "lon": -0.1269,
     "country": "英國",
     "region": "歐洲",
-    "quote": "就在我們的國會就是大家熟悉的這個大笨鐘那邊他的對面就有一個聖雄甘地的雕像",
-    "context": "與丘吉爾雕像相對，象徵對非暴力的敬意"
+    "quote": "就在我們的國會 就是大家熟悉的大笨鐘那邊它的對面 就有一個聖雄甘地的雕像",
+    "context": "國會對面的甘地像，離曾歧視他的邱吉爾不遠"
   },
   {
     "name": "內殿律師學院",
@@ -108,7 +108,7 @@
     "lon": -0.1103,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他當時是在這個In the Temple這",
+    "quote": "他來念法律他當時是這個他在 1888 年的時候 19 歲的時候來倫敦學法律他當時是在 inner temple 這 inner temple 這",
     "context": "甘地1888年來倫敦學習法律之處"
   },
   {
@@ -118,7 +118,7 @@
     "lon": -0.1086,
     "country": "英國",
     "region": "歐洲",
-    "quote": "印刷機第一次登陸倫敦就是在這個印刷街Fleet Street",
+    "quote": "我們就是印刷機第一次登陸倫敦就是在這個印刷街 Fleet Street 印刷機就開始在這裡",
     "context": "報業與印刷產業聚集的傳統媒體街"
   },
   {
@@ -128,18 +128,18 @@
     "lon": -0.1419,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他去白金漢宮接見當時的這個國王",
+    "quote": "因為他當時在這個 1931 年的時候他去白金漢宮接見當時的這個國王 那這個他穿的非常非常的簡樸",
     "context": "甘地1931年身著簡樸衣衫謁見國王"
   },
   {
     "name": "巴克斯頓紀念碑",
     "name_en": "Buxton Memorial Fountain",
-    "lat": 51.4996,
-    "lon": -0.1263,
+    "lat": 51.4961,
+    "lon": -0.1248,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在我們的國會的旁邊就有一個五顏六色有點像是一個小尖塔的紀念碑",
-    "context": "紀念廢除奴隸貿易的議員巴克斯頓",
+    "quote": "所以在我們的國會的旁邊就有一個五顏六色的 有點像是一個小尖塔的紀念碑 它就叫 Buxton Memorial",
+    "context": "紀念推動停止販賣黑奴的巴克斯頓",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Buxton_Memorial_50577.jpg/330px-Buxton_Memorial_50577.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -149,7 +149,7 @@
     "lon": -0.1384,
     "country": "英國",
     "region": "歐洲",
-    "quote": "Claphan Night就是在倫敦有個地方叫Claphan那邊",
+    "quote": "Clapham Nine 就是在倫敦有個地方叫 Clapham 那邊",
     "context": "克拉珀姆派廢奴運動者的聚集地"
   },
   {
@@ -159,8 +159,8 @@
     "lon": -0.0886,
     "country": "英國",
     "region": "歐洲",
-    "quote": "就在倫敦bankstation今天中國銀行在的地方成立了一個辦公室",
-    "context": "羅斯柴爾德設辦公室處理奴隸賠償金",
+    "quote": "然後就在倫敦 Bank Station 呢 今天中國銀行在的地方 成立了一個辦公室",
+    "context": "英國政府借款贖回黑奴，於此設辦公室發放補償",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Bank_station_entrance_look_to_Bank.JPG/330px-Bank_station_entrance_look_to_Bank.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -170,7 +170,7 @@
     "lon": -0.127,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在大英博物館辦了一個有關緬甸的文化展覽",
+    "quote": "因為在大英博物館辦了一個有關緬甸的文化展覽",
     "context": "曾舉辦緬甸文化展覽，談及歸還英國國旗",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/British_Museum_from_NE_2.JPG/330px-British_Museum_from_NE_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -192,7 +192,7 @@
     "lon": 72.8354,
     "country": "印度",
     "region": "亞洲",
-    "quote": "有一小塊土地就是今天的孟買",
+    "quote": "就是今天的孟買 然後這個就是東印度公司的開端 東印度公司進入南亞就是從孟買開始",
     "context": "查理二世嫁妝，東印度公司進入南亞的起點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Mumbai_Bandra-Worli_Sea_Link.jpg/330px-Mumbai_Bandra-Worli_Sea_Link.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

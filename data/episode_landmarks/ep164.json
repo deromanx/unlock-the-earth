@@ -2,11 +2,11 @@
   {
     "name": "草悟道廣場",
     "name_en": "Caowudao (Calligraphy Greenway) Plaza",
-    "lat": 24.1386,
-    "lon": 120.6633,
-    "country": "臺灣",
+    "lat": 24.1513,
+    "lon": 120.6636,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "在臺中市草悟道廣場 B 區",
+    "quote": "歡迎大家到台中市最綠意盎然的草悟道 共同支持在地優質的新創品牌",
     "context": "開場廣告：青創品牌頒獎典禮與青創市集舉辦地點"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 38.0353,
     "country": "俄羅斯",
     "region": "歐洲",
-    "quote": "我是莫斯科郊外",
+    "quote": "我是莫斯科郊外 莫斯科州就是我們莫斯科市 然後還有莫斯科的郊外",
     "context": "來賓老家所在，離莫斯科市五六十公里的小鎮"
   },
   {
@@ -24,9 +24,9 @@
     "name_en": "National Chengchi University",
     "lat": 24.9871,
     "lon": 121.5771,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "所以我就找到了政大",
+    "quote": "對啊所以我就找到了政大 然後他們的俄羅斯研究所 然後我就這樣好像很適合我",
     "context": "來賓就讀俄羅斯研究所的學校"
   },
   {
@@ -36,7 +36,7 @@
     "lon": 114.0579,
     "country": "中國",
     "region": "亞洲",
-    "quote": "到深圳在廣東那邊",
+    "quote": "然後後面大三的時候去那邊交換了一個學期 喔你有到中國交換過 到深圳在廣東那邊",
     "context": "來賓大三赴中國交換一學期的地點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Commercial_area_of_futian_to_east2020.jpg/330px-Commercial_area_of_futian_to_east2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -47,8 +47,8 @@
     "lon": 39.7231,
     "country": "俄羅斯",
     "region": "歐洲",
-    "quote": "索契就是黑海邊嘛",
-    "context": "俄羅斯南方溫暖的度假勝地，辦過冬奧",
+    "quote": "那邊滿暖的就是暖和的 也算是度假勝地 而且那邊也有山有海就是你可以滑雪也可以",
+    "context": "黑海邊溫暖的度假勝地，辦過奧運，有山有海可滑雪",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sochi_harbour.jpg/330px-Sochi_harbour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -58,18 +58,18 @@
     "lon": 37.6173,
     "country": "俄羅斯",
     "region": "歐洲",
-    "quote": "你隨便在莫斯科逛一逛會看到到處有很多教堂",
-    "context": "教堂林立，也是來賓通勤與返鄉所在",
+    "quote": "它可能是就是你隨便在莫斯科逛一逛 會看到到處有很多教堂",
+    "context": "隨處可見教堂；夏天會破30度，冬天冷到爆",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/330px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "俄羅斯駐臺北代表處",
-    "name_en": "Representative Office of Russia in Taipei",
-    "lat": 25.0396,
-    "lon": 121.5434,
-    "country": "臺灣",
+    "name": "俄羅斯駐台北代表處",
+    "name_en": "Representative Office in Taipei for the Moscow-Taipei Coordination Commission on Economic and Cultural Cooperation",
+    "lat": 25.0335,
+    "lon": 121.5619,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "去我們的代表處那邊有一個小小的抗議活動",
+    "quote": "然後第二天就是 25 號去我們的代表處那邊有一個小小的抗議活動",
     "context": "戰爭爆發隔天來賓參加反戰抗議的地點"
   }
 ]

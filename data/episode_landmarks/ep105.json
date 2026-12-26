@@ -6,7 +6,7 @@
     "lon": 28.0089,
     "country": "南非",
     "region": "非洲",
-    "quote": "有一個必看的就是那個種族隔離博物館",
+    "quote": "他們會被因為種族隔離政策那種政治犯會被關禁閉 那關禁閉那個房間其實非常非常小 你要轉身基本上都很難",
     "context": "約翰尼斯堡必訪，展示種族隔離歷史與曼德拉抗爭"
   },
   {
@@ -16,18 +16,18 @@
     "lon": 27.854,
     "country": "南非",
     "region": "非洲",
-    "quote": "有個全世界最大的那個平民窟叫做Soweto",
-    "context": "約翰尼斯堡近郊貧民區，參加導覽團參觀"
+    "quote": "我覺得我們走的路線應該是會讓遊客去走的 所以比較觀光的貧民窟路線 所以比較沒有那麼寫實",
+    "context": "約翰尼斯堡近郊貧民窟，參加導覽團參觀"
   },
   {
     "name": "索維托發電廠高空彈跳",
     "name_en": "Orlando Towers",
-    "lat": -26.24,
-    "lon": 27.934,
+    "lat": -26.2547,
+    "lon": 27.9258,
     "country": "南非",
     "region": "非洲",
-    "quote": "它是一個廢棄的火力發電廠那廢棄之後變成高空彈跳的地方",
-    "context": "廢棄發電廠冷卻塔間的彩繪高空彈跳"
+    "quote": "兩個火力發電廠的中間 中間架一條橋 然後那個高度剛好是 100 公尺",
+    "context": "貧民窟內廢棄火力發電廠間的彩繪高空彈跳"
   },
   {
     "name": "曼德拉故居博物館",
@@ -36,8 +36,8 @@
     "lon": 27.9087,
     "country": "南非",
     "region": "非洲",
-    "quote": "他那邊也有曼德拉紀念館",
-    "context": "索維托的曼德拉故居，陳列椅子與獎狀"
+    "quote": "曼德拉紀念館裡面放著就是他的他曾經坐過的椅子啊 然後他的一些獎狀他的床這樣子",
+    "context": "索維托的曼德拉故居，陳列椅子、獎狀與床"
   },
   {
     "name": "約翰尼斯堡市中心",
@@ -46,8 +46,8 @@
     "lon": 28.0473,
     "country": "南非",
     "region": "非洲",
-    "quote": "他們剛去的時候去那個當場的時候被搶了",
-    "context": "臺大交換生友人在市中心遭十七人搶劫"
+    "quote": "17 個人從旁邊衝出來搶他們的東西 17 個人然後又打然後又把他們相機啊包包全部搶走",
+    "context": "台大交換生一行在市中心遭17人圍毆搶劫"
   },
   {
     "name": "桌山",
@@ -56,7 +56,7 @@
     "lon": 18.4098,
     "country": "南非",
     "region": "非洲",
-    "quote": "你知聽過那個table mountain嗎",
+    "quote": "然後你從機場出來要進市區你會看到一個非常平整的一座山 它是平的 它為什麼叫桌山呢就是上帝的餐桌",
     "context": "開普敦平頂山，被稱為上帝的餐桌",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/330px-Table_Mountain_DanieVDM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -67,7 +67,7 @@
     "lon": 18.474,
     "country": "南非",
     "region": "非洲",
-    "quote": "你已經算是來到非洲最南段",
+    "quote": "所以那邊就是一個拍照的好地方告訴你 你已經算是來到了非洲最南端",
     "context": "野生企鵝與拍照景點，開普敦出發",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/CapeHopePeninsulaMap.png/330px-CapeHopePeninsulaMap.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -78,30 +78,30 @@
     "lon": 18.3714,
     "country": "南非",
     "region": "非洲",
-    "quote": "那邊是關曼德拉的地方",
-    "context": "曼德拉被囚二十多年，由前囚犯擔任導遊",
+    "quote": "那個導遊就是曼德拉的獄友 曼德拉的獄友變成導遊",
+    "context": "曼德拉被囚二十多年，由前獄友擔任導遊",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Robben_Island_-_Cape_Town%2C_South_Africa_%283883849594%29.jpg/330px-Robben_Island_-_Cape_Town%2C_South_Africa_%283883849594%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "海豹島",
-    "name_en": "Seal Island (Duiker Island)",
-    "lat": -34.0522,
-    "lon": 18.3453,
+    "name_en": "Duiker Island",
+    "lat": -34.0589,
+    "lon": 18.3264,
     "country": "南非",
     "region": "非洲",
-    "quote": "我太靠近那個海豹島了嘛",
+    "quote": "它很大隻非常非常大隻然後有一個是因為我太靠近那個海豹島了嘛 他在那邊曬太陽",
     "context": "開普敦外海與海豹一起潛水",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tuleny.jpg/330px-Tuleny.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "開普敦跳蚤市場",
-    "name_en": "Cape Town Flea Market",
+    "name_en": "",
     "lat": -33.9249,
     "lon": 18.4241,
     "country": "南非",
     "region": "非洲",
-    "quote": "我就先跑去那個跳蚤市場好了",
-    "context": "逛市集意外找到民國63年臺灣十元硬幣"
+    "quote": "找到我們台灣的硬幣中華民國 而且那個硬幣是民國 63 年製作的 是我們早期的 10 塊錢你知道嗎",
+    "context": "逛市集意外找到民國63年台灣十元硬幣"
   },
   {
     "name": "克魯格國家公園",
@@ -110,7 +110,18 @@
     "lon": 31.5547,
     "country": "南非",
     "region": "非洲",
-    "quote": "我去克福哥國家公園參加五天四夜的團",
+    "quote": "但是我去克魯格國家公園參加五天四夜的團 只要一萬六",
     "context": "五天四夜野生動物旅程，尋找非洲五霸"
+  },
+  {
+    "name": "開普敦",
+    "name_en": "Cape Town",
+    "lat": -33.9249,
+    "lon": 18.4241,
+    "country": "南非",
+    "region": "非洲",
+    "context": "Ben 最愛的城市，觀光資源多、治安較約堡好",
+    "quote": "沒錯就是我現在目前去了大概 50 個國家 然後去了那麼多城市我最愛的就是開普敦",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Camps_bay_%2853460319478%29_%28cropped%29.jpg/330px-Camps_bay_%2853460319478%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

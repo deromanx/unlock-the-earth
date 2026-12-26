@@ -6,49 +6,50 @@
     "lon": 132.5,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "在北領地這邊有一個國家公園,它叫做卡卡杜國家公園",
-    "context": "澳洲最大國家公園,有原住民壁畫、鱷魚、瀑布",
+    "quote": "這邊的山壁上有很多原住民他們的壁畫 就是澳洲國家公園裡面最多原住民壁畫的一個地方",
+    "context": "澳洲最大國家公園，有原住民壁畫、鱷魚、瀑布",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kakadu_2431.jpg/330px-Kakadu_2431.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "達爾文鱷魚公園(死亡之籠)",
-    "name_en": "Crocodylus Park / Cage of Death, Darwin",
-    "lat": -12.4634,
-    "lon": 130.8456,
+    "name": "達爾文鱷魚灣（死亡之籠）",
+    "name_en": "Crocosaurus Cove",
+    "lat": -12.4627,
+    "lon": 130.8394,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "它有一個活動叫做死亡之龍",
-    "context": "市區鱷魚動物園,體驗透明籠子與鱷魚近距離接觸"
+    "quote": "它就是它會把你放在一個透明的籠子裡面 然後再把你 丟到水裡面",
+    "context": "市區鱷魚動物園，在透明籠中下水與鹹水鱷近距離接觸"
   },
   {
-    "name": "達爾文港",
+    "name": "達爾文港灣",
     "name_en": "Darwin Harbour",
     "lat": -12.47,
     "lon": 130.84,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "澳洲唯一被日本打過的地方,就叫做達爾文港",
-    "context": "二戰時唯一遭日軍轟炸的澳洲地點"
+    "quote": "那這個的確在歷史上有發生過 澳洲唯一被日本打過的地方就叫做達爾文港",
+    "context": "二戰時澳洲唯一遭日軍轟炸的地點"
   },
   {
-    "name": "列儂巷",
-    "name_en": "Lennon Court (Perth)",
-    "lat": -31.954,
-    "lon": 115.86,
+    "name": "倫敦閣",
+    "name_en": "London Court",
+    "lat": -31.9545,
+    "lon": 115.8596,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "市區還有一個巷子叫做Lennon Court",
-    "context": "伯斯市區維多利亞式建築小巷"
+    "quote": "它那個巷子就是兩旁都是那種維多利亞式的建築 走進去很像在英國的小鎮裡面那種感覺",
+    "context": "伯斯市區小巷，兩旁維多利亞式建築，像英國小鎮",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/.00_2609_London_Court_shopping_arcade_in_Perth_%28Australia%29.jpg/330px-.00_2609_London_Court_shopping_arcade_in_Perth_%28Australia%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "天鵝塔(鐘塔)",
-    "name_en": "Swan Bells",
+    "name": "天鵝鐘塔",
+    "name_en": "The Bell Tower (Swan Bells)",
     "lat": -31.9583,
     "lon": 115.8567,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "它叫做Swan Tower",
-    "context": "河邊天鵝造型鐘塔,伯斯市區地標"
+    "quote": "然後在那個河邊有一個鐘塔 它看起來它的造型很像一個天鵝佇立在河邊的那種感覺",
+    "context": "天鵝河畔、造型似天鵝的鐘塔"
   },
   {
     "name": "天鵝河",
@@ -57,8 +58,8 @@
     "lon": 115.86,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "這條河就叫做Swan River",
-    "context": "環繞伯斯的河流,可河邊散步"
+    "quote": "因為在伯斯的話他們有一條河圍繞著它 這條河就叫做 Swan River 就天鵝河這樣子",
+    "context": "環繞伯斯的河流，作者沿河散步愛上這座城市"
   },
   {
     "name": "科特斯洛海灘",
@@ -67,8 +68,8 @@
     "lon": 115.757,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "我在博斯最喜歡的海灘,它叫做Coteslo Beach",
-    "context": "作者最愛的海灘,看夕陽、連四年慶生"
+    "quote": "那我真的覺得那邊很美 甚至我連續四年的生日我都跑到這邊拍照",
+    "context": "作者最愛的伯斯海灘，看夕陽，連續四年生日來拍照"
   },
   {
     "name": "羅特尼斯島",
@@ -77,8 +78,8 @@
     "lon": 115.513,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "博斯的話,它旁邊有一個小島,它叫做Ronas Island",
-    "context": "短尾矮袋鼠(微笑袋鼠)棲息的小島"
+    "quote": "然後那個小島上有一個很特別的動物 它叫做 quokka quokka 是一種短尾的小袋鼠",
+    "context": "伯斯外海小島，有微笑袋鼠 quokka，可騎車浮潛"
   },
   {
     "name": "巴瑟爾頓棧橋",
@@ -87,8 +88,8 @@
     "lon": 115.348,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "海邊呢,有一個很長很長的堤防",
-    "context": "長兩公里木棧道與小火車,疑似神隱少女海上列車"
+    "quote": "它的海邊有一個很長很長的堤防 應該說長堤的木棧道這樣子 大概兩公里那麼長",
+    "context": "約兩公里長木棧道與小火車，傳為神隱少女海上列車取景"
   },
   {
     "name": "瑪格麗特河",
@@ -97,8 +98,8 @@
     "lon": 115.075,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "有一個叫瑪格麗特河的酒莊",
-    "context": "西澳著名酒莊區,公路旅行重點"
+    "quote": "最愛的一個行程就是去他們有一個叫瑪格麗特河的酒莊 它在伯斯的南邊這樣子喔",
+    "context": "伯斯南方酒莊區，作者最愛的三天公路旅行"
   },
   {
     "name": "漢姆林灣",
@@ -107,8 +108,8 @@
     "lon": 115.027,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "有一個海灘,它叫做Hamling Bay",
-    "context": "可近距離看到野生鱝魚的海灘"
+    "quote": "它叫做 Hamelin Bay 在這個海灘呢你會有很大的機會看到野生的魟魚",
+    "context": "可在沙灘邊近距離看到野生魟魚"
   },
   {
     "name": "勒文角燈塔",
@@ -117,8 +118,8 @@
     "lon": 115.135,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "它那個燈塔說,它是看太平洋和印度洋交界的一個地方",
-    "context": "可觀鯨,看兩大洋交界的燈塔"
+    "quote": "那個燈塔說它是看太平洋和印度洋交界的一個地方 你就會看到那個海的顏色好像稍微有點不一樣的那種感覺",
+    "context": "號稱看兩大洋交界的燈塔，特定季節可觀鯨"
   },
   {
     "name": "彭伯頓",
@@ -127,17 +128,38 @@
     "lon": 116.036,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "它有一個叫Pemberton的一個區塊",
-    "context": "高聳森林區,有可攀爬的瞭望樹"
+    "quote": "它有一個叫 Pemberton 的一個區塊 然後它這邊都是很高很高的森林",
+    "context": "高聳森林區，有可攀爬、近 60 公尺的巡火瞭望樹"
   },
   {
-    "name": "皇家秀(伯斯皇家展)",
+    "name": "伯斯皇家秀",
     "name_en": "Perth Royal Show",
-    "lat": -31.95,
-    "lon": 115.955,
+    "lat": -31.9806,
+    "lon": 115.7795,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "像是有去到澳洲的皇家秀,它叫做royal show",
-    "context": "農牧展兼遊樂園,作者在鬼屋打工"
+    "quote": "Royal Show 你可以把它想像是農牧產品的特展 再加上六福村 再加上園遊會的概念",
+    "context": "農牧展加遊樂園，作者在鬼屋打工扮鬼嚇人"
+  },
+  {
+    "name": "達爾文",
+    "name_en": "Darwin",
+    "lat": -12.4634,
+    "lon": 130.8456,
+    "country": "澳洲",
+    "region": "大洋洲",
+    "context": "北領地首府，作者打工第一站，炎熱、市中心極小",
+    "quote": "就是有商店的街就三條而已 它那個城市小到你用腳散步一個下午就可以走完的一個地方"
+  },
+  {
+    "name": "伯斯",
+    "name_en": "Perth",
+    "lat": -31.9523,
+    "lon": 115.8613,
+    "country": "澳洲",
+    "region": "大洋洲",
+    "context": "西澳首府，作者打工第二站，熱鬧不喧囂、適合公路旅行",
+    "quote": "這個城市的步調我很喜歡 就是它是熱鬧 但是它不會很喧囂那種感覺",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Perth_CBD_skyline_from_State_War_Memorial_Lookout%2C_2023%2C_04_b.jpg/330px-Perth_CBD_skyline_from_State_War_Memorial_Lookout%2C_2023%2C_04_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

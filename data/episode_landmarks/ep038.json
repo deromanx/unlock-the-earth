@@ -6,18 +6,18 @@
     "lon": 114.307,
     "country": "中國",
     "region": "亞洲",
-    "quote": "我們今天來講一下那個開封",
+    "quote": "然後開封不是只有包青天 就是很多的文人都走過 吃喝玩樂就是很棒的一個古代的城市",
     "context": "北宋古都汴京，本集主題，古蹟多為重建"
   },
   {
-    "name": "開封府",
-    "name_en": "Kaifeng Prefecture Office (Baogong Temple area)",
-    "lat": 34.804,
-    "lon": 114.351,
+    "name": "包公祠",
+    "name_en": "Lord Bao Memorial Temple",
+    "lat": 34.785,
+    "lon": 114.335,
     "country": "中國",
     "region": "亞洲",
-    "quote": "包公那個真的開封府它的已經不見了",
-    "context": "包青天衙門，原址被黃河淹沒，現為復建"
+    "quote": "可是它現在算是包公祠 它也真的就是千年古蹟但你去看也會覺得就是像你剛剛講的 感覺工人剛走",
+    "context": "開封府原址遭黃河淹沒，現為包公祠，整修得很新"
   },
   {
     "name": "大相國寺",
@@ -26,19 +26,19 @@
     "lon": 114.35,
     "country": "中國",
     "region": "亞洲",
-    "quote": "像那個大象國寺就是大就是大小的大",
-    "context": "李清照曾走過的佛寺，重建後很新",
+    "quote": "國家的國它是一個佛寺大相國寺 結果我去的時候我就想說李清照走過 她跟她老公來這邊散步",
+    "context": "李清照與丈夫散步過的佛寺，整修後很新",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Daxiangguosi_1.jpg/330px-Daxiangguosi_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "清明上河園",
     "name_en": "Qingming Riverside Park",
-    "lat": 34.808,
-    "lon": 114.287,
+    "lat": 34.811,
+    "lon": 114.334,
     "country": "中國",
     "region": "亞洲",
-    "quote": "清明上河圖主題樂園這樣",
-    "context": "復刻清明上河圖的主題樂園"
+    "quote": "比如說我去的時候就發現 他們竟然復刻了跟清明上河圖裡面一模一樣的建築",
+    "context": "復刻清明上河圖建築的主題樂園"
   },
   {
     "name": "紫禁城",
@@ -47,7 +47,7 @@
     "lon": 116.397,
     "country": "中國",
     "region": "亞洲",
-    "quote": "紫禁城啊",
+    "quote": "我去北京我覺得北京是很新 但是要看舊東西很多 紫禁城啊",
     "context": "北京古蹟，看起來很新",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/330px-The_Forbidden_City_-_View_from_Coal_Hill.jpg"
   },
@@ -58,7 +58,7 @@
     "lon": 116.403,
     "country": "中國",
     "region": "亞洲",
-    "quote": "衚衕真的要快點看",
+    "quote": "胡同真的要快點看耶雖然我們今年應該也去不成 快點看為什麼 它被拆光了",
     "context": "老胡同被拆除改建"
   },
   {
@@ -68,8 +68,8 @@
     "lon": 116.397,
     "country": "中國",
     "region": "亞洲",
-    "quote": "為了要蓋鳥巢",
-    "context": "2008奧運場館，興建時拆除許多衚衕",
+    "quote": "然後其實之前那個奧運為了要蓋鳥巢 你說 08 年的時候 對鳥巢就拆掉好多好多胡同",
+    "context": "2008奧運場館，興建時拆除許多胡同",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Acrocephalus_arundinaceus_nest_%28cropped%29.jpg/330px-Acrocephalus_arundinaceus_nest_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -79,8 +79,8 @@
     "lon": 114.303,
     "country": "中國",
     "region": "亞洲",
-    "quote": "就是看那個黃賀樓啊",
-    "context": "湖北名樓，重建後很新",
+    "quote": "我去湖北的時候就是看那個黃鶴樓啊 我們不是有學那個故人西辭黃鶴樓嗎",
+    "context": "湖北名樓，看起來很新不像古蹟",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/CN_-_Hubei_-_Wuhan_-_Kranichpagode.jpg/330px-CN_-_Hubei_-_Wuhan_-_Kranichpagode.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -90,18 +90,18 @@
     "lon": 99.707,
     "country": "中國",
     "region": "亞洲",
-    "quote": "就是雲南那邊有個地方中店",
-    "context": "香格里拉古城，後來失火重建"
+    "quote": "我想到我之前去那個就是雲南那邊有個地方中甸 就是傳說中的香格里拉 那邊有個古城",
+    "context": "香格里拉古城，原本就新，後來失火"
   },
   {
     "name": "烏鎮",
     "name_en": "Wuzhen",
-    "lat": 30.638,
+    "lat": 30.745,
     "lon": 120.488,
     "country": "中國",
     "region": "亞洲",
-    "quote": "像烏鎮你有去過烏鎮",
-    "context": "江南水鄉古鎮，乾淨如新",
+    "quote": "像烏鎮 你有去過烏鎮超扯的就看起來好像真的是昨天蓋好的",
+    "context": "江南水鄉古鎮，乾淨得像昨天剛蓋好",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/1_wuzhen_aerial_2023.jpg/330px-1_wuzhen_aerial_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -111,8 +111,8 @@
     "lon": 114.408,
     "country": "中國",
     "region": "亞洲",
-    "quote": "惠州的西湖在廣東",
-    "context": "蘇軾與朝雲走過的湖畔",
+    "quote": "惠州的西湖在廣東 那時候我就想說我在走那個蘇軾跟他的一個妾叫朝雲 我說我走他們走過的路耶",
+    "context": "蘇軾與妾朝雲走過的湖畔",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Huizhou_West_Lake.jpg/330px-Huizhou_West_Lake.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

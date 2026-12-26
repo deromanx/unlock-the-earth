@@ -6,19 +6,19 @@
     "lon": 25.461,
     "country": "希臘",
     "region": "歐洲",
-    "quote": "譬如說聖托里尼島 他還有服務項目是幫你辦婚禮",
-    "context": "分享希臘旅行時島上提供辦婚禮等服務項目",
+    "quote": "譬如說聖托里尼島 它還有那個服務項目是幫你辦婚禮",
+    "context": "希臘旅行時島上的服務清單竟包含幫人辦婚禮",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2011_Dimos_Thiras.png/330px-2011_Dimos_Thiras.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "巴布亞紐幾內亞島",
-    "name_en": "New Guinea Island",
+    "name": "新幾內亞島",
+    "name_en": "New Guinea",
     "lat": -5.5,
     "lon": 141.0,
     "country": "巴布亞紐幾內亞",
     "region": "大洋洲",
-    "quote": "它是這個巴布亞島 它中間切一半 左邊是印尼的領土",
-    "context": "介紹新幾內亞島被一分為二的地理特色"
+    "quote": "它是這個巴布亞島它中間切一半 左邊是印尼的領土 右邊就是獨立國家巴布亞紐幾內亞",
+    "context": "島嶼被一分為二，西半屬印尼、東半為巴布亞紐幾內亞"
   },
   {
     "name": "巴黎",
@@ -27,8 +27,8 @@
     "lon": 2.352,
     "country": "法國",
     "region": "歐洲",
-    "quote": "有一次我去巴黎玩的時候 然後就會被人家騙錢",
-    "context": "主持人在巴黎街頭被杯子球詐騙",
+    "quote": "有啦有一次我去巴黎玩的時候 然後結果被人家騙錢 讓我覺得很不爽超級不爽",
+    "context": "主持人在巴黎遇上杯子藏球賭局詐騙，被騙50歐元",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

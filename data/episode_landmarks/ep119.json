@@ -1,13 +1,13 @@
 [
   {
-    "name": "瑯勃拉邦",
+    "name": "龍坡邦",
     "name_en": "Luang Prabang",
     "lat": 19.8856,
     "lon": 102.1347,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "比如說寮國龍坡邦我們就會有一個下午的走讀",
-    "context": "隨行旅人帶領下午走讀的例子"
+    "quote": "比如說寮國龍坡邦我們就會有一個下午的走讀 那個走讀就是隨行人你必須要 hold 全場必須要跟小乘客去分享那個城市還有各個景點的故事",
+    "context": "隨行旅人帶領下午城市走讀的例子"
   },
   {
     "name": "瑪琅",
@@ -16,29 +16,39 @@
     "lon": 112.6326,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "我們再回到了那個城市那個城市叫馬浪",
-    "context": "爪哇行程中遇到大學老師、前往村莊的據點",
+    "quote": "然後我們就再回到了那個城市那個城市叫馬浪 然後我們回到馬浪之後我們就跟那個老師碰面 然後老師就帶著我們去到其中一個村莊那個村莊叫苦柱村",
+    "context": "爬完火山後回到此城與大學老師會合，再前往村莊",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Tugu_Malang.jpg/330px-Tugu_Malang.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "苦柱村",
-    "name_en": "Kukuh Village (Java, near Malang)",
+    "name_en": "",
     "lat": -8.05,
     "lon": 112.7,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "然後老師就帶著我們去到其中一個村莊那個村莊叫苦柱村",
-    "context": "爪哇偏鄉村莊，寄宿家庭與宗教晚會的核心地點"
+    "quote": "那真的就是沒有任何的遊客他們就說 據他們所說從來沒有任何的外國人進入到那個村莊裡面",
+    "context": "瑪琅附近偏鄉村莊，寄宿家庭與宗教晚會的核心地點"
   },
   {
     "name": "馬祖",
-    "name_en": "Matsu (Lienchiang)",
+    "name_en": "Matsu Islands",
     "lat": 26.1602,
     "lon": 119.951,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我就獨享了一整片青壁跟那一整片海",
-    "context": "作者疫情低潮時前往沉澱，後成明星國內團",
+    "quote": "就是如果你有去馬祖你就會知道馬祖是一個非常非常 peaceful 的地方 非常的緩慢 然後非常的",
+    "context": "疫情低潮時前往沉澱兩三週，後成明星國內團",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E9%A6%AC%E7%A5%96%E4%B9%8B%E5%8A%8D.JPG/330px-%E9%A6%AC%E7%A5%96%E4%B9%8B%E5%8A%8D.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "芹壁村",
+    "name_en": "Qinbi Village",
+    "lat": 26.2253,
+    "lon": 119.9667,
+    "country": "台灣",
+    "region": "台灣",
+    "context": "疫情初期無遊客，獨享整片芹壁與海",
+    "quote": "整個馬祖是沒有遊客的 就是你獨享這樣 對我就獨享了一整片芹壁跟那一整片海"
   }
 ]

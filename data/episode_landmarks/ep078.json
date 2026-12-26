@@ -1,12 +1,12 @@
 [
   {
-    "name": "泰梅爾",
+    "name": "塔美爾",
     "name_en": "Thamel",
     "lat": 27.715,
     "lon": 85.312,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "加德滿都有一區特別多觀光客會去的一區就叫做Tamel",
+    "quote": "而且那一區最好的就是 我剛剛說很塵土飛揚 可是 Thamel 這一整區是禁止汽車進入",
     "context": "加德滿都觀光街區，禁行汽車，有書店與咖啡廳",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Thamel_at_Night_-_Kathmandu%2C_Nepal_%281%29.jpg/330px-Thamel_at_Night_-_Kathmandu%2C_Nepal_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,8 +17,8 @@
     "lon": 83.986,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "波卡拉最有名的特色是他有一個很大的湖泊",
-    "context": "西化的度假觀光城市，作者不太喜歡",
+    "quote": "波卡拉最有名的特色是它有一個很大的湖泊 很大的湖泊 對所以很多人會去那裡度假",
+    "context": "有大湖的西化度假城市，來賓嫌太觀光",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Pokhara_Valley.jpg/330px-Pokhara_Valley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -28,7 +28,7 @@
     "lon": 85.324,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "我看到他第一眼我只有一句話就是塵土飛揚",
+    "quote": "那其實加德滿都的 即便是市中心其實也是這樣 就真的是塵土飛揚",
     "context": "首都，塵土飛揚，也是Holi慶典所在",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kathmandu-Durbar_Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg/330px-Kathmandu-Durbar_Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -39,7 +39,7 @@
     "lon": 84.1,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "那個小村莊叫做Dam Dam Village",
-    "context": "波卡拉山上古隆族村落，住民宿體驗傳統生活"
+    "quote": "那個村莊很漂亮因為它全部都是用傳統的那種石頭堆砌起來的 然後他又會在石頭上面彩繪",
+    "context": "波卡拉附近山上古隆族村落，石屋彩繪，住民宿體驗傳統生活"
   }
 ]

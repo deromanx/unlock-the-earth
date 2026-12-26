@@ -4,9 +4,9 @@
     "name_en": "Taipei Main Station",
     "lat": 25.0478,
     "lon": 121.517,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我每次只要到北車我就特別緊張",
+    "quote": "可是我每次一下北車就迷路 世界都已經走了一圈了就離不開台北車站 台北車站的難度大於環遊世界",
     "context": "講者自嘲每次到北車都會迷路，難度大於環遊世界"
   },
   {
@@ -16,17 +16,28 @@
     "lon": 31.295,
     "country": "埃及",
     "region": "非洲",
-    "quote": "比如說埃及的垃圾城",
-    "context": "帶孩子與當地小孩踢球互動，感受善意並反思惜福"
+    "quote": "我覺得垃圾城他們的裡面每一個人對我們 就是我可以從他們的眼神裡面看到那種 很清澈的善意或者是溫柔",
+    "context": "孩子與當地小孩踢沒氣的足球，無人討錢，感受善意並反思惜福"
   },
   {
-    "name": "烏尤尼天空之鏡",
+    "name": "烏尤尼鹽湖（天空之鏡）",
     "name_en": "Salar de Uyuni",
     "lat": -20.1338,
     "lon": -67.4891,
     "country": "玻利維亞",
     "region": "美洲",
-    "quote": "南美洲玻利維亞的那個天空之鏡",
-    "context": "旅途瓶頸時看到絕美景色而落淚，慶幸自己選擇出發"
+    "quote": "我覺得有點海連天就是水然後直接連到天空那種那個畫面 那個畫面非常的美",
+    "context": "旅途瓶頸想放棄時看到水天相連美景落淚，慶幸自己出發"
+  },
+  {
+    "name": "亞馬遜雨林",
+    "name_en": "Amazon Rainforest",
+    "lat": -3.4653,
+    "lon": -62.2159,
+    "country": "南美洲（未明確國家）",
+    "region": "美洲",
+    "context": "全家在雨林住五天，先生中暑靠刮痧痊癒，女兒看到野生鱷魚很興奮",
+    "quote": "包含他很 enjoy 在亞馬遜我們那時候在亞馬遜其實蠻可怕的 他就是看到鱷魚他是很興奮的 鱷魚很多隻",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Amazon17_%285641020319%29.jpg/330px-Amazon17_%285641020319%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

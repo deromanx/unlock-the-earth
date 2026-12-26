@@ -6,18 +6,18 @@
     "lon": 135.6746,
     "country": "日本",
     "region": "亞洲",
-    "quote": "就是山崎可以推薦大家",
+    "quote": "然後裡面像是鳥井信治郎他的這個蓋的日本第一間酒廠 就是威士忌的蒸餾所 就是 Yamazaki 山崎",
     "context": "日本第一間威士忌蒸餾所，鳥井信治郎創立，預約抽籤制",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/YamazakiDistillery_01.jpg/330px-YamazakiDistillery_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "餘市蒸餾所",
+    "name": "余市蒸餾所",
     "name_en": "Nikka Yoichi Distillery",
     "lat": 43.1894,
     "lon": 140.7832,
     "country": "日本",
     "region": "亞洲",
-    "quote": "他還在古法釀造的去用這所謂的這個煤炭直火加熱",
+    "quote": "哇他比蘇格蘭更蘇格蘭 他還在古法釀造地去用著所謂的煤炭直火加熱",
     "context": "竹鶴政孝在北海道創立，堅持煤炭直火蒸餾"
   },
   {
@@ -27,7 +27,7 @@
     "lon": 135.6908,
     "country": "日本",
     "region": "亞洲",
-    "quote": "那個就是大家知道那個封城秀吉",
+    "quote": "然後那一戰的勝負就奠定了今後誰能夠走向天下霸主的地位 所以那邊就寫天王山之戰山崎合戰",
     "context": "山崎合戰古戰場，「天王山之戰」一詞由來"
   },
   {
@@ -37,7 +37,7 @@
     "lon": 135.6759,
     "country": "日本",
     "region": "亞洲",
-    "quote": "因為它就是一個小小的車站",
+    "quote": "因為那個車站裡面就是在京都跟大阪的交界處 所以你可以走到那個石碑 那你的人就一半在京都一半在大阪",
     "context": "位於京都與大阪交界，站旁有府界石碑"
   },
   {
@@ -47,8 +47,8 @@
     "lon": 135.6733,
     "country": "日本",
     "region": "亞洲",
-    "quote": "他附近有那個千利修",
-    "context": "千利休的茶室，山崎蒸餾所附近水質佳"
+    "quote": "主要那時候也是水好啦你看還有茶聖千利休的茶庵在那裡 所以他也是那個日本政府的名水百選",
+    "context": "千利休的茶庵，山崎蒸餾所附近水質佳"
   },
   {
     "name": "小樽",
@@ -57,18 +57,18 @@
     "lon": 140.9947,
     "country": "日本",
     "region": "亞洲",
-    "quote": "小尊還算熱鬧嘛",
-    "context": "前往餘市的交通中轉，運河與壽司"
+    "quote": "你從新千歲機場你坐到那個小樽 小樽還算熱鬧嘛 從小樽還要再搭那種路面電車很小那種電車",
+    "context": "前往余市的交通中轉，運河與壽司"
   },
   {
     "name": "天狗山",
     "name_en": "Mount Tengu",
-    "lat": 43.1605,
-    "lon": 141.0053,
+    "lat": 43.169,
+    "lon": 140.976,
     "country": "日本",
     "region": "亞洲",
-    "quote": "天狗山就在威士附近",
-    "context": "小樽纜車與夜景，電影《First Love》取景地",
+    "quote": "然後我想說天狗山好熟的名字喔 結果一查竟然是那個初戀 那個 first love 他在",
+    "context": "小樽附近纜車，《初戀 First Love》取景地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/YatsugatakeTengudake.JPG/330px-YatsugatakeTengudake.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -78,18 +78,18 @@
     "lon": 140.7889,
     "country": "日本",
     "region": "亞洲",
-    "quote": "所以那一條路就叫做Rita大道",
-    "context": "餘市蒸餾所前以竹鶴妻子命名的道路"
+    "quote": "他太太其實英文名字叫 Rita 只是那個電視劇把它改成叫愛莉 所以那一條路就叫做 Rita 大道",
+    "context": "通往余市蒸餾所、以竹鶴妻子Rita命名的道路"
   },
   {
     "name": "宮城峽蒸餾所",
     "name_en": "Nikka Miyagikyo Distillery",
-    "lat": 38.3197,
-    "lon": 140.5933,
+    "lat": 38.3168,
+    "lon": 140.6363,
     "country": "日本",
     "region": "亞洲",
-    "quote": "阿正又帶著他的兒子去蓋了一間酒廠在仙台",
-    "context": "1969年竹鶴建造，生產無泥煤威士忌"
+    "quote": "阿政又帶著他的兒子 去蓋了一間酒廠在仙台叫做宮城峽 這一次他就要做無泥煤的威士忌",
+    "context": "1969年竹鶴於仙台建造，生產無泥煤威士忌"
   },
   {
     "name": "白州蒸餾所",
@@ -98,7 +98,7 @@
     "lon": 138.3028,
     "country": "日本",
     "region": "亞洲",
-    "quote": "又去蓋了白州真六所",
+    "quote": "他又去蓋了 你看 1923 嘛 1973 年 他又去蓋了白州蒸餾所",
     "context": "三得利1973年建造，生產淡泥煤威士忌",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/160825_Suntory_Hakushu_Distillery_Hokuto_Yamanashi_pref_Japan04s3.jpg/330px-160825_Suntory_Hakushu_Distillery_Hokuto_Yamanashi_pref_Japan04s3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

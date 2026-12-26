@@ -6,8 +6,8 @@
     "lon": -74.076,
     "country": "哥倫比亞",
     "region": "美洲",
-    "quote": "他有一個叫五月街的",
-    "context": "二手摩托車街，價格被加價且恐有拼裝車"
+    "quote": "然後我朋友那時候跟我說你不要在這裡買 因為這條街惡名昭彰",
+    "context": "二手機車街，外國人被加價，且恐買到拼裝車"
   },
   {
     "name": "門多薩",
@@ -16,8 +16,8 @@
     "lon": -68.845,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "我那時候中間有經過Mendoza",
-    "context": "葡萄酒城，地震重建、硬水與智利互相採購"
+    "quote": "Mendoza 它那個城市真的讓我 真的非常漂亮真的是歐風城市然後矮矮的",
+    "context": "歐風矮房城市，地震後重建，自來水為硬水，智利人來採購"
   },
   {
     "name": "阿空加瓜山",
@@ -26,8 +26,8 @@
     "lon": -70.011,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "阿空加瓜山 6960公尺",
-    "context": "亞洲以外最高峰，旅人在旁泡溫泉"
+    "quote": "確認一下阿空加瓜山 6960 公尺 它是亞洲以外最高的山",
+    "context": "亞洲以外最高峰，來賓在山旁泡溫泉"
   },
   {
     "name": "聖馬丁德洛斯安第斯",
@@ -36,8 +36,8 @@
     "lon": -71.353,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "我記得還有去 聖馬丁 那邊是七湖區的開始",
-    "context": "七湖區起點，雪山湖景"
+    "quote": "然後我記得還有去 San Martin 就是 San Martin 那邊是七湖區的開始",
+    "context": "七湖區起點"
   },
   {
     "name": "七湖公路",
@@ -46,8 +46,8 @@
     "lon": -71.6,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "七個湖 非常非常漂亮 風景非常優美",
-    "context": "連續七個湖的風景路線"
+    "quote": "它有七湖然後非常非常漂亮風景非常優美 然後你騎的時候旁邊就有雪堆剛下完雪",
+    "context": "連續七個湖，騎行時路旁有剛下的雪"
   },
   {
     "name": "烏斯懷亞",
@@ -56,8 +56,8 @@
     "lon": -68.303,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "一路騎到世界的盡頭 烏斯懷亞",
-    "context": "騎行終點，摩托車最後留在此地",
+    "quote": "好扯喔但我的車最後留在烏斯懷亞 我最後就賣給一個 玻利維亞大叔",
+    "context": "騎行終點，機車賣給玻利維亞大叔，留在當地",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ushuaia_aerial_panorama.jpg/330px-Ushuaia_aerial_panorama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -67,8 +67,8 @@
     "lon": -71.31,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "我那時候沿著40號公路 那條就是6000多公里的路",
-    "context": "縱貫阿根廷西部的長距離公路"
+    "quote": "就是 40 號公路那一條路 La Cuarenta 那一條小村莊其實都超級悠閒超級自在",
+    "context": "縱貫阿根廷西部6000多公里，沿途小村莊悠閒"
   },
   {
     "name": "巴塔哥尼亞",
@@ -77,8 +77,8 @@
     "lon": -72.886,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "我到了Patagonia 我到了南部之後",
-    "context": "荒涼公路、鴕鳥與鐵絲網柵欄"
+    "quote": "路上其實都很荒涼什麼都沒有 公路旁邊會有兩排的木柵欄 木柵欄上面都有鐵絲網",
+    "context": "荒涼公路，鐵絲網柵欄上掛著原駝屍體"
   },
   {
     "name": "羅薩里奧",
@@ -87,28 +87,38 @@
     "lon": -60.65,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "羅沙裡奧是全南美最危險的城市",
-    "context": "梅西與切格瓦拉故鄉，傳聞有安全區"
+    "quote": "羅莎里歐是全南美最危險的城市 羅莎里歐也是梅西的故鄉 跟那個切格瓦拉的故鄉",
+    "context": "梅西與切格瓦拉故鄉，傳聞往首都路段有安全區"
   },
   {
-    "name": "亞馬遜雨林",
+    "name": "秘魯亞馬遜雨林",
     "name_en": "Peruvian Amazon",
     "lat": -12.6,
     "lon": -69.19,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "我去秘魯的亞馬遜 我還迷路",
-    "context": "迷路三天讓母親擔心"
+    "quote": "我那三天你去亞馬遜那三天其實沒有網路所以沒有聯絡他那三天就睡不好",
+    "context": "迷路差點喪命，三天失聯讓母親睡不好"
   },
   {
-    "name": "巴拿馬達連隘口",
+    "name": "達連隘口",
     "name_en": "Darién Gap",
     "lat": 8.1,
     "lon": -77.3,
     "country": "巴拿馬",
     "region": "美洲",
-    "quote": "在巴拿馬那一段 中美洲那一段 有一個沼澤",
-    "context": "泛美公路斷裂處，無法騎行",
+    "quote": "因為在巴拿馬那一段中美洲那一段有一個沼澤 那一段沼澤是斷掉不能走的",
+    "context": "泛美公路斷在沼澤處，無法騎行，因此改從哥倫比亞出發",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Map_of_Dari%C3%A9n_Gap-en.svg/330px-Map_of_Dari%C3%A9n_Gap-en.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "卡拉科萊斯髮夾彎",
+    "name_en": "Los Caracoles",
+    "lat": -32.84,
+    "lon": -70.13,
+    "country": "智利",
+    "region": "美洲",
+    "context": "門多薩通往聖地牙哥的髮夾彎山路，遇雪崩封路",
+    "quote": "它可以到智利的首都那一條然後那個山路是像髮夾彎一樣 所以非常非常多人會在那邊朝聖"
   }
 ]

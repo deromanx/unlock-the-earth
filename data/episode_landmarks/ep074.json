@@ -1,22 +1,33 @@
 [
   {
     "name": "里加市中心高樓飯店",
-    "name_en": "Hotel in Riga city center (27-floor panoramic hotel)",
+    "name_en": "",
     "lat": 56.946,
     "lon": 24.113,
     "country": "拉脫維亞",
     "region": "歐洲",
-    "quote": "他說是全市最高的飯店",
-    "context": "陌生人帶路搭透明電梯俯瞰里加市區"
+    "quote": "然後反正他就說可以帶我去一個飯店裡面 然後他們有透明電梯可以看到里加的市區",
+    "context": "陌生人帶路，搭透明電梯上27樓俯瞰里加市區"
   },
   {
-    "name": "角落之家（KGB大樓）",
-    "name_en": "Corner House (Former KGB Building)",
-    "lat": 56.9513,
-    "lon": 24.1146,
+    "name": "角落之家（前KGB大樓）",
+    "name_en": "Corner House (Stūra māja)",
+    "lat": 56.9586,
+    "lon": 24.1219,
     "country": "拉脫維亞",
     "region": "歐洲",
-    "quote": "當地人是叫它Corner House",
-    "context": "蘇聯時期關押審訊政治犯，現為博物館"
+    "quote": "然後他外表真的長得很不顯眼他就長得很像一般的民房 所以他才能在裡面審犯人",
+    "context": "蘇聯時期KGB關押審訊政治犯，現為有導覽的博物館"
+  },
+  {
+    "name": "里加",
+    "name_en": "Riga",
+    "lat": 56.9496,
+    "lon": 24.1052,
+    "country": "拉脫維亞",
+    "region": "歐洲",
+    "context": "拉脫維亞首都，市區多紅磚矮房，城市平坦開闊",
+    "quote": "而且它可能還是會很多相較之下比較傳統的建築可能叫紅磚類的建築 喔可以想像就是比較紅磚平房然後整個城市這樣是平平的",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/House_of_Blackheads_at_Dusk_3%2C_Riga%2C_Latvia_-_Diliff.jpg/330px-House_of_Blackheads_at_Dusk_3%2C_Riga%2C_Latvia_-_Diliff.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

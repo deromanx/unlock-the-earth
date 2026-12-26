@@ -2,12 +2,12 @@
   {
     "name": "仰光",
     "name_en": "Yangon",
-    "lat": 16.866,
-    "lon": 96.195,
+    "lat": 16.795,
+    "lon": 96.16,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "仰光市區的車就明顯變多",
-    "context": "緬甸最大城市，傳統服飾龍基與改革開放變化",
+    "quote": "她就說有啊就譬如說仰光市區的車就明顯變多 第一個是大家買車第二個可能是經濟發達吧人口就會集中到仰光",
+    "context": "改革開放後車變多，居民愛穿襯衫配籠基",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/ShwedagonPagoda.jpg/330px-ShwedagonPagoda.jpg"
   },
   {
@@ -17,7 +17,7 @@
     "lon": 94.86,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "它那個地方是一個真的是世界遺跡",
+    "quote": "我就覺得很奇幻的是 它那個地方是一個真的是世界遺跡 然後世界奇觀等級的那種地方 然後完全沒有任何觀光客",
     "context": "世界級遺跡，卻幾乎沒有觀光客",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bagan%2C_Burma.jpg/330px-Bagan%2C_Burma.jpg"
   },
@@ -28,7 +28,7 @@
     "lon": 96.083,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "北邊的曼德勒就是瓦城",
+    "quote": "就每次我跟別人講說要去瓦城別人說欸泰國嗎這樣 因為台灣 對啊因為瓦城餐廳的關係就大家以為是泰國這樣",
     "context": "大四角之一，與臺灣瓦城餐廳趣談",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Mandalay%2C_Myanmar.jpg/330px-Mandalay%2C_Myanmar.jpg"
   },
@@ -39,18 +39,18 @@
     "lon": 96.9,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "然後到英來湖再回來",
+    "quote": "因為我那時候在茵萊湖的時候它很多 hostel 它有提供那種 譬如說 trekking tour",
     "context": "大四角之一，周邊可健行與延伸行程",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Inle_Lake_%28Myanmar%29.jpg/330px-Inle_Lake_%28Myanmar%29.jpg"
   },
   {
-    "name": "卡勞",
+    "name": "格勞",
     "name_en": "Kalaw",
     "lat": 20.633,
     "lon": 96.56,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "我覺得很像一個小瑞士",
+    "quote": "但是卡勞其實真的非常推薦因為它我覺得很像一個小瑞士 小瑞士 在緬甸中的小瑞士",
     "context": "涼爽山城，健行起點，西化小鎮",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kalaw_21.jpg/330px-Kalaw_21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -61,18 +61,18 @@
     "lon": 97.037,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "膽幫的首府叫做東芝",
+    "quote": "如果時間比較多也是可以到東枝去走一走 然後它有一個很特別的活動就是天燈節",
     "context": "撣邦首府，以天燈節聞名",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Shwe_Bone_Pwint_Pagoda%2C_Taunggyi%2CShan.jpg/330px-Shwe_Bone_Pwint_Pagoda%2C_Taunggyi%2CShan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "大金石",
-    "name_en": "Kyaiktiyo Golden Rock",
+    "name_en": "Kyaiktiyo Pagoda (Golden Rock)",
     "lat": 17.484,
     "lon": 97.098,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "整顆石頭是貼滿金箔",
+    "quote": "因為它是佛寺蓋在石頭上 那個石頭整顆石頭是貼滿金箔 整個是金光閃閃這樣子",
     "context": "貼滿金箔的巨石佛塔，搭卡車上山",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Golden_Rock.JPG/330px-Golden_Rock.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -83,8 +83,8 @@
     "lon": 97.628,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "毛蛋棉有名是因為喬治歐威爾",
-    "context": "南部大城，歐威爾曾居住，殖民老房子",
+    "quote": "然後他有一些作品是在毛淡棉寫的 所以其實那邊還有一些是歐威爾的什麼故居 這樣子的紀念館",
+    "context": "南部第一大城，歐威爾故居與老房子",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Kyaikthanlan_Pagoda-15.jpg/330px-Kyaikthanlan_Pagoda-15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -94,8 +94,8 @@
     "lon": 97.634,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "有一個也是相對比較背包客比較有聽過的地方叫做帕安",
-    "context": "克倫邦山水田園風光，大佛與寺廟",
+    "quote": "對那邊就是一個山風景明媚的地方 就是可以看就是真的是緬甸的田園風光 然後也有很多就是大佛啊廟宇",
+    "context": "克倫族地區山水田園風光，大佛與寺廟",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hpa_An_03.jpg/330px-Hpa_An_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -105,7 +105,7 @@
     "lon": 96.078,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "路真的很大",
+    "quote": "它就是那邊的路真的很大 其他的城市路不可能這麼的寬敞 但也是因為沒什麼人啦所以",
     "context": "人造首都，道路寬闊、飯店空蕩、蓮花雕像",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/NPT_Water_Fountain.jpg/330px-NPT_Water_Fountain.jpg"
   },
@@ -116,7 +116,7 @@
     "lon": 98.3,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "有一塊很長的島嶼叫做丹老群島",
+    "quote": "因為觀光客太少然後真的非常美 就真的是你想像的那種超級純淨 然後白沙灘",
     "context": "與世隔絕的群島，包船跳島與莫肯族",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mergui_Village.jpg/330px-Mergui_Village.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -127,7 +127,7 @@
     "lon": 98.55,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "那個地方叫Kalton",
+    "quote": "就是大家可能真的就是看地圖上面最南的那個地方那個地方叫 Kawthaung 對就一個邊境小鎮",
     "context": "最南端邊境小鎮，群島行程起點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Kawthaung_entrance%2C_Myanmar.jpg/330px-Kawthaung_entrance%2C_Myanmar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -138,8 +138,18 @@
     "lon": 98.6,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "MAC就是這整個南部的這個省份裡面的算第一大城",
+    "quote": "然後 Myeik 就是一個比較大的城市 但它還是一樣是海岸線所以就非常漂亮",
     "context": "群島行程終點，跨年烤肉",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/%E1%80%99%E1%80%BC%E1%80%AD%E1%80%90%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7.jpg/330px-%E1%80%99%E1%80%BC%E1%80%AD%E1%80%90%E1%80%BA%E1%80%99%E1%80%BC%E1%80%AD%E1%80%AF%E1%80%B7.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "蘭皮島",
+    "name_en": "Lampi Island",
+    "lat": 10.82,
+    "lon": 98.24,
+    "country": "緬甸",
+    "region": "亞洲",
+    "context": "未開發大島，叢林與紅樹林，樹根挖生蠔",
+    "quote": "但是真的就沒有開發 因為它中間就是叢林 然後這邊就是紅樹林吧"
   }
 ]

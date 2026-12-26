@@ -1,42 +1,52 @@
 [
   {
-    "name": "生動臺北錄音室（Star Hostel 臺北車站）",
+    "name": "聲動台北錄音室（Star Hostel 台北車站）",
     "name_en": "Star Hostel Taipei Main Station",
     "lat": 25.0485,
     "lon": 121.516,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "臺北車站後站",
-    "context": "本集錄音地點，位於臺北車站後站的旅舍"
+    "quote": "然後就跟他說這個聲動台北錄音室是在那個 Star Hostel 裡面共構這樣",
+    "context": "本集錄音地點，位於台北車站後站的旅舍內"
   },
   {
-    "name": "墨西哥城亡靈節遊行",
+    "name": "華陰街",
+    "name_en": "Huayin Street",
+    "lat": 25.0503,
+    "lon": 121.5163,
+    "country": "台灣",
+    "region": "台灣",
+    "context": "錄音室所在的台北車站後站街道，美食名店多",
+    "quote": "這條街我不知道在出了什麼事耶華陰街 好吃的一大堆隨便一家都是名店"
+  },
+  {
+    "name": "墨西哥市亡靈節遊行",
     "name_en": "Day of the Dead Parade, Mexico City",
     "lat": 19.4326,
     "lon": -99.1332,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "然後現在墨西哥市還會辦王林傑遊行",
-    "context": "主持人參加亡靈節遊行、化骷髏妝的體驗"
+    "quote": "惡魔四伏這一部電影的開場場景 就讓政府有了這個靈感想說哇 電影裡面做了一個亡靈節遊行好酷",
+    "context": "2016年受007電影開場啟發而創辦，來賓化骷髏妝參加"
   },
   {
-    "name": "木乃伊博物館（瓜納華托）",
-    "name_en": "Museo de las Momias",
+    "name": "瓜納華托木乃伊博物館",
+    "name_en": "Museo de las Momias de Guanajuato",
     "lat": 21.019,
     "lon": -101.2574,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "我們去了一個木乃伊博物館",
-    "context": "由墓園遺體改建的博物館，乾屍與死亡觀"
+    "quote": "那它是原本是一個墓園 19xx 年的時候當地的政府決定要開始徵收墓稅",
+    "context": "原為墓園，繳不出墓稅者的遺體被挖出，成為乾屍展示"
   },
   {
-    "name": "聖母峰基地營（EBC）",
+    "name": "聖母峰基地營",
     "name_en": "Everest Base Camp",
     "lat": 28.0026,
     "lon": 86.8528,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "那時候是我去EBC聖母風機電影",
-    "context": "高山症瀕死、人生跑馬燈的經驗地點"
+    "quote": "很安靜的深山裡面 你可以聽到那個冰川移動的聲音 很巨大然後很宇宙的感覺",
+    "context": "健行途中約4500公尺處高山症發作，經歷人生跑馬燈"
   }
 ]

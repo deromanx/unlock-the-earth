@@ -1,13 +1,13 @@
 [
   {
-    "name": "仰光機場",
+    "name": "仰光國際機場",
     "name_en": "Yangon International Airport",
     "lat": 16.907,
     "lon": 96.133,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "我那時候一進到仰光我在等那個海關的時候因為那時候海關排了很多人",
-    "context": "作者拍vlog被警察推出隊伍盤查",
+    "quote": "然後我那時候一進到仰光我在等那個海關的時候因為那時候海關排了很多人 我想說那既然要排隊我利用點時間",
+    "context": "入境排隊時拍vlog，被機場警察推出隊伍盤查",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Yangon_International_Airport_MRD-2.jpg/330px-Yangon_International_Airport_MRD-2.jpg"
   },
   {
@@ -17,8 +17,8 @@
     "lon": 94.86,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "即使像普甘這種超大的大型很明顯是讓世界遺跡等級的觀光客沒幾個",
-    "context": "世界遺產古蹟，王朝以建佛塔象徵國力",
+    "quote": "普甘其實不會輸吳哥窟 可是吳哥窟全世界都知道 普甘那裡沒人知道",
+    "context": "世界遺產等級古蹟，觀光客稀少；王朝以建佛塔象徵國力",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bagan%2C_Burma.jpg/330px-Bagan%2C_Burma.jpg"
   },
   {
@@ -28,7 +28,7 @@
     "lon": 96.1585,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "你從那個市中心的公園去那個蘇雷塔附近的公園哇你這樣 360 度看一圈全部都是英式建築都是政府機關",
+    "quote": "對啊你從那個市中心的公園去那個蘇雷塔附近的公園 哇你這樣 360 度看一圈 全部都是英式建築都是政府機關",
     "context": "周圍滿是英式殖民建築與政府機關"
   },
   {
@@ -38,38 +38,38 @@
     "lon": 96.16,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "我那時候搭火車搭仰光環狀鐵路一整趟下來好像 10 塊臺幣吧",
-    "context": "便宜的環城火車，沿線可見小販與貧民窟"
+    "quote": "我那時候搭火車搭仰光環狀鐵路 一整趟下來好像 10 塊台幣吧",
+    "context": "約10元台幣坐一整圈，日本舊車廂、窗邊小販交易"
   },
   {
     "name": "仰光華人會館",
-    "name_en": "Chinese Clan Association Hall, Yangon",
+    "name_en": "",
     "lat": 16.779,
     "lon": 96.156,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "我記得是什麼福建海廣東會館我忘了然後我那時候就是進去看一下",
-    "context": "拜訪緬甸華人會館並聽老先生講述華人處境"
+    "quote": "然後那時候我們聊一聊之後才知道說這個老先生他是這個華人會館的第三代",
+    "context": "會館第三代老先生講述緬甸華人遭國有化等處境"
   },
   {
     "name": "華新街（緬甸街）",
     "name_en": "Huaxin Street (Burmese Street), Zhonghe",
-    "lat": 24.9955,
-    "lon": 121.486,
-    "country": "臺灣",
+    "lat": 24.9887,
+    "lon": 121.5113,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我之前在那個華新街喝奶茶的時候然後我那時候就跟一個隔壁桌的阿姨聊天",
-    "context": "緬甸華人聚居地，與緬甸移民歷史相連"
+    "quote": "所以我之前去那邊喝奶茶或是吃魚湯麵的時候就覺得 哇有這樣一個角落真的很棒",
+    "context": "中和南勢角的緬甸華人聚居街區，奶茶、魚湯麵"
   },
   {
     "name": "仰光郊區貧民窟",
-    "name_en": "Yangon Outskirts Slum",
+    "name_en": "",
     "lat": 16.84,
     "lon": 96.19,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "在仰光我有看到一個貧民窟它是在你說城市外面",
-    "context": "環狀鐵路沿線所見的強烈貧富對比"
+    "quote": "就是他們這種環境感覺是東湊西湊不知道從哪裡來的就是 各種不同的材料拼起來 然後一個很不規則的居住環境",
+    "context": "環狀鐵路沿線下車所見，拼湊房屋、排水惡劣"
   },
   {
     "name": "格勞",
@@ -78,8 +78,8 @@
     "lon": 96.564,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "我那時候仰光的下一站我是到一個叫 Kalau 的城市",
-    "context": "撣邦徒步起點，少數民族文化",
+    "quote": "因為 Kalaw 它已經算是比較偏中部撣邦的地區 所以說到了這個城市之後你會發現它跟仰光的樣貌又截然不同",
+    "context": "撣邦徒步起點，少數民族服飾、語言與飲食不同",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Kalaw_21.jpg/330px-Kalaw_21.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -89,39 +89,39 @@
     "lon": 96.9,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "因為那個拉肚子讓我在那個英乃湖附近的旅店一住就是住了四五天",
-    "context": "徒步生病後下山休養之地",
+    "quote": "因為那個拉肚子讓我在那個茵萊湖附近的旅店一住就是住了四五天哪裡都不能去那一種",
+    "context": "徒步途中發燒後下山，在附近旅店休養四五天",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Inle_Lake_%28Myanmar%29.jpg/330px-Inle_Lake_%28Myanmar%29.jpg"
   },
   {
-    "name": "瑞大金塔",
+    "name": "仰光大金塔",
     "name_en": "Shwedagon Pagoda",
     "lat": 16.7983,
     "lon": 96.1497,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "像大金塔它的塔頂上不是我記得它好像說有五千多顆鑽石跟紅寶石",
-    "context": "以鑽石寶石裝飾，體現信眾虔誠"
+    "quote": "像大金塔它的塔頂上不是 我記得它好像說有五千多顆鑽石跟紅寶石",
+    "context": "塔頂鑲五千多顆鑽石紅寶石，體現信眾虔誠"
   },
   {
     "name": "馬哈伽納央僧院",
     "name_en": "Mahagandayon Monastery",
-    "lat": 21.9,
-    "lon": 96.077,
+    "lat": 21.8975,
+    "lon": 96.0585,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "像我在曼德勒有一個地方叫做馬哈加納養生院它是一個佛學院",
-    "context": "千人僧飯景象，過午不食文化",
+    "quote": "那它很著名的就是這個景象叫做千人僧飯 就是說你會看到很多的 出家人同時在吃飯",
+    "context": "曼德勒佛學院，千人僧飯景象，過午不食文化",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mahagandhayon_Monastery%2C_Amarapura%2C_Mandalay%2C_Myanmar_-_20141207-09.JPG/330px-Mahagandhayon_Monastery%2C_Amarapura%2C_Mandalay%2C_Myanmar_-_20141207-09.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "自由廣場",
-    "name_en": "Liberty Square, Zhonghe",
-    "lat": 24.9995,
-    "lon": 121.485,
-    "country": "臺灣",
+    "name_en": "Liberty Square, Taipei",
+    "lat": 25.0359,
+    "lon": 121.52,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "還是有在比如像在自由廣場或是在緬甸街上有去做遊行或是一些一些聲援造勢的活動",
-    "context": "臺灣緬甸社群聲援政變抗議集會地點"
+    "quote": "我那時候記得光那時候的號召式為光自由廣場那一場就有一千多人",
+    "context": "2021年緬甸政變後聲援集會，逾千人參加"
   }
 ]

@@ -2,12 +2,12 @@
   {
     "name": "孟威村",
     "name_en": "Muang Ngoi Neua",
-    "lat": 20.594,
-    "lon": 102.679,
+    "lat": 20.704,
+    "lon": 102.68,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "我就發現了一個很可愛的小村落，它叫孟威",
-    "context": "斷訊小村，孩子與村童玩跳繩、寄宿體驗"
+    "quote": "他在那邊跳繩的時候 挨家挨戶的小朋友就都出來了 大家加入他的跳繩行列",
+    "context": "斷訊小村，孩子與村童跳繩、串門子"
   },
   {
     "name": "龍坡邦",
@@ -16,7 +16,7 @@
     "lon": 102.135,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "龍坡邦的話，一定是龍坡邦，肯定是",
+    "quote": "而且那邊它是屬於寮國裡面最國際化的地方 比如說你的孩子想學英文",
     "context": "最國際化的城市，英文角、房東與夜市"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 101.995,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "他是直接從他後院就可以走到光西瀑布裡面，我們完全不用買票",
+    "quote": "因為我們住在關西瀑布的附近的家裡 所以他是直接從他後院就可以走到關西瀑布裡面 我們完全不用買票",
     "context": "住在瀑布旁人家，體驗在地生活"
   },
   {
@@ -36,30 +36,30 @@
     "lon": 102.633,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "永珍我覺得比較喜歡的點，是他沒有那麼觀光化",
+    "quote": "那永珍我覺得我比較喜歡的點是它沒有那麼觀光化 第一個它的按摩跟它的洗頭肯定是比其他城市來的便宜",
     "context": "低觀光化，按摩洗頭美甲便宜",
     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/330px-Vientiane_-_Patuxai_-_0003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "萬榮",
+    "name": "旺陽",
     "name_en": "Vang Vieng",
     "lat": 18.923,
     "lon": 102.448,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "市中心很誇張的觀光化，但是離開到郊區的話，其實很多自然風景還是很棒",
-    "context": "高度觀光化，可騎車遊藍湖",
+    "quote": "對就是它市中心很誇張的觀光化 但是離開到郊區的話它其實很多自然風景是 還是很棒的",
+    "context": "市中心高度觀光化，可騎車遊郊區潟湖",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/VientianeProvince_VangVieng9_tango7174.jpg/330px-VientianeProvince_VangVieng9_tango7174.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "南俄湖水上屋",
-    "name_en": "Nam Ngum Reservoir floating houses",
+    "name_en": "Nam Ngum Reservoir",
     "lat": 18.6,
     "lon": 102.55,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "那邊基本上都是觀光業，水上屋是搭給觀光業看的",
-    "context": "逐字稿稱孟峰，水上屋為觀光陷阱"
+    "quote": "我原本想說好特別喔結果你知道我一去我才發現 那根本是觀光業者的一個幌子 那邊基本上都是觀光業",
+    "context": "逐字稿稱孟峰，水上屋與水上布施為觀光陷阱"
   },
   {
     "name": "清孔",
@@ -68,7 +68,7 @@
     "lon": 100.404,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "從龍坡邦那邊跨越湄公河，然後到青孔那邊",
+    "quote": "清孔那邊 然後再坐一個半小時的車到清萊",
     "context": "慢船終點，過關入境泰國"
   },
   {
@@ -78,7 +78,18 @@
     "lon": 99.833,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "如果寮國它是臺東的話，你到清萊它就是臺中",
+    "quote": "如果寮國它是台東的話你到清萊它就是台中 它沒有到台北那麼的繁華 但台中也不差",
     "context": "比喻城市化程度，買鞋、上泰拳課"
+  },
+  {
+    "name": "湄公河慢船",
+    "name_en": "Mekong River",
+    "lat": 19.894,
+    "lon": 101.133,
+    "country": "寮國",
+    "region": "亞洲",
+    "context": "兩天斷網船程，沿岸看村童跳水",
+    "quote": "你看從龍坡邦附近然後沿著湄公河 然後一路漂流兩天 經過這麼多無數的小鎮無數的人家",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mekong-River-Near-Luang-Prabang.jpg/330px-Mekong-River-Near-Luang-Prabang.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

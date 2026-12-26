@@ -2,9 +2,9 @@
   {
     "name": "富岡火車站",
     "name_en": "Fugang Railway Station",
-    "lat": 24.9958,
-    "lon": 121.0517,
-    "country": "臺灣",
+    "lat": 24.9347,
+    "lon": 121.0826,
+    "country": "台灣",
     "region": "台灣",
     "quote": "從桃園的富岡火車站一路延伸至楊梅的休閒農業區",
     "context": "富岡鐵道藝術生活節的主場地，鐵道小鎮"
@@ -12,11 +12,11 @@
   {
     "name": "古晉",
     "name_en": "Kuching",
-    "lat": 1.5535,
-    "lon": 110.3593,
+    "lat": 1.5575,
+    "lon": 110.3439,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "它的大城市最大城市叫古晉嘛",
+    "quote": "它的大城市最大城市叫古晉嘛 然後它在砂拉越的南邊",
     "context": "砂拉越首府，客家與華人文化旅遊起點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Kuching_Skyline.jpg/330px-Kuching_Skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -27,7 +27,7 @@
     "lon": 110.3447,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "如果說是市區河濱公園那一帶就是觀光客最集中那個",
+    "quote": "如果說是市區河濱公園那一帶就是觀光客最集中那個大概距離是機場可能是二三十分鐘吧不塞車的話",
     "context": "古晉觀光客最集中的河濱區域"
   },
   {
@@ -37,7 +37,7 @@
     "lon": 110.345,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "他有一條華人的街叫亞答街",
+    "quote": "像它有一條華人的街叫亞答街 然後它就有典型華人的像那些會館啊 然後還有那些老店的好吃的東西",
     "context": "古晉華人老街，有會館、老店與鴉片咖啡"
   },
   {
@@ -47,89 +47,89 @@
     "lon": 110.3455,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "然後他的隔壁就是印度街",
+    "quote": "印度街 然後那個印度街其實很短 然後有一些印度商店跟賣香料的",
     "context": "古晉小印度區，有印度商店與香料店"
   },
   {
-    "name": "甘密街",
+    "name": "甘蜜街",
     "name_en": "Gambier Street, Kuching",
     "lat": 1.5605,
     "lon": 110.3486,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "所以那邊有一條街就是叫什麼甘密街",
-    "context": "以甘密經濟作物命名的街道"
+    "quote": "所以那邊有一條街就是叫什麼甘蜜街 當初就是種甘蜜的 你看街名你就知道以前在那邊發展的歷史",
+    "context": "以甘蜜經濟作物命名的街道"
   },
   {
     "name": "新堯灣",
-    "name_en": "Serikin",
-    "lat": 1.2167,
-    "lon": 110.0167,
+    "name_en": "Siniawan",
+    "lat": 1.4463,
+    "lon": 110.2196,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "那個小鎮叫新堯灣",
-    "context": "砂拉越客家老街，與湖口老街結為姊妹",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sarawakbau_serikinmarket.jpg/330px-Sarawakbau_serikinmarket.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "quote": "然後接著那邊本來就保存很多客家的美食什麼的 然後他們就開始在五六日的時候就點起紅燈 然後把那些桌子擺出來",
+    "context": "早期客家人上岸老街，週末夜市，與湖口老街結姊妹"
   },
   {
     "name": "湖口老街",
     "name_en": "Hukou Old Street",
-    "lat": 24.9025,
-    "lon": 121.0428,
-    "country": "臺灣",
+    "lat": 24.8769,
+    "lon": 121.0588,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "湖口老街",
+    "quote": "好沒關係所以結論是湖口老街",
     "context": "新竹客家老街，與新堯灣結為姊妹老街",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%E6%B9%96%E5%8F%A3%E8%80%81%E8%A1%97%E9%A8%8E%E6%A8%93.jpg/330px-%E6%B9%96%E5%8F%A3%E8%80%81%E8%A1%97%E9%A8%8E%E6%A8%93.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "西里津",
-    "name_en": "Serikin Border Market",
-    "lat": 1.2167,
-    "lon": 110.0167,
+    "name": "西里京",
+    "name_en": "Serikin",
+    "lat": 1.3275,
+    "lon": 110.0025,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "那地方叫西里津",
-    "context": "砂印邊界週末市集，可走路過境印尼"
+    "quote": "你走過去就是印尼那地方叫西里京 西里京全部都是印尼家裡賣那種袋手工藝品啊什麼那些去那裡賣",
+    "context": "砂印邊界週末市集，走過去就是印尼",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sarawakbau_serikinmarket.jpg/330px-Sarawakbau_serikinmarket.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "石龍門",
+    "name": "石隆門",
     "name_en": "Bau",
     "lat": 1.4136,
     "lon": 110.1536,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "另外一邊就是石龍門",
-    "context": "華工金礦械鬥歷史地，現為湖與觀光地"
+    "quote": "然後那個屍體的那個坑後來移走之後變成超大的坑人工挖出來的坑現在是一個湖 然後風景很漂亮",
+    "context": "華工金礦械鬥歷史地，屍坑成湖，現為觀光地"
   },
   {
     "name": "石彌森林公園",
-    "name_en": "Fairy Caves Nature Reserve / Bau Limestone Area",
+    "name_en": "",
     "lat": 1.398,
     "lon": 110.133,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "石彌森林公園",
-    "context": "免費的奇巖怪石地理奇景，私房秘境"
+    "quote": "它叫什麼石彌森林 有點像阿凡達的那種拍片場景",
+    "context": "免費的奇岩怪石地理奇景，私房秘境"
   },
   {
-    "name": "八哥國家公園",
+    "name": "巴哥國家公園",
     "name_en": "Bako National Park",
     "lat": 1.7167,
-    "lon": 110.45,
+    "lon": 110.4667,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "它有國家公園它叫八哥國家公園",
-    "context": "需搭船抵達，有鱷魚河與屍花"
+    "quote": "然後你可能要開車開到一個地方 然後要真的要坐船了 坐船跨越一個小河",
+    "context": "需搭船過河抵達，河裡有鱷魚"
   },
   {
     "name": "砂拉越紅毛猩猩保護園區",
     "name_en": "Semenggoh Wildlife Centre",
-    "lat": 1.4083,
-    "lon": 110.3167,
+    "lat": 1.3998,
+    "lon": 110.3244,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "就是紅毛猩猩保護園區",
+    "quote": "所以你就站在那裡看他們出來吃飯 然後他們就在樹上這樣跳上跳下打 然後小紅毛猩猩就趴在媽媽的身上",
     "context": "可近距離觀賞紅毛猩猩餵食"
   },
   {
@@ -139,7 +139,7 @@
     "lon": 111.8305,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "他叫石屋他在沙拉月的內陸",
+    "quote": "然後那個地方它以前就是福州人的墾場就是一批一批的福州人去那裡去開墾 所以那裡的人大部分籍貫是福州",
     "context": "福州人墾場，華人比例高的內陸城市",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sibu_composite_image.png/330px-Sibu_composite_image.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -150,8 +150,8 @@
     "lon": 113.9914,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "叫梅里",
-    "context": "擁有兩處世界遺產自然景觀的城市"
+    "quote": "你下次可以再飛另一個城市叫美里 因為本來人比較多那裡 它有兩個世界遺產的自然景觀",
+    "context": "客家人聚集，擁有兩處世界遺產自然景觀的城市"
   },
   {
     "name": "尼亞石洞",
@@ -160,7 +160,7 @@
     "lon": 113.7833,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "一個是尼亞石東",
+    "quote": "它有兩個世界遺產的自然景觀 一個是尼雅石洞一個是姆路國家公園 那個非常的壯觀",
     "context": "美里附近的世界遺產自然景觀"
   },
   {
@@ -170,7 +170,7 @@
     "lon": 114.8833,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "母路國家公園",
+    "quote": "它有兩個世界遺產的自然景觀 一個是尼雅石洞一個是姆路國家公園 那個非常的壯觀",
     "context": "美里附近壯觀的世界遺產國家公園"
   },
   {
@@ -180,7 +180,47 @@
     "lon": 102.249,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "老街清雲亭的旁邊",
-    "context": "提到一場奶茶本店與瓊州會館"
+    "quote": "反正我很喜歡馬來西亞一個品牌的奶茶叫益昌奶茶 它的本店就是在馬六甲老街青雲亭的旁邊",
+    "context": "益昌奶茶本店在青雲亭旁，隔壁是瓊州會館"
+  },
+  {
+    "name": "砂拉越河",
+    "name_en": "Sarawak River",
+    "lat": 1.56,
+    "lon": 110.347,
+    "country": "馬來西亞",
+    "region": "亞洲",
+    "context": "把古晉分成馬來北市與華人南市",
+    "quote": "古晉市它有一條砂拉越河 然後北就是分南北 北市的市長是馬來人 所以河的那邊都超級馬來的"
+  },
+  {
+    "name": "古晉州元首府",
+    "name_en": "Astana, Kuching",
+    "lat": 1.5627,
+    "lon": 110.3445,
+    "country": "馬來西亞",
+    "region": "亞洲",
+    "context": "河對岸的布魯克王朝皇宮，今州元首府",
+    "quote": "河就是看向對岸是以前的像是總督府 州元首府 就布魯克王朝皇宮"
+  },
+  {
+    "name": "古晉印度清真寺",
+    "name_en": "Masjid India, Kuching",
+    "lat": 1.5582,
+    "lon": 110.3448,
+    "country": "馬來西亞",
+    "region": "亞洲",
+    "context": "小印度區窄巷裡的清真寺",
+    "quote": "鹿港有摸乳巷很窄 他們就是那麼窄的巷子走進去裡面有個清真寺在小巷子裡面"
+  },
+  {
+    "name": "西連",
+    "name_en": "Serian",
+    "lat": 1.1667,
+    "lon": 110.5667,
+    "country": "馬來西亞",
+    "region": "亞洲",
+    "context": "來賓任獨中校長的客家小鎮，市場賣豬籠草飯",
+    "quote": "我以前在那裡當獨立中學校長那個小鎮叫西連 那個小鎮也都是客家人 除了原住民以外就是客家人"
   }
 ]

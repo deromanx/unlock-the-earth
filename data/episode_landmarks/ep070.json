@@ -2,11 +2,11 @@
   {
     "name": "國家飯店",
     "name_en": "Hotel Nacional de Cuba",
-    "lat": 23.1445,
-    "lon": -82.3969,
+    "lat": 23.1436,
+    "lon": -82.3799,
     "country": "古巴",
     "region": "美洲",
-    "quote": "以前古巴哈瓦那最高級就是那個National Hotel",
+    "quote": "以前沒有以前古巴哈瓦那最高級就是那個 national hotel 就是",
     "context": "昔日哈瓦那最高級飯店，政要常下榻"
   },
   {
@@ -16,8 +16,8 @@
     "lon": -82.35,
     "country": "古巴",
     "region": "美洲",
-    "quote": "而且這些精品飯店都該在哈瓦那的舊城區",
-    "context": "新建精品飯店與購物中心出現的歷史街區"
+    "quote": "而且這些精品飯店都蓋在哈瓦那的舊城區 就是最有歷史古蹟那些地方",
+    "context": "歷史古蹟集中的遊客區，近年新蓋精品飯店"
   },
   {
     "name": "哈瓦那中國城",
@@ -26,17 +26,17 @@
     "lon": -82.363,
     "country": "古巴",
     "region": "美洲",
-    "quote": "那邊有中國城",
+    "quote": "所以我就去那中國城一看 哇這是我第一個去的中國城裡面沒有中國人的中國城",
     "context": "如今幾乎沒有華人，店家皆由古巴人經營"
   },
   {
     "name": "哈瓦那華人墓園",
     "name_en": "Cementerio Chino de La Habana",
     "lat": 23.118,
-    "lon": -82.387,
+    "lon": -82.401,
     "country": "古巴",
     "region": "美洲",
-    "quote": "在哈瓦那有一塊地方它是中國人的墳墓",
+    "quote": "可是你知道有一個東西讓我很訝異喔你知道在哈瓦那有一塊地方它是中國人的墳墓華人的墳墓",
     "context": "位於墓園內的傳統華人墓區"
   },
   {
@@ -46,8 +46,8 @@
     "lon": -82.3866,
     "country": "古巴",
     "region": "美洲",
-    "quote": "我要去那個革命廣場就是很有名那個切割瓦啦",
-    "context": "有切·格瓦拉頭像，作者步行一小時抵達"
+    "quote": "所以像我那時候我從我住的地方要去那個革命廣場就是很有名那個切格瓦拉 兩個大頭這樣子",
+    "context": "有切·格瓦拉頭像，作者步行一個多小時抵達"
   },
   {
     "name": "哈瓦那海濱大道",
@@ -56,18 +56,18 @@
     "lon": -82.364,
     "country": "古巴",
     "region": "美洲",
-    "quote": "古巴哈瓦那很有名的那個濱海大道",
+    "quote": "就是像我很喜歡坐在那個古巴哈瓦那很有名那個濱海大道 那個濱海大道你那個地方 例如我下午去我是去看日落",
     "context": "看日落、聊天、觀察當地人的好去處",
     "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Jetty_break2_new%28USGS%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
-    "name": "國會大廈",
+    "name": "哈瓦那國會大廈",
     "name_en": "El Capitolio",
     "lat": 23.1352,
     "lon": -82.3598,
     "country": "古巴",
     "region": "美洲",
-    "quote": "那就是說我要去他們的國會大廈",
+    "quote": "Capitolio 那就是說我要去他們的國會大廈那個方向他就說如果他有經過",
     "context": "搭共乘老爺車時常用的大地標"
   },
   {
@@ -77,17 +77,17 @@
     "lon": -75.8219,
     "country": "古巴",
     "region": "美洲",
-    "quote": "就是三條高隊庫巴",
+    "quote": "如果你像我那時候有到最東部的那個他們的第二大城就是 Santiago de Cuba 然後那個時候那個地方就 40 度了",
     "context": "古巴第二大城，夏季高溫約四十度"
   },
   {
-    "name": "特立尼達",
+    "name": "千里達",
     "name_en": "Trinidad",
     "lat": 21.8031,
     "lon": -79.9847,
     "country": "古巴",
     "region": "美洲",
-    "quote": "它是世界文化遺產的小鎮",
+    "quote": "千里達它是一個很漂亮的小鎮 它的房子都是五顏六色七彩的 然後路面都是鵝卵石街道",
     "context": "彩色房屋、鵝卵石街、騎馬與音樂之家"
   },
   {
@@ -97,17 +97,17 @@
     "lon": -79.993,
     "country": "古巴",
     "region": "美洲",
-    "quote": "他離一個海邊叫Plyada de Angon",
-    "context": "特立尼達附近，作者騎單車前往的海灘"
+    "quote": "然後除了山以外呢它離一個海邊叫 Playa Ancón 它是一個很漂亮的海邊也蠻近的",
+    "context": "千里達附近，作者騎單車前往的海灘"
   },
   {
-    "name": "特立尼達音樂之家",
+    "name": "千里達音樂之家",
     "name_en": "Casa de la Música (Trinidad)",
     "lat": 21.803,
     "lon": -79.984,
     "country": "古巴",
     "region": "美洲",
-    "quote": "千里達的Casa de la Musica我覺得是最棒的",
+    "quote": "可是千里達的 Casa de la Música 我覺得是最棒的 因為它是在一個露天的廣場",
     "context": "露天階梯廣場，現場樂團與月下跳騷莎"
   }
 ]

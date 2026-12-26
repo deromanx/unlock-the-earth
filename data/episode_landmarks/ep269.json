@@ -2,11 +2,11 @@
   {
     "name": "古晉",
     "name_en": "Kuching",
-    "lat": 1.553,
-    "lon": 110.359,
+    "lat": 1.5575,
+    "lon": 110.3439,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "古境給我的感覺，他其實不像是一個什麼休閒小鎮",
+    "quote": "所以古晉給我的感覺它其實不像是一個什麼休閒小鎮 它完全反映出來的就是它是一個作為一個砂拉越州的一個首府",
     "context": "砂拉越首府，布魯克王朝舊都，本集核心",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Kuching_Skyline.jpg/330px-Kuching_Skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": 110.346,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "古近這個城市啊，他是被沙拉越河從中間切成兩半",
+    "quote": "而這些遺跡它其實都環繞在砂拉越河的兩岸 因為古晉這個城市它是被砂拉越河從中間切成兩半",
     "context": "貫穿古晉，兩岸皆布魯克遺跡"
   },
   {
@@ -27,7 +27,7 @@
     "lon": 110.3447,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "譬如說他的議會建，議會大樓，他是一個超大",
+    "quote": "譬如說它的議會建議會大樓 它是一個超大而且晚上是五顏六色燈光秀那種",
     "context": "雄偉建築，夜晚燈光秀"
   },
   {
@@ -37,7 +37,7 @@
     "lon": 110.3442,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "就是婆羅洲文化博物館",
+    "quote": "就是它全馬來西亞最大全東南亞第二大的一個博物館 它也是大到 就是你在你面前聳立出來",
     "context": "東南亞第二大博物館，氣勢驚人"
   },
   {
@@ -47,17 +47,17 @@
     "lon": 110.3478,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "瑪格麗特堡，Fort Margarita",
+    "quote": "那現在它變成一個有點像是 gallery 的地方 然後它展示很多布魯克家族的遺物 然後還有布魯克家族的歷史",
     "context": "現為布魯克畫廊，展示家族歷史"
   },
   {
-    "name": "阿斯塔納",
+    "name": "古晉阿斯塔納宮",
     "name_en": "The Astana",
     "lat": 1.5589,
     "lon": 110.3475,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "就是阿斯塔納，阿斯塔納",
+    "quote": "它這個地方它是以前布魯克家族的官邸 現在的話是砂拉越州的元首官邸",
     "context": "布魯克家族官邸，現為州元首官邸"
   },
   {
@@ -67,7 +67,7 @@
     "lon": 110.3441,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "在河的南岸，有一箇舊法院",
+    "quote": "以前的布魯克時代的行政中心 它是一個建築群 它結合了這種英式跟南洋的風格",
     "context": "布魯克時代行政中心，內有咖啡廳"
   },
   {
@@ -77,7 +77,7 @@
     "lon": 110.3443,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "它叫The Commons，它在一箇舊法院裡面",
+    "quote": "就是它風景無懈可擊 因為畢竟它以前是布魯克的行政中心改建 它裡面的甜點跟咖啡都超好吃的",
     "context": "舊法院內的咖啡廳，甜點咖啡好吃"
   },
   {
@@ -87,18 +87,18 @@
     "lon": 114.942,
     "country": "汶萊",
     "region": "亞洲",
-    "quote": "汶來的首都叫，斯里巴加萬港",
+    "quote": "那汶萊出現之後它其實它發源地就是現在它的首都斯里巴加灣 那斯里巴加灣它開始擴張它的影響力",
     "context": "汶萊首都，蘇丹國發源地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg/330px-Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "亞依甘榜",
+    "name": "甘榜亞逸",
     "name_en": "Kampong Ayer",
     "lat": 4.885,
     "lon": 114.947,
     "country": "汶萊",
     "region": "亞洲",
-    "quote": "有一塊甘榜，其實叫甘榜，亞裔",
+    "quote": "它也是一樣就是水上就是一些高腳屋站在水面上 但是呢 他們每個那個小屋子看起來好像 airbnb 這樣",
     "context": "市中心水上高腳屋聚落，翻新保存",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Kampong_Ayer_Brunei_Darussalam.jpg/330px-Kampong_Ayer_Brunei_Darussalam.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -109,7 +109,7 @@
     "lon": 114.9565,
     "country": "汶萊",
     "region": "亞洲",
-    "quote": "去看他那個博爾基亞，就是這個蘇丹的墳墓",
+    "quote": "它蘇丹的墳墓都超小的耶 就跟那個平民 就比平民大一點點而已",
     "context": "第五任蘇丹墓，樸素如平民"
   },
   {
@@ -119,18 +119,18 @@
     "lon": 116.073,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "沙巴的首府是，哥打金納巴魯",
+    "quote": "沙巴的首府是哥打京那巴魯 然後這個就是又稱亞庇",
     "context": "沙巴首府，旅程起點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Panoramic_view_of_Kota_Kinabalu_City.jpg/330px-Panoramic_view_of_Kota_Kinabalu_City.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "京那巴魯山",
+    "name": "京那巴魯山（神山）",
     "name_en": "Mount Kinabalu",
     "lat": 6.075,
     "lon": 116.558,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "他的金納巴魯山，就是馬來西亞第一高峰",
+    "quote": "但是我聽到身邊的人去沙巴爬神山所謂神山就是它的京那巴魯山 是馬來西亞第一高峰",
     "context": "沙巴神山，東馬最知名景點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg/330px-Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -141,7 +141,7 @@
     "lon": 116.04,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "一個小島，叫加亞島，上面的一個水上聚落",
+    "quote": "但那沙巴的水上聚落是非常的原生的這樣就是它物質條件你可以看出來非常不好",
     "context": "沙巴原生水上聚落，環境較差"
   }
 ]

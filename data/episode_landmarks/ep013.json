@@ -1,13 +1,13 @@
 [
   {
-    "name": "達拉",
+    "name": "大叻",
     "name_en": "Da Lat",
     "lat": 11.94,
     "lon": 108.458,
     "country": "越南",
     "region": "亞洲",
-    "quote": "達臘它是就是在越南南部山上的一個城市",
-    "context": "法國殖民避暑山城，旅伴相聚、住家庭旅館"
+    "quote": "因為大叻真的是非常漂亮舒服的地方 它是一個小小的山城",
+    "context": "法國殖民時期渡假山城，住家庭旅館、結識更多背包客"
   },
   {
     "name": "美奈",
@@ -16,7 +16,7 @@
     "lon": 108.287,
     "country": "越南",
     "region": "亞洲",
-    "quote": "南部還有一個地方我蠻喜歡是叫那個mine",
+    "quote": "而且他們的那個沙丘是讓我覺得有那個三毛撒哈拉故事的那種感覺",
     "context": "可搭吉普車看紅白沙丘的海邊小鎮"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 108.338,
     "country": "越南",
     "region": "亞洲",
-    "quote": "後來我也有去到會安，會安是一個我覺得就是古都的那種感覺",
+    "quote": "會安真的很美而且去那邊還可以做一件事情就是你可以去那邊訂做衣服 他們那邊訂做衣服超便宜的",
     "context": "燈籠古城，訂做衣服與華人老建築"
   },
   {
@@ -36,8 +36,8 @@
     "lon": 107.184,
     "country": "越南",
     "region": "亞洲",
-    "quote": "下龍灣是一個非常多中國觀光客的地方",
-    "context": "海鮮聞名，騎機車搭貨輪上島卻去錯島",
+    "quote": "然後下龍灣是一個非常多中國觀光客的地方 就他們有很多很大船",
+    "context": "觀光客多、滿是海鮮，騎機車上渡輪卻去錯島",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/330px-Ha_Long_Bay_in_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -47,8 +47,8 @@
     "lon": 103.844,
     "country": "越南",
     "region": "亞洲",
-    "quote": "其實我想要騎到那個Sapa",
-    "context": "梯田與民宿體驗，因車禍而放棄前往"
+    "quote": "不過看照片都是梯田 然後一個很美的山丘這樣上去",
+    "context": "梯田與住當地人家體驗，因旅伴車禍脫臼放棄前往"
   },
   {
     "name": "胡志明公路",
@@ -57,7 +57,7 @@
     "lon": 107.8,
     "country": "越南",
     "region": "亞洲",
-    "quote": "我們就一路沿著非常有名的胡志明公路一直騎到北邊",
+    "quote": "一直騎到北邊胡志明公路超漂亮的 它是一直都是沿著海濱直直的很大條非常好騎",
     "context": "南北縱貫主幹道，路況佳可選山路或海路"
   },
   {
@@ -67,7 +67,7 @@
     "lon": 106.701,
     "country": "越南",
     "region": "亞洲",
-    "quote": "我到了胡志明市，然後我有一個朋友",
+    "quote": "可是因為我在試騎的時候其實是在胡志明市市區 那個超可怕的",
     "context": "買二手檔車的出發點，市區騎車驚險"
   },
   {
@@ -77,7 +77,7 @@
     "lon": 105.854,
     "country": "越南",
     "region": "亞洲",
-    "quote": "騎到河內之後我們在河內待了大概一兩天",
+    "quote": "後來我一路騎到北邊騎到河內之後我們在河內待了大概一兩天 它是就是一個非常觀光的城市",
     "context": "北越觀光城市，辦簽證延期、賣車",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hanoi_skyline_with_Ba_Vi_Mountain.jpg/330px-Hanoi_skyline_with_Ba_Vi_Mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -88,7 +88,7 @@
     "lon": 104.916,
     "country": "柬埔寨",
     "region": "亞洲",
-    "quote": "你是從金邊搭巴士到西貢對不對",
-    "context": "搭巴士過海關赴越南的出發地，被退回"
+    "quote": "結果咧你回金邊之後 後來回金邊之後又待了幾天之後就申請到了巴士的落地簽",
+    "context": "搭巴士赴越南的出發地，過關失敗被退回再出發"
   }
 ]

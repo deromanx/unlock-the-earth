@@ -6,7 +6,7 @@
     "lon": -5.8,
     "country": "摩洛哥",
     "region": "非洲",
-    "quote": "在西元1304年的時候出生在摩洛哥一個叫做丹吉爾的地方",
+    "quote": "那丹吉爾這個地方它是位於大西洋跟地中海的交界 算是地中海的出海口",
     "context": "伊本巴圖塔的出生地與返鄉終點，重要港口城市",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Tanger_cor.jpg/330px-Tanger_cor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": 39.826,
     "country": "沙烏地阿拉伯",
     "region": "亞洲",
-    "quote": "他有介紹了一個克爾白,然後說這是伊斯蘭世界就最神聖的地方",
+    "quote": "他還有描述到就是在那個克爾白的其中一個角 有鑲一塊黑色的隕石 然後這塊隕石被叫做黑石",
     "context": "朝聖目的地，介紹黑石與巡禮儀式"
   },
   {
@@ -27,7 +27,7 @@
     "lon": 36.292,
     "country": "敘利亞",
     "region": "亞洲",
-    "quote": "大馬士革的美就沒有辦法用筆墨來形容",
+    "quote": "大馬士革的美就是沒有辦法用筆墨來形容",
     "context": "繁榮的文化中心，他在此認真進修",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Damascus%2C_Syria%2C_Panoramic_view_of_Damascus.jpg/330px-Damascus%2C_Syria%2C_Panoramic_view_of_Damascus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -37,8 +37,8 @@
     "lat": 41.008,
     "lon": 28.978,
     "country": "土耳其",
-    "region": "亞洲",
-    "quote": "城裡一連舉行好幾天宴會",
+    "region": "歐洲",
+    "quote": "然後他抵達那個君士坦丁之後啊 那城裡一連舉行了好幾天宴會",
     "context": "隨可敦返回拜占庭首都，停留受款待",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Byzantine_Constantinople-en.png/330px-Byzantine_Constantinople-en.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -48,8 +48,8 @@
     "lat": 41.008,
     "lon": 28.98,
     "country": "土耳其",
-    "region": "亞洲",
-    "quote": "然後他還去看那個聖索菲亞大教堂",
+    "region": "歐洲",
+    "quote": "然後他還去看那個聖索菲亞大教堂 可是他沒有進去啦他就在外面看看",
     "context": "他在外面看過，未進入內部",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/330px-Hagia_Sophia_%28228968325%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -60,7 +60,7 @@
     "lon": 77.209,
     "country": "印度",
     "region": "亞洲",
-    "quote": "他到德里的時候他沒有看到蘇丹本人",
+    "quote": "然後就決定要把德里最高法官的位置 交給伊本巴圖塔",
     "context": "德里蘇丹國首都，他擔任大法官之處",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jama_Masjid_2011.jpg/330px-Jama_Masjid_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -71,7 +71,7 @@
     "lon": 35.235,
     "country": "以色列",
     "region": "亞洲",
-    "quote": "他在耶路撒冷逗留了還蠻長一陣子",
+    "quote": "抵達麥加之前他其實又跑到耶路撒冷 他在耶路撒冷逗留了還蠻長一陣子",
     "context": "朝聖途中停留之地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Temple_Mount_%28Aerial_view%2C_2007%29_07.jpg/330px-Temple_Mount_%28Aerial_view%2C_2007%29_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -82,7 +82,7 @@
     "lon": 35.202,
     "country": "巴勒斯坦",
     "region": "亞洲",
-    "quote": "他有去伯利恆還參觀耶穌的那個誕生地點",
+    "quote": "然後他有去伯利恆 還參觀耶穌的那個誕生地點",
     "context": "參觀耶穌誕生地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Church_of_the_Nativity_%287703592746%29.jpg/330px-Church_of_the_Nativity_%287703592746%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -93,7 +93,7 @@
     "lon": -1.315,
     "country": "阿爾及利亞",
     "region": "非洲",
-    "quote": "今天的阿爾吉利亞的一個叫特萊姆森城的地方",
+    "quote": "離家不久之後他就先來到今天的阿爾及利亞的一個叫特萊姆森城的地方",
     "context": "出發初期遇到旅伴的城市"
   },
   {
@@ -103,7 +103,7 @@
     "lon": 10.181,
     "country": "突尼西亞",
     "region": "非洲",
-    "quote": "他在那個土尼斯城的大街上大哭",
+    "quote": "那他在遊記裡面就寫說他在那個突尼斯城的大街上大哭",
     "context": "他在此崩潰大哭，並娶妻、加入朝聖隊",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Minaret_et_patio_de_la_mosqu%C3%A9e_Zitouna_au_centre_de_la_M%C3%A9dina_de_Tunis.jpg/330px-Minaret_et_patio_de_la_mosqu%C3%A9e_Zitouna_au_centre_de_la_M%C3%A9dina_de_Tunis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -114,7 +114,7 @@
     "lon": 3.059,
     "country": "阿爾及利亞",
     "region": "非洲",
-    "quote": "他走到今天那個阿爾吉利亞的首都阿爾吉爾城",
+    "quote": "然後他繼續走他走到今天那個阿爾及利亞的首都阿爾及爾城",
     "context": "在此加入突尼西亞商隊",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/La_baie_d%27Alger_%28cropped%29.jpg/330px-La_baie_d%27Alger_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -125,7 +125,7 @@
     "lon": 34.467,
     "country": "巴勒斯坦",
     "region": "亞洲",
-    "quote": "然後到今天的加薩",
+    "quote": "然後很有趣的是入夜之後這個守門的士兵就很認真的把那個沙地剷平 就是不能留下任何腳印",
     "context": "進入馬木路克控制區，受守軍款待"
   },
   {
@@ -135,7 +135,7 @@
     "lon": 75.78,
     "country": "印度",
     "region": "亞洲",
-    "quote": "一個叫苛澤苛德的港口城市",
+    "quote": "好跟使節團會合之後呢他們就是來到印度南部一個叫科澤科德的港口城市 他們預計要在這裡搭船",
     "context": "使節團預計搭船赴中國的港口，他被丟包"
   },
   {
@@ -145,7 +145,7 @@
     "lon": 73.509,
     "country": "馬爾地夫",
     "region": "亞洲",
-    "quote": "他在馬爾地府很短暫的擔任了一下法官",
+    "quote": "然後在馬爾地夫他很短暫的擔任了一下法官 就賺一點錢這樣",
     "context": "身無分文時短暫擔任法官並與島民爭執",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Maldives.svg/330px-Flag_of_Maldives.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -156,19 +156,19 @@
     "lon": 120.155,
     "country": "中國",
     "region": "亞洲",
-    "quote": "他在中國杭州然後他說這邊到處都是異教徒",
+    "quote": "他在中國杭州 然後他說這邊到處都是異教徒",
     "context": "他在中國的停留地，不喜歡此地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/%E6%9D%AD%E5%B7%9E%E9%92%B1%E6%B1%9F%E6%96%B0%E5%9F%8E_4_%28cropped%29.jpg/330px-%E6%9D%AD%E5%B7%9E%E9%92%B1%E6%B1%9F%E6%96%B0%E5%9F%8E_4_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "麥加",
     "name_en": "Mecca",
-    "lat": 21.389,
-    "lon": 39.858,
+    "lat": 21.4225,
+    "lon": 39.8233,
     "country": "沙烏地阿拉伯",
     "region": "亞洲",
-    "quote": "然後他終於見到了賣家",
-    "context": "朝聖聖地，他前後兩度前往",
+    "quote": "因為麥加城就是當時朝聖的那個季節嘛 所以到處都是前來朝聖的隊伍反正就非常熱鬧",
+    "context": "朝聖聖地，多次前往，曾因病錯過朝聖",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Great_Mosque_of_Mecca1.jpg/330px-Great_Mosque_of_Mecca1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

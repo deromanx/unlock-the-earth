@@ -1,13 +1,13 @@
 [
   {
-    "name": "賽門山國家公園",
+    "name": "塞米恩山國家公園",
     "name_en": "Simien Mountains National Park",
     "lat": 13.25,
     "lon": 38.05,
     "country": "衣索比亞",
     "region": "非洲",
-    "quote": "那個好像叫一個國家公園叫Samuel Mountain",
-    "context": "紅心獅子狒狒（吃草的狒狒）滿山遍野的棲息地"
+    "quote": "然後它山上也上面就好多這種狒狒 那最可愛 最可愛的是這種狒狒它的主食就是吃草",
+    "context": "滿山遍野的紅心獅子狒，以吃草為主食、不理觀光客"
   },
   {
     "name": "猴麵包樹大道",
@@ -16,8 +16,8 @@
     "lon": 44.418,
     "country": "馬達加斯加",
     "region": "非洲",
-    "quote": "我們把它稱作猴麵包樹大道",
-    "context": "馬達加斯加標誌性景點，數十棵巨大猴麵包樹"
+    "quote": "就是大概幾十棵這種超級巨大的樹 然後據說那個樹齡每一棵可能都有兩三千年吧",
+    "context": "馬達加斯加標誌性景點，曠野中數十棵巨大猴麵包樹"
   },
   {
     "name": "克魯格國家公園",
@@ -26,29 +26,29 @@
     "lon": 31.554,
     "country": "南非",
     "region": "非洲",
-    "quote": "像是克魯閣國家公園他裡面的動物啊獅子的數量密度可以說是可能是世界最高的",
-    "context": "南非入門看動物首選，獅子密度高"
+    "quote": "然後南非它的國家公園像是克魯格國家公園 它裡面的動物獅子的數量密度可以說是可能是世界最高的",
+    "context": "南非入門看動物首選，獅子密度可能世界最高"
   },
   {
-    "name": "馬賽馬拉草原",
+    "name": "馬賽馬拉國家保護區",
     "name_en": "Maasai Mara National Reserve",
     "lat": -1.49,
     "lon": 35.144,
     "country": "肯亞",
     "region": "非洲",
-    "quote": "然後進到了肯亞的馬賽馬拉草原",
-    "context": "動物大遷徙七至九月抵達的核心草原",
+    "quote": "然後進到了肯亞的馬賽馬拉草原 所以大家就是會來看這個最精彩的畫面 因為大概就是有上百萬隻的動物",
+    "context": "動物大遷徙約7至9月抵達，上百萬隻牛羚斑馬",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Masai_Mara_at_Sunset.jpg/330px-Masai_Mara_at_Sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "塞倫蓋提草原",
+    "name": "塞倫蓋提國家公園",
     "name_en": "Serengeti National Park",
     "lat": -2.333,
     "lon": 34.833,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "坦上尼亞叫色倫蓋體草原",
-    "context": "與馬賽馬拉相連，大遷徙主要棲地",
+    "quote": "然後肯亞那邊叫馬賽馬拉草原坦尚尼亞叫塞倫蓋提草原 它就是一個共享的一個大草原",
+    "context": "與馬賽馬拉共享大草原，約九成面積在坦尚尼亞",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Serengeti-Landscape-2012.JPG/330px-Serengeti-Landscape-2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -58,7 +58,7 @@
     "lon": 35.02,
     "country": "肯亞",
     "region": "非洲",
-    "quote": "畢竟那個那條馬拉河很長",
-    "context": "牛羚斑馬過河、鱷魚獵食的精彩場景"
+    "quote": "那而且他們其實很多情況在那個時候因為馬拉河的水量蠻豐沛的 所以有時候他們過河他們會判斷就是他們不敢過",
+    "context": "牛羚斑馬過河的精彩場面，河中有鱷魚等待"
   }
 ]

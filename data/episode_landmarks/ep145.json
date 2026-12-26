@@ -6,8 +6,8 @@
     "lon": 74.797,
     "country": "印度",
     "region": "亞洲",
-    "quote": "那時候是去斯里納加爾",
-    "context": "克什米爾夏季首府，作者兩次造訪並在此生活交友",
+    "quote": "你在那個斯里納加爾在那邊亂竄的時候他整個城市的感覺是怎樣就是跟印度其他地方會像嗎還是不一樣",
+    "context": "作者2016年受喀什米爾友人哈迪邀請造訪的首府",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Red_and_Yellow_Tulips.JPG/330px-Red_and_Yellow_Tulips.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,7 +17,7 @@
     "lon": 77.577,
     "country": "印度",
     "region": "亞洲",
-    "quote": "拉達克之前很多人愛去",
+    "quote": "拉達克之前很多人愛去 很漂亮 不過後來跟中國開始幹架之後好像就比較少人去了",
     "context": "因《三個傻瓜》知名，後因中印衝突遊客減少"
   },
   {
@@ -27,7 +27,7 @@
     "lon": 74.865,
     "country": "印度",
     "region": "亞洲",
-    "quote": "他的湖邊美景還有船屋",
+    "quote": "然後還有就是它的那個中間那個湖 你說之前講到那個算是高原湖泊 然後你可以去坐那個船屋那個船屋還不錯",
     "context": "高原湖泊與船屋住宿，旁有水上市場，景色絕美",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Dal_Lake_Hazratbal_Srinagar.jpg/330px-Dal_Lake_Hazratbal_Srinagar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -38,7 +38,7 @@
     "lon": 74.876,
     "country": "印度",
     "region": "亞洲",
-    "quote": "公園是波斯市的公園",
+    "quote": "我記得最有趣的地方是他們那邊有很多波斯文化就波斯穆斯林的那些公園 喔公園是波斯式的公園",
     "context": "具水道灌溉系統的波斯式花園，需收門票"
   },
   {
@@ -48,7 +48,17 @@
     "lon": 74.852,
     "country": "印度",
     "region": "亞洲",
-    "quote": "旁邊還有那個水上市場",
+    "quote": "然後旁邊還有那個水上市場 可是這個很硬 這超級硬因為你要好像 4 點還 5 點要起來",
     "context": "清晨開市的水上市場，作者覺得還好"
+  },
+  {
+    "name": "Chai Jaai 茶館",
+    "name_en": "Chai Jaai",
+    "lat": 34.072,
+    "lon": 74.818,
+    "country": "印度",
+    "region": "亞洲",
+    "context": "作者每天去的高檔茶館，供應番紅花茶與炭壺",
+    "quote": "對我記得每天都去啊 每天早餐就是吃那家 就固定一餐叫做 Chai Jaai tea room"
   }
 ]

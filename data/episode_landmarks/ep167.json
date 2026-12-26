@@ -1,33 +1,34 @@
 [
   {
-    "name": "臺東史前館",
+    "name": "台東史前館",
     "name_en": "National Museum of Prehistory",
-    "lat": 22.7336,
-    "lon": 121.1022,
-    "country": "臺灣",
+    "lat": 22.7671,
+    "lon": 121.105,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "最近那個就是臺東史前館",
-    "context": "重新開幕並新設南島廳，把臺灣放進南島語族脈絡"
+    "quote": "他們就是重新策劃 重新開幕他們已經兩年沒有開展了 然後他們重新開幕之後有個新的常設展是南島廳",
+    "context": "重新開幕並新設常設展南島廳，把台灣放進南島語族脈絡"
   },
   {
     "name": "夏威夷大學",
-    "name_en": "University of Hawaii at Manoa",
+    "name_en": "University of Hawaiʻi at Mānoa",
     "lat": 21.2969,
     "lon": -157.8171,
     "country": "美國",
     "region": "大洋洲",
-    "quote": "我就想說夏威夷大學其實是一個非常好的地方",
-    "context": "來賓赴夏威夷求學研究南島語族與菲律賓"
+    "quote": "在這個南島語族的足跡範圍內挑一個地方 然後我就想說 夏威夷大學其實是個非常好的地方",
+    "context": "來賓赴夏威夷求學，繼續做菲律賓研究",
+    "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/92/University_of_Hawai%CA%BBi_at_M%C4%81noa_seal.svg/330px-University_of_Hawai%CA%BBi_at_M%C4%81noa_seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "基隆",
     "name_en": "Keelung",
     "lat": 25.1283,
     "lon": 121.7419,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "因為我自己是基隆人",
-    "context": "來賓家鄉，移民城市，海洋疏離感的例子",
+    "quote": "然後基隆其實是一個移民城市 然後所以你會一直看到大家移動來移動去",
+    "context": "來賓家鄉，移民城市；有軍港，居民與海疏離",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/%E7%8D%85%E7%90%83%E5%B6%BA%E7%9C%BA%E6%9C%9B%E5%9F%BA%E9%9A%86%E6%B8%AF2017.jpg/330px-%E7%8D%85%E7%90%83%E5%B6%BA%E7%9C%BA%E6%9C%9B%E5%9F%BA%E9%9A%86%E6%B8%AF2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -37,8 +38,8 @@
     "lon": 144.7937,
     "country": "美國",
     "region": "大洋洲",
-    "quote": "我2016年的時候去關島參加一個太平洋藝術節",
-    "context": "來賓參加太平洋藝術節，觀察臺灣與大洋洲落差",
+    "quote": "沒錯沒錯沒錯我覺得有一個很有趣的事情是我 2016 年的時候去關島參加一個太平洋藝術節",
+    "context": "2016 年來賓參加太平洋藝術節，觀察台灣與大洋洲落差",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Flag_of_Guam.svg/330px-Flag_of_Guam.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

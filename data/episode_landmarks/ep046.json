@@ -4,9 +4,9 @@
     "name_en": "Dadaocheng",
     "lat": 25.0553,
     "lon": 121.51,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我是在臺北的這個歷史街區叫做大稻城這個地方出生長大的",
+    "quote": "那大稻埕還有一個比較大的優勢就是大稻埕有很多的這種中藥南北貨老店",
     "context": "主講人家鄉，導覽事業起點與核心街區"
   },
   {
@@ -14,9 +14,9 @@
     "name_en": "Dihua Street",
     "lat": 25.062,
     "lon": 121.5096,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "迪化街只是大稻埕的其中一條街",
+    "quote": "可是對我們在地人來講迪化街只是大稻埕的其中一條街 它不能代表整個大稻埕",
     "context": "外國人熟知的大稻埕代表街道，年貨大街所在"
   },
   {
@@ -24,19 +24,19 @@
     "name_en": "Former Consulates along Tamsui River, Dadaocheng",
     "lat": 25.0565,
     "lon": 121.5075,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "當時大部分的這個國領事館都是在淡水河岸的洋樓",
-    "context": "清代各國領事館因快速道路被拆除"
+    "quote": "因為當時大部分的這個國土國家的領事館都是在淡水河岸 的洋樓",
+    "context": "清代六國領事館所在，洋樓為環河快速道路拆除"
   },
   {
     "name": "艋舺",
     "name_en": "Bangka (Monga)",
     "lat": 25.0373,
     "lon": 121.4995,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "一開始我們先從大稻埕嘛然後還有艋舺",
+    "quote": "我舉個例子我們辦那個艋舺青山王的遶境 目前這個艋舺青山王的遶境是全台北市規模最大的連續三天",
     "context": "早期導覽路線之一，青山王遶境所在"
   },
   {
@@ -44,9 +44,9 @@
     "name_en": "Dalongdong",
     "lat": 25.073,
     "lon": 121.515,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "或者是算四分之一的大龍峒人",
+    "quote": "還有大龍峒我是算四分之一的大龍峒人",
     "context": "早期導覽的老街區之一"
   },
   {
@@ -54,90 +54,90 @@
     "name_en": "228 Peace Memorial Park",
     "lat": 25.0425,
     "lon": 121.515,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "晚上的時候不能去那個當時叫做新公園",
-    "context": "老一輩同志活動場域，同志導覽路線"
+    "quote": "我們念高中的時候晚上的時候不能去那個當時叫做新公園 你說 228 公園 因為會被摸屁股",
+    "context": "舊稱新公園，老一輩同志活動場域，同志導覽路線"
   },
   {
     "name": "西門紅樓",
     "name_en": "Red House Theater",
     "lat": 25.042,
     "lon": 121.508,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "他為什麼會發生在紅樓",
-    "context": "同志歷史與現今活動空間之一"
+    "quote": "所以我們就從同志運動的發展的歷史來去看以前的同志 為什麼它會發生在新公園 它為什麼會發生在紅樓",
+    "context": "同志導覽路線，談早期同志歷史場域"
   },
   {
     "name": "西門町",
     "name_en": "Ximending",
     "lat": 25.042,
     "lon": 121.507,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "他們為什麼會出現在西門町",
+    "quote": "現在的同志他們為什麼會出現在西門町 他們在西門町在做什麼事情",
     "context": "現今同志活動場域的導覽重點",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/%E5%BE%9E%E5%B1%88%E8%87%A3%E6%B0%8F%E8%A5%BF%E9%96%80%E9%96%80%E5%B8%82%E5%88%B0%E9%8C%A2%E6%AB%83%E5%8F%B0%E5%8C%97%E4%B8%AD%E8%8F%AF%E6%96%B0%E9%A4%A8_20211204.jpg/330px-%E5%BE%9E%E5%B1%88%E8%87%A3%E6%B0%8F%E8%A5%BF%E9%96%80%E9%96%80%E5%B8%82%E5%88%B0%E9%8C%A2%E6%AB%83%E5%8F%B0%E5%8C%97%E4%B8%AD%E8%8F%AF%E6%96%B0%E9%A4%A8_20211204.jpg"
   },
   {
-    "name": "林森北路",
+    "name": "林森北路條通",
     "name_en": "Linsen North Road",
     "lat": 25.056,
     "lon": 121.527,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "臨森北路條通的酒店導覽",
+    "quote": "社會議題的導覽已經做了三年非常非常受歡迎 就是我們有林森北路條通的酒店導覽",
     "context": "日式酒店條通文化導覽，由媽媽桑帶領"
   },
   {
     "name": "屈尺",
     "name_en": "Quchi",
-    "lat": 24.94,
-    "lon": 121.54,
-    "country": "臺灣",
+    "lat": 24.915,
+    "lon": 121.549,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我們到了這個新店的屈尺",
-    "context": "新店近年熱門導覽路線，水力發電廠所在"
+    "quote": "其實那個新烏路一過去 它右手邊其實沒多久就會到屈尺",
+    "context": "新店近年熱門導覽路線，約兩小時步道"
   },
   {
     "name": "小粗坑發電廠",
     "name_en": "Xiaocukeng Power Plant",
     "lat": 24.942,
     "lon": 121.545,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "它那邊有個電廠叫小粗坑電廠",
-    "context": "全臺第一座水力發電廠，百年仍運作"
+    "quote": "已經超過百年而且重點是 它是全台灣第一個水力發電廠",
+    "context": "全台第一座水力發電廠，百年仍運作"
   },
   {
     "name": "翡翠水庫",
     "name_en": "Feitsui Reservoir",
-    "lat": 24.87,
+    "lat": 24.9092,
     "lon": 121.58,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "新店溪可能就是翡翠水庫",
-    "context": "常被誤認為臺北飲用水來源"
+    "quote": "欸台北有翡翠水庫嗎 欸所以我台北人喝的水就是翡翠水庫 但事實上並不是喔",
+    "context": "常被誤認為台北飲用水來源，實為蓄水防洪發電"
   },
   {
-    "name": "直潭淨水場",
-    "name_en": "Zhitan Water Treatment Plant",
-    "lat": 24.944,
-    "lon": 121.542,
-    "country": "臺灣",
+    "name": "直潭壩",
+    "name_en": "Zhitan Dam",
+    "lat": 24.9264,
+    "lon": 121.5317,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "其實臺北人喝的水是取新店溪的直潭壩的水",
-    "context": "臺北飲用水實際取水處"
+    "quote": "其實台北人喝的水是取新店溪的直潭堰的水 直接取河水 蛤是取河水不是取水庫的水",
+    "context": "台北飲用水實際取水處，直接取新店溪河水"
   },
   {
     "name": "東海大學",
     "name_en": "Tunghai University",
     "lat": 24.181,
     "lon": 120.602,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我看到裡面有一個像東海大學的",
+    "quote": "我看到你們有一個像東海大學的 對東海大學的 也去看建築 對也是看建築",
     "context": "建築導覽路線，8月行程"
   },
   {
@@ -145,9 +145,9 @@
     "name_en": "Donggang",
     "lat": 22.466,
     "lon": 120.438,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "比較有名的是東港",
+    "quote": "比如說像一般人大家比較熟悉的就是東港的王船",
     "context": "三大王船祭典之一"
   },
   {
@@ -155,9 +155,9 @@
     "name_en": "Xiaoliuqiu",
     "lat": 22.34,
     "lon": 120.37,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "然後再來就是小琉球",
+    "quote": "然後再來就是小琉球 然後另外一個是台南的西港 這三個是台灣最重要的三個王船祭典這樣子",
     "context": "三大王船祭典之一"
   },
   {
@@ -165,19 +165,19 @@
     "name_en": "Xigang",
     "lat": 23.12,
     "lon": 120.2,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "另外一個是臺南的西港",
-    "context": "三大王船祭典之一"
+    "quote": "然後另外一個是台南的西港 這三個是台灣最重要的三個王船祭典這樣子",
+    "context": "台南，三大王船祭典之一"
   },
   {
     "name": "頭城",
     "name_en": "Toucheng",
     "lat": 24.859,
     "lon": 121.823,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我們有辦頭城搶孤的導覽",
+    "quote": "因為頭城搶孤它其實是一個民俗祭典 它是鬼月的最後一個活動 宜蘭的鬼月最後一個活動",
     "context": "宜蘭鬼月最後活動搶孤",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E7%83%8F%E7%9F%B3%E6%B8%AF_Wushi_Harbour_-_panoramio_%281%29.jpg/330px-%E7%83%8F%E7%9F%B3%E6%B8%AF_Wushi_Harbour_-_panoramio_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

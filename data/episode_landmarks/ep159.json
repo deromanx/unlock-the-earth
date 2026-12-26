@@ -6,17 +6,17 @@
     "lon": 31.234,
     "country": "埃及",
     "region": "非洲",
-    "quote": "現在的舊的埃及博物館二樓一整層幾乎都是圖坦卡蒙的東西",
+    "quote": "現在的舊的埃及博物館二樓一整層幾乎都是圖坦卡蒙的東西 就一整層就專屬於它這樣子",
     "context": "舊館展出圖坦卡蒙大量陪葬品"
   },
   {
     "name": "埃及文明博物館",
     "name_en": "National Museum of Egyptian Civilization",
     "lat": 30.0084,
-    "lon": 31.265,
+    "lon": 31.248,
     "country": "埃及",
     "region": "非洲",
-    "quote": "你要去埃及文明博物館現在",
+    "quote": "全部重要的木乃伊包括這個拉美西斯二世本人的木乃伊都搬到那個埃及文明博物館了",
     "context": "新建博物館，收藏拉美西斯二世等重要木乃伊"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 32.6392,
     "country": "埃及",
     "region": "非洲",
-    "quote": "在這個神廟你可以同時看到基督教的影子也可以看到伊斯蘭的影子",
+    "quote": "可是在這個神廟你可以同時看到基督教的影子也可以看到伊斯蘭的影子",
     "context": "古埃及神廟內疊有基督教痕跡與清真寺",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_01.jpg/330px-Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_01.jpg"
   },
@@ -37,7 +37,7 @@
     "lon": 32.6573,
     "country": "埃及",
     "region": "非洲",
-    "quote": "有一個很大很大的卡納克神廟",
+    "quote": "然後有一個很大很大的卡納克神廟 那個也是很大它應該是全世界最大的算是露天博物館之類的",
     "context": "歷代法老增建的龐大露天神廟群"
   },
   {
@@ -47,7 +47,7 @@
     "lon": 32.649,
     "country": "埃及",
     "region": "非洲",
-    "quote": "它有一條道路那這道路兩旁它都有放羊面獅身像",
+    "quote": "它兩個神廟中間其實那個是連在一起的它有一條道路 那這道路兩旁它都有放那個羊面獅身像",
     "context": "連接路克索與卡納克神廟的慶典大道"
   },
   {
@@ -57,7 +57,7 @@
     "lon": 32.64,
     "country": "埃及",
     "region": "非洲",
-    "quote": "路克索這個地方以前叫做迪比斯",
+    "quote": "那盧克索這個地方以前叫做底比斯 就是大家熟知的底比斯",
     "context": "古埃及某時期首都，即今路克索"
   },
   {
@@ -67,17 +67,17 @@
     "lon": 32.8847,
     "country": "埃及",
     "region": "非洲",
-    "quote": "你去阿斯旺的飛來神廟它就是比較是記錄那個伊西斯跟歐西里斯他們之間的愛情",
+    "quote": "比如說你去 Aswan 的菲萊神廟 它就是比較是記錄那個伊西斯跟歐西里斯他們之間的愛情的那種感覺",
     "context": "壁畫記載伊西斯與歐西里斯的故事"
   },
   {
-    "name": "阿布辛貝神廟",
+    "name": "阿布辛貝神殿",
     "name_en": "Abu Simbel Temples",
     "lat": 22.3372,
     "lon": 31.6258,
     "country": "埃及",
     "region": "非洲",
-    "quote": "拉美西斯二世呢他留下來是各式各樣的神廟跟雕像阿布辛貝",
+    "quote": "那拉美西斯二世它留下來就是各式各樣的神廟跟雕像 阿布辛貝",
     "context": "拉美西斯二世留下的神廟代表"
   },
   {
@@ -87,7 +87,7 @@
     "lon": 33.9754,
     "country": "埃及",
     "region": "非洲",
-    "quote": "山你可以去爬西奈山",
+    "quote": "山你可以去爬西奈山 它也是一個很 就是摩西過紅海那個十誡的那個西奈山",
     "context": "摩西受十誡之山，半夜登頂看日出"
   },
   {
@@ -97,7 +97,7 @@
     "lon": 34.5369,
     "country": "埃及",
     "region": "非洲",
-    "quote": "比如說Dahab這個地方有一個地方叫藍洞",
+    "quote": "譬如說 Dahab 這個地方有一個叫藍洞 藍洞 它就是潛水愛好者通常都會去的地方",
     "context": "紅海知名潛水點"
   },
   {
@@ -107,7 +107,7 @@
     "lon": 30.0394,
     "country": "埃及",
     "region": "非洲",
-    "quote": "我推薦你去鯨魚谷這個地方",
+    "quote": "但是你那步道兩旁 你隨處三步五步 你就可以看到一隻小鯨魚的化石",
     "context": "沙漠中的鯨魚化石遺址，可一日往返",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_whales_fossils_at_Wadi_El-Hitan%2C_Egypt_2017.jpg/330px-The_whales_fossils_at_Wadi_El-Hitan%2C_Egypt_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -118,7 +118,7 @@
     "lon": 30.8428,
     "country": "埃及",
     "region": "非洲",
-    "quote": "它在的綠洲叫法尤姆綠洲",
+    "quote": "因為 Fayum 綠洲離 Cairo 其實很近喔 它大概開車兩個小時左右就可以到",
     "context": "離開羅近，鯨魚谷所在綠洲"
   },
   {
@@ -128,17 +128,17 @@
     "lon": 28.1,
     "country": "埃及",
     "region": "非洲",
-    "quote": "你也可以去黑白沙漠我也非常非常推薦這個地方",
+    "quote": "但是那個白沙漠看起來真的超級像科幻場景的 超像科幻場景很酷的一個地方",
     "context": "兩天一夜露營，奇巖景觀"
   },
   {
     "name": "水晶山",
     "name_en": "Crystal Mountain",
-    "lat": 27.03,
-    "lon": 28.11,
+    "lat": 27.66,
+    "lon": 28.43,
     "country": "埃及",
     "region": "非洲",
-    "quote": "還有一個地方叫水晶山也在那附近",
+    "quote": "但它就是真的是水晶 一塊小山這樣它都是水晶可是它的範圍越來越小因為很多旅客會去敲",
     "context": "水晶巖山，遭遊客敲取而縮小"
   },
   {
@@ -148,19 +148,29 @@
     "lon": 25.5195,
     "country": "埃及",
     "region": "非洲",
-    "quote": "有一個地方叫西瓦綠洲",
+    "quote": "你又再進到更深的西瓦綠洲就是更沙漠更深處了它的綠洲的感覺就會給你是很像土土的那種古城的感覺",
     "context": "極深處綠洲，有網美鹽湖，開羅單程12小時",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%D9%8A%D9%88%D9%85_%D8%AC%D8%AF%D9%8A%D8%AF.jpg/330px-%D9%8A%D9%88%D9%85_%D8%AC%D8%AF%D9%8A%D8%AF.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "吉薩金字塔",
-    "name_en": "Giza Pyramid Complex",
+    "name_en": "Giza Pyramids",
     "lat": 29.9792,
     "lon": 31.1342,
     "country": "埃及",
     "region": "非洲",
-    "quote": "金字塔這邊就也算撒哈拉沙漠了",
+    "quote": "就可能從小到大覺得你應該都大家小時候課本打開就金字塔人面獅身像一大堆",
     "context": "位於撒哈拉邊緣，亦是埃及夢象徵",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/330px-Pyramids_of_the_Giza_Necropolis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "巴哈利亞綠洲",
+    "name_en": "Bahariya Oasis",
+    "lat": 28.349,
+    "lon": 28.866,
+    "country": "埃及",
+    "region": "非洲",
+    "context": "前往黑白沙漠途經，位沙漠較深處、水源較少",
+    "quote": "比如說你去黑白沙漠你去那個 Bahria 綠洲它就是沒有它就是在往裡面在沙漠更深一點"
   }
 ]

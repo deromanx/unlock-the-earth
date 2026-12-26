@@ -6,7 +6,7 @@
     "lon": 35.215,
     "country": "以色列",
     "region": "亞洲",
-    "quote": "我就要搭著耶路撒冷的輕軌",
+    "quote": "過一站以後 全部的工作人員就說你們全部人都下車 就是現在這個車要停",
     "context": "搭乘途中遇恐攻威脅被迫下車的親身經歷",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/P1020134_Rame_sur_Jaffa_street.JPG/330px-P1020134_Rame_sur_Jaffa_street.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,18 @@
     "lon": 35.2428,
     "country": "以色列",
     "region": "亞洲",
-    "quote": "在耶路撒冷的貝扎雷藝術設計學院",
+    "quote": "我們這所學校全部的課程全部都是用希伯來文上課 全部都用希伯來文",
     "context": "講者交換學校，全希伯來語授課與雕塑課經歷"
+  },
+  {
+    "name": "耶路撒冷",
+    "name_en": "Jerusalem",
+    "lat": 31.7683,
+    "lon": 35.2137,
+    "country": "以色列",
+    "region": "亞洲",
+    "context": "講者交換一年的城市，千年古城、正統猶太人多",
+    "quote": "有種回到遠古世紀的一個氛圍 對啊畢竟它是一個千年古城嘛對不對",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Temple_Mount_%28Aerial_view%2C_2007%29_07.jpg/330px-Temple_Mount_%28Aerial_view%2C_2007%29_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

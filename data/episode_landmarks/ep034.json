@@ -6,8 +6,19 @@
     "lon": 19.227,
     "country": "塞爾維亞",
     "region": "歐洲",
-    "quote": "SHIT是一個很小的鎮",
-    "context": "塞爾維亞邊境小鎮，志工據點，廢棄工廠難民營地遭極右翼縱火",
+    "quote": "因為 Šid 是一個很小的鎮 大量人口外流這樣子",
+    "context": "人口外流小鎮，No Name Kitchen志工據點，廢棄工廠難民帳篷遭Chetnik縱火",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Ruski_dvor_u_%C5%A0idu_382.jpg/330px-Ruski_dvor_u_%C5%A0idu_382.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "雅典",
+    "name_en": "Athens",
+    "lat": 37.9838,
+    "lon": 23.7275,
+    "country": "希臘",
+    "region": "歐洲",
+    "context": "J接觸難民NGO的起點，空屋squat多；官方難民營不收單身男性",
+    "quote": "就其實很多像是希臘 雅典那邊官方的難民營 他們其實有一些是不收單身男性的",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Athens_Acropolis_at_Daybreak.jpg/330px-Athens_Acropolis_at_Daybreak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

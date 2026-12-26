@@ -6,7 +6,7 @@
     "lon": 83.878,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "最後到了Bestcam",
+    "quote": "山就是拔地而起 就是主要的山脈 或是遠峰就是在你 200 300 公尺以後",
     "context": "十天健行的終點，雨季雲霧中仍震撼"
   },
   {
@@ -16,28 +16,28 @@
     "lon": 83.682,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "ABC它途中會經過一個叫Pong Hill",
+    "quote": "所以你爬到一個小小的山頭 我覺得大概 4000 然後你可以看到整個西邊所有的 range",
     "context": "適合新手的3至4天健行終點，可眺望群峰"
   },
   {
-    "name": "博卡拉",
+    "name": "波卡拉",
     "name_en": "Pokhara",
     "lat": 28.209,
     "lon": 83.986,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "波卡拉是一個登山的城市",
+    "quote": "然後還有很多很多的登山用品店 然後上面都是比如說你會有很多很有名的牌子 然後全部都假的",
     "context": "登山出發城市，有湖與假登山用品街",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Pokhara_Valley.jpg/330px-Pokhara_Valley.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "泰美爾",
+    "name": "塔美爾",
     "name_en": "Thamel",
     "lat": 27.715,
     "lon": 85.311,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "我們大部分背包客都會停在一個鬧區叫Tamiel",
+    "quote": "但重點就是那條街上你會看到非常非常多起碼超過二三十家以上的 agency",
     "context": "加德滿都背包客區，旅行社與火鍋店林立",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Thamel_at_Night_-_Kathmandu%2C_Nepal_%281%29.jpg/330px-Thamel_at_Night_-_Kathmandu%2C_Nepal_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -48,8 +48,8 @@
     "lon": 85.324,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "從山上下來回到加德滿多",
-    "context": "志工行程與登山前後的落腳首都",
+    "quote": "那我們那個農村是在加德滿都的南邊",
+    "context": "志工農村位於其南邊，登山前後的落腳首都",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kathmandu-Durbar_Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg/330px-Kathmandu-Durbar_Square-06-Mahavishnu-Kuh-Vishnu-Pratapamalla-Jagannath-2007-gje.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -59,18 +59,18 @@
     "lon": 83.949,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "然後到魚尾峰什麼都可以一圈看",
-    "context": "安納普納山區代表性山峰"
+    "quote": "就是從 Annapurna 的山脈 然後到魚尾峰 什麼事都可以一圈看",
+    "context": "安納普納山區代表性山峰，普恩山可眺望"
   },
   {
-    "name": "珠穆朗瑪峰基地營",
+    "name": "聖母峰基地營",
     "name_en": "Everest Base Camp",
     "lat": 28.003,
     "lon": 86.852,
     "country": "尼泊爾",
     "region": "亞洲",
-    "quote": "第一個就是東邊的聖峰基地",
-    "context": "與安納普納並列的另一條主要健行路線"
+    "quote": "我們剛講 ABC 嘛 然後 EBC 的話大概要 15 天到 17 天",
+    "context": "與安納普納並列的主要健行路線，約需15至17天"
   },
   {
     "name": "杜布羅夫尼克",
@@ -79,8 +79,18 @@
     "lon": 18.094,
     "country": "克羅埃西亞",
     "region": "歐洲",
-    "quote": "我就去了那個克羅來西亞的Dubonik",
-    "context": "陸路前往英國途中的停留點",
+    "quote": "然後 Dubrovnik 在東南邊 然後它從最東到最西搭車應該起碼要個 20 幾個小時以上",
+    "context": "陸路前往英國途中的停留點，轉車近18小時",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg/330px-The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "瓊隆",
+    "name_en": "Chhomrong",
+    "lat": 28.417,
+    "lon": 83.818,
+    "country": "尼泊爾",
+    "region": "亞洲",
+    "context": "ABC路線上較大的村落，從此遠望雪山",
+    "quote": "他們有一個比較大的村落叫做 Chhomrong 然後從那個村落你要再往那邊可能再走四五天"
   }
 ]

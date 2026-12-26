@@ -6,7 +6,7 @@
     "lon": -3.19,
     "country": "英國",
     "region": "歐洲",
-    "quote": "從城堡到伊丁堡24的皇宮",
+    "quote": "它在舊城它主要的舊城幹道 那你 royal miles 從它主要是從城堡到伊莉莎白二世的皇宮",
     "context": "舊城主幹道，連接城堡與皇宮，必走景點"
   },
   {
@@ -16,7 +16,7 @@
     "lon": -3.1999,
     "country": "英國",
     "region": "歐洲",
-    "quote": "城堡在山上嘛",
+    "quote": "所以它這樣從山坡上城堡在山上 然後一路往下走 然後就會走到他們的皇宮",
     "context": "皇家一英里起點，位於山丘上"
   },
   {
@@ -26,7 +26,7 @@
     "lon": -3.1725,
     "country": "英國",
     "region": "歐洲",
-    "quote": "這是它的下宮",
+    "quote": "那皇宮呢一個小 tip 就是你在夏天的時候去皇宮是沒辦法進去的 因為 Elizabeth 也會住在那邊",
     "context": "女王在蘇格蘭的官邸，夏季不開放參觀"
   },
   {
@@ -36,7 +36,7 @@
     "lon": -3.196,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在新城那邊是王子街",
+    "quote": "那邊就會有很多比較現代的商店你可以買很多東西比如說 ZARA 什麼都在那邊這樣子",
     "context": "新城主要購物街"
   },
   {
@@ -46,8 +46,8 @@
     "lon": -3.1915,
     "country": "英國",
     "region": "歐洲",
-    "quote": "Old Town跟New Town",
-    "context": "中世紀古城區，歷史與文化中心",
+    "quote": "譬如說愛丁堡我覺得很建議就是你要走這個 royal mile 嘛 就是你一定會走到的 這就叫它的舊城",
+    "context": "皇家一英里與愛丁堡大學所在的舊城區",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Old_Town_from_Princes_Street.JPG/330px-Old_Town_from_Princes_Street.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -57,7 +57,7 @@
     "lon": -3.2,
     "country": "英國",
     "region": "歐洲",
-    "quote": "Old Town跟New Town",
+    "quote": "所以愛丁堡其實是兩個很小的 town 加在一起就是 old town 跟 new town 那舊城跟新城",
     "context": "現代商店集中的城區",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Edinburgh_Princes_Street01.jpg/330px-Edinburgh_Princes_Street01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -68,7 +68,7 @@
     "lon": -3.1892,
     "country": "英國",
     "region": "歐洲",
-    "quote": "愛丁堡大學的舊學院跟新學院都非常值得看",
+    "quote": "那它的在舊城區還有愛丁堡大學本身 其實愛丁堡大學的就是的 舊學院跟新學院都非常值得看",
     "context": "舊學院、新學院可參觀",
     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7a/University_of_Edinburgh_ceremonial_roundel.svg/330px-University_of_Edinburgh_ceremonial_roundel.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -79,7 +79,7 @@
     "lon": -3.1891,
     "country": "英國",
     "region": "歐洲",
-    "quote": "整個英國最古老的學生會的建築",
+    "quote": "那其中一個 bar 叫做 library bar 就是圖書館 bar 它裡面漢堡薯條都很好吃然後很便宜",
     "context": "最古老學生會建築，圖書館酒吧對外開放"
   },
   {
@@ -89,7 +89,7 @@
     "lon": -3.1912,
     "country": "英國",
     "region": "歐洲",
-    "quote": "愛丁堡人經過的時候呢他們就對這個愛心吐口水",
+    "quote": "可是因為它也是以前的監獄的位置 所以其實愛丁堡人經過的時候他們就會對這個愛心吐口水",
     "context": "舊監獄遺址，當地人吐口水的習俗"
   },
   {
@@ -99,19 +99,19 @@
     "lon": -3.1618,
     "country": "英國",
     "region": "歐洲",
-    "quote": "愛寧堡的亞瑟王座也是一個非常非常適合爬山的地方",
+    "quote": "它是一座火山 所以它是愛丁堡的一個高點 可以俯瞰整個愛丁堡很漂亮",
     "context": "適合爬山俯瞰全城的山丘",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Arthur%27s_Seat%2C_Edinburgh.JPG/330px-Arthur%27s_Seat%2C_Edinburgh.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "格雷弗萊爾斯墓園",
+    "name": "格雷弗萊爾斯教堂墓園",
     "name_en": "Greyfriars Kirkyard",
     "lat": 55.947,
     "lon": -3.1925,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在這個中學旁邊有一座另外一座很古老的墳墓",
-    "context": "湯姆·裡德爾墓碑所在，啟發佛地魔名字",
+    "quote": "然後有一次 J.K. Rowling 就在裡面散步 然後就走走走就看到某個人的墓碑 叫做 Tom Riddle",
+    "context": "湯姆瑞斗墓碑所在，啟發佛地魔名字",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Greyfriars_Kirkyard_-_03.jpg/330px-Greyfriars_Kirkyard_-_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -121,7 +121,7 @@
     "lon": -3.1944,
     "country": "英國",
     "region": "歐洲",
-    "quote": "從城堡上面往下看可以看到這所私立中學",
+    "quote": "那這所私立中學是當時就是 JK 羅琳 他在寫霍格華茲的時候的原型",
     "context": "相傳為霍格華茲原型"
   },
   {
@@ -131,7 +131,7 @@
     "lon": -3.2175,
     "country": "英國",
     "region": "歐洲",
-    "quote": "愛丁堡北邊有一個徒步就可以到的小鎮",
+    "quote": "包括有一個愛丁堡北邊有一個徒步就可以到的小鎮叫做 Dean's Village",
     "context": "可徒步抵達的可愛小村",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Dean_Village%2C_Edinburgh_%2837952869852%29.jpg/330px-Dean_Village%2C_Edinburgh_%2837952869852%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -142,7 +142,7 @@
     "lon": -6.215,
     "country": "英國",
     "region": "歐洲",
-    "quote": "天空島非常非常的美",
+    "quote": "那天空島非常非常的美 它很像挪威的峽灣但它也不是峽灣因為它就是一個 就是它的山很高聳可是又很尖細",
     "context": "蘇格蘭高地壯闊風景，橋曾被風吹斷",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flag_of_the_Isle_of_Skye.svg/330px-Flag_of_the_Isle_of_Skye.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -153,7 +153,7 @@
     "lon": -2.36,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他們之後就在英格蘭跟蘇格蘭的邊界呢蓋了座牆",
+    "quote": "可能羅馬士兵就有嚇到他們之後就在英格蘭跟蘇格蘭的邊界蓋了一座牆",
     "context": "羅馬人為擋蘇格蘭部落所建",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Hadrians_Wall_map.svg/330px-Hadrians_Wall_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -164,7 +164,28 @@
     "lon": -3.1857,
     "country": "英國",
     "region": "歐洲",
-    "quote": "愛丁堡也有一個福爾摩斯像",
+    "quote": "倫敦有一個福爾摩斯的像 愛丁堡也有一個",
     "context": "虛構人物的銅像，與愛丁堡文學淵源"
+  },
+  {
+    "name": "愛丁堡大學解剖博物館",
+    "name_en": "Anatomical Museum, University of Edinburgh",
+    "lat": 55.9451,
+    "lon": -3.1906,
+    "country": "英國",
+    "region": "歐洲",
+    "context": "保存殺人魔Burke骨骸，偶爾免費開放",
+    "quote": "但是其中一個人的整副骨骸都還在 然後可以在愛丁堡大學的解剖博物館"
+  },
+  {
+    "name": "愛丁堡",
+    "name_en": "Edinburgh",
+    "lat": 55.9533,
+    "lon": -3.1883,
+    "country": "英國",
+    "region": "歐洲",
+    "context": "小而集中的文學古城，被比喻為英國台南",
+    "quote": "愛丁堡其實就是小小的 跟台南很像就是都小小的 然後很多古城然後東西都很集中",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Skyline_of_Edinburgh.jpg/330px-Skyline_of_Edinburgh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

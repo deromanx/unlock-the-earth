@@ -1,13 +1,13 @@
 [
   {
-    "name": "珀斯",
+    "name": "伯斯",
     "name_en": "Perth",
     "lat": -31.95,
     "lon": 115.86,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "西澳的波斯那邊那邊人比較多一點",
-    "context": "西澳最大城市，講者假日採買購物與跨年特賣常去之地",
+    "quote": "兩個人開車去伯斯說要去體驗一下 boxing day 直到我們到的時候 那個整個商場大排長龍",
+    "context": "西澳人口較多處，講者開車去體驗Boxing Day特價",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Perth_CBD_skyline_from_State_War_Memorial_Lookout%2C_2023%2C_04_b.jpg/330px-Perth_CBD_skyline_from_State_War_Memorial_Lookout%2C_2023%2C_04_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,18 +17,18 @@
     "lon": 133.881,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "少數內陸的城市像是愛麗絲圈 它那個大部分都是為了那個觀光存在的就是那塊大岩石",
-    "context": "內陸觀光小城，為前往烏魯魯而存在"
+    "quote": "然後少數內陸的城市像是愛麗絲泉 它那個大部分都是為了那個觀光存在的就是那塊大岩石",
+    "context": "少數內陸城市，主要為觀光那塊大岩石而存在"
   },
   {
-    "name": "愛迪卡拉山區",
+    "name": "埃迪卡拉山",
     "name_en": "Ediacara Hills",
-    "lat": -31.32,
-    "lon": 138.13,
+    "lat": -30.82,
+    "lon": 138.14,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "在那個愛迪卡拉山區他發現了一堆長得很奇怪的化石",
-    "context": "發現古老化石，「埃迪卡拉紀」命名由來"
+    "quote": "因為他當初在南澳的時候 在那個埃迪卡拉山區他發現了一堆長得很奇怪的化石",
+    "context": "南澳山區，發現奇特古化石，為埃迪卡拉紀命名由來"
   },
   {
     "name": "坎培拉",
@@ -37,19 +37,19 @@
     "lon": 149.129,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "其實澳洲的首都坎培拉",
-    "context": "為平息雪梨與墨爾本之爭而興建的首都",
+    "quote": "然後就吵了很久之後他們覺得好 不要吵了我們就在兩個首都的中間直接蓋一個首都 所以後來就是變成那個坎培拉",
+    "context": "為平息雪梨與墨爾本之爭，在兩城中間興建的首都",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Canberra_panorama_from_Mount_Ainslie.jpg/330px-Canberra_panorama_from_Mount_Ainslie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "奧巴尼",
+    "name": "奧爾巴尼",
     "name_en": "Albany",
     "lat": -35.024,
     "lon": 117.881,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "它只分布在奧巴尼到奧古斯塔這個區塊",
-    "context": "講者為看捕蟲植物選擇西澳的原因之一"
+    "quote": "然後其中有一個長得很特別的東西叫做土瓶草 然後這個土瓶草它只分布在奧爾巴尼到奧古斯塔這個區塊",
+    "context": "土瓶草分布區端點，講者為看此草而選擇西澳"
   },
   {
     "name": "奧古斯塔",
@@ -58,17 +58,17 @@
     "lon": 115.159,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "它只分布在奧巴尼到奧古斯塔這個區塊",
-    "context": "西澳西南端小鎮，捕蟲植物分佈區端點"
+    "quote": "然後這個土瓶草它只分布在奧爾巴尼到奧古斯塔這個區塊 它就在西澳南邊的一個城市附近的地方",
+    "context": "西澳南部，土瓶草分布區的另一端點"
   },
   {
-    "name": "哈維鎮",
+    "name": "哈維",
     "name_en": "Harvey",
     "lat": -33.081,
     "lon": 115.896,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "我那時候在的小鎮叫 Harvey 它有一個 Harvey Show",
-    "context": "講者居住兩年半的小鎮，有年度農業展"
+    "quote": "就是一年一度這樣子 然後像我那時候我在的小鎮叫 Harvey 它有一個 Harvey Show",
+    "context": "講者居住兩年半的小鎮，年度Harvey Show有農業展與在地公司擺攤"
   }
 ]

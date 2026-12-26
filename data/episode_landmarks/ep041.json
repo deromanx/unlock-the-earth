@@ -6,8 +6,8 @@
     "lon": -71.967,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "庫斯科王國 現在目前還是在秘魯裡面",
-    "context": "印加帝國首都，傳說建國之地，有城牆與神殿"
+    "quote": "像是你在去庫斯科的話你可以見到他們的城牆很多是用很多大石頭這樣子把它接起來的",
+    "context": "印加帝國舊首都，傳說建國之地，有城牆與神殿"
   },
   {
     "name": "馬丘比丘",
@@ -16,7 +16,7 @@
     "lon": -72.545,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "最後跑到山上 馬丘比丘這個地方",
+    "quote": "所以馬丘比丘是那時候他跑去的時候建出來的 不是不是它原本是印加貴族的休養場就是度假的地方",
     "context": "印加貴族度假地，末代君主逃亡避難處"
   },
   {
@@ -26,7 +26,7 @@
     "lon": -69.368,
     "country": "秘魯／玻利維亞",
     "region": "美洲",
-    "quote": "他的開國君主是從Titikaka Lake",
+    "quote": "他的開國君主是從 Titicaca Lake 一個很高的高山湖泊 在玻利維亞跟秘魯之間",
     "context": "印加傳說的發源地，高山湖泊"
   },
   {
@@ -36,18 +36,18 @@
     "lon": -69.147,
     "country": "玻利維亞",
     "region": "美洲",
-    "quote": "太陽島就是說 當初就是太陽神他出來的地方",
-    "context": "印加傳說太陽神誕生處，作者健行一日",
+    "quote": "那太陽島就是說當初就是太陽神祂出來的地方 太陽神從那邊浮出來就是",
+    "context": "傳說太陽神出來的地方，有傳統聚落，來賓健行一日",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Isladelsol.jpg/330px-Isladelsol.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "月亮島",
     "name_en": "Isla de la Luna",
-    "lat": -16.003,
-    "lon": -69.19,
+    "lat": -16.051,
+    "lon": -69.065,
     "country": "玻利維亞",
     "region": "美洲",
-    "quote": "一個叫做月亮島 另一個是太陽島",
+    "quote": "還算蠻有名的一個叫做月亮島另一個是太陽島",
     "context": "與太陽島並列的湖中島"
   },
   {
@@ -57,8 +57,8 @@
     "lon": -67.489,
     "country": "玻利維亞",
     "region": "美洲",
-    "quote": "就是著名的天空之景",
-    "context": "世界最大鹽湖，日落追水團與三日遊"
+    "quote": "但其實鹽湖大部分的地方都是乾的 就是鹽巴白白的一塊一塊一塊一塊的 那你可以走在上面",
+    "context": "約1300多個日月潭大，參加日落找水團與三日遊"
   },
   {
     "name": "十二角石",
@@ -67,7 +67,7 @@
     "lon": -71.9751,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "那些石頭其中有一顆 你可以看到數出來它有十二個角",
+    "quote": "它只是你在這個石頭上可以找到十二個角 它就是為了跟旁邊的石頭契合在一起",
     "context": "庫斯科舊城牆上的著名磨石工藝",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Cusco%2C_Peru.png/330px-Cusco%2C_Peru.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -78,8 +78,8 @@
     "lon": -71.9753,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "把庫斯科的太陽神殿 雖然現在還在但是以前是鋪滿黃金",
-    "context": "原鋪滿黃金，被西班牙人掠奪"
+    "quote": "確實他們那時候把庫斯科的太陽神殿雖然現在還在但是以前是鋪滿黃金整個神殿都閃閃發光的",
+    "context": "原鋪滿黃金，黃金被挖去當國王贖金"
   },
   {
     "name": "普諾",
@@ -88,7 +88,7 @@
     "lon": -70.028,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "坐巴士到 滴滴克拉類秘魯側的 普諾",
+    "quote": "有啊我後來就是坐巴士到的的喀喀湖秘魯側的 Puno 對叫 Puno",
     "context": "的的喀喀湖秘魯側城鎮，過夜處"
   },
   {
@@ -98,7 +98,7 @@
     "lon": -69.087,
     "country": "玻利維亞",
     "region": "美洲",
-    "quote": "我就跑到保利比亞那一側的 Coppa Cabana",
+    "quote": "到那邊待了一晚然後後來我就跑到 Bolivia 那一側的 Copacabana",
     "context": "玻利維亞側湖畔城鎮，過海關後抵達"
   },
   {
@@ -108,7 +108,27 @@
     "lon": -72.526,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "才能到山下的熱水鎮",
+    "quote": "不過你坐小巴六七個小時後你還要走大概一個多小時 才能到山下的熱水鎮",
     "context": "馬丘比丘山下小鎮，省錢路線終點"
+  },
+  {
+    "name": "愛德華多·阿瓦羅亞國家保護區",
+    "name_en": "Reserva Nacional de Fauna Andina Eduardo Avaroa",
+    "lat": -22.4,
+    "lon": -67.7,
+    "country": "玻利維亞",
+    "region": "美洲",
+    "context": "三日團行經的智玻邊界國家公園，有火山、彩色湖泊、火烈鳥",
+    "quote": "它還有去智利跟 Bolivia 中間的一個邊界的國家公園 很多一些什麼火山一些高山湖泊"
+  },
+  {
+    "name": "庫斯科主教座堂",
+    "name_en": "Catedral del Cusco",
+    "lat": -13.5164,
+    "lon": -71.9785,
+    "country": "秘魯",
+    "region": "美洲",
+    "context": "教堂內的最後的晚餐畫，餐盤上是烤天竺鼠",
+    "quote": "上面放一隻烤天竺鼠 它把那個最後晚餐的畫裡面去改成天竺鼠還有一些什麼當地食物這樣"
   }
 ]

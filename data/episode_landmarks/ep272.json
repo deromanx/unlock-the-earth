@@ -1,13 +1,13 @@
 [
   {
     "name": "真心市集",
-    "name_en": "Ginjai Market",
-    "lat": 18.8,
-    "lon": 98.969,
+    "name_en": "Jing Jai Market",
+    "lat": 18.8058,
+    "lon": 98.9937,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "清麥有一個市集叫做真心市集",
-    "context": "週末早上開市的觀光導向市集，含小農與小吃"
+    "quote": "是每個禮拜六跟禮拜天會在清邁所舉辦的一個市集 那個市集其實還蠻觀光導向的 但是因為那個市集非常的豐富",
+    "context": "週六日早上七點開到下午兩點的觀光市集，有小農區與小吃"
   },
   {
     "name": "清邁古城",
@@ -16,7 +16,7 @@
     "lon": 98.9853,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "我很喜歡在他清麥的古城裡面晃來晃去",
+    "quote": "它一樣有光鮮亮麗的地方 但是老城裡面的那一個淳樸的感覺我非常愛",
     "context": "作者偏好的住宿與散步區域，氛圍淳樸"
   },
   {
@@ -26,18 +26,18 @@
     "lon": 98.9877,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "清麥的老城的北邊有一間爵士bar",
-    "context": "每晚現場演出的知名爵士吧，遊客慕名而來"
+    "quote": "清邁的老城的北邊有一間爵士 bar 它是會每天晚上都會有現場表演的一個很有名的 bar",
+    "context": "每晚現場演出的知名爵士吧，老闆是薩克斯風手"
   },
   {
     "name": "北門夜市",
-    "name_en": "Chang Phuak Night Market",
+    "name_en": "Chang Phuak Gate Night Market",
     "lat": 18.7965,
     "lon": 98.9875,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "那間爵士bar的附近就有一個北門的夜市",
-    "context": "爵士吧附近的每晚夜市，適合宵夜"
+    "quote": "然後聽完音樂之後是不是還要再來一點點宵夜 這個時候那間爵士 bar 的附近就有一個北門的夜市",
+    "context": "爵士吧附近的夜市，聽完音樂後吃宵夜"
   },
   {
     "name": "清邁大學夜市",
@@ -46,27 +46,38 @@
     "lon": 98.951,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "清邁大學對面有一個夜市",
-    "context": "鐵棚下熱炒一條街，適合多人聚餐"
+    "quote": "然後它那個夜市是有一點像是一個很巨大的那個 鐵棚下面然後大概有 7 5 6 7 8 家那個熱炒店全部連在一起",
+    "context": "清大對面鐵棚下的熱炒一條街，適合多人聚餐"
   },
   {
-    "name": "Bar Sim",
-    "name_en": "Bar Sim",
+    "name": "Bar Thim",
+    "name_en": "Bar Thim",
     "lat": 18.796,
     "lon": 98.968,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "全泰國第10名 然後全清賣第一名的一間bar",
-    "context": "獲評泰國第十名的雞尾酒吧，餐點出色"
+    "quote": "然後重點是那間 bar 除了酒非常好喝以外 它的食物厲害到一個不行",
+    "context": "全泰國第十、全清邁第一的雞尾酒吧，食物出色"
   },
   {
-    "name": "山中竹林麵包市集",
-    "name_en": "Bamboo Forest Bread Market",
+    "name": "竹林麵包市集",
+    "name_en": "",
     "lat": 18.76,
     "lon": 98.93,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "搬到山上半山要的一個竹林裡面",
-    "context": "週六排隊買麵包的竹林市集，附贈咖啡"
+    "quote": "那你買完之後還可以跟他領一杯免費的咖啡 你就可以在那個樹林裡面喝著咖啡然後吃著剛剛買的麵包",
+    "context": "名店麵包週六移至半山腰竹林，叫號購買附贈咖啡"
+  },
+  {
+    "name": "清邁",
+    "name_en": "Chiang Mai",
+    "lat": 18.7961,
+    "lon": 98.9793,
+    "country": "泰國",
+    "region": "亞洲",
+    "context": "本集主題城市，節奏緩慢，咖啡店超過兩千家",
+    "quote": "所以在官方的扶植跟民間很有意識地去發展的狀況之下整個城市 據說已經有 2000 多家咖啡店",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg/330px-0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

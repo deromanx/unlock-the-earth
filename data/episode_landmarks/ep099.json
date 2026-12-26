@@ -6,8 +6,8 @@
     "lon": 83.011,
     "country": "印度",
     "region": "亞洲",
-    "quote": "可是真的到恆河那一段的時候",
-    "context": "2012年首次印度行，恆河之行帶來強烈衝擊"
+    "quote": "可是真的到恆河那一段的時候我覺得 那個給我很深的打擊",
+    "context": "2012年隨教會赴尼泊爾與印度，恆河一段帶來強烈衝擊"
   },
   {
     "name": "索尼帕特",
@@ -16,37 +16,58 @@
     "lon": 77.019,
     "country": "印度",
     "region": "亞洲",
-    "quote": "因為我住在Sony Park 是在Hariana的一個小城裡面",
+    "quote": "可是因為我住在 Sonipat 是在 Haryana 的一個小城裡面 小鎮它是根本就不算城小鎮裡面",
     "context": "講者任教與居住的哈里亞納邦小鎮校園"
   },
   {
-    "name": "英迪拉·甘地國際機場",
+    "name": "新德里英迪拉·甘地國際機場",
     "name_en": "Indira Gandhi International Airport",
     "lat": 28.556,
     "lon": 77.1,
     "country": "印度",
     "region": "亞洲",
-    "quote": "他們的機場是沒有辦法讓外人進去的",
+    "quote": "然後我只要一出了機場當然沒有冷氣了 就是旁邊全部都是接人的司機的傭人搬行李的那些全部都是",
     "context": "初抵德里的文化衝擊，出口擠滿接機人潮"
   },
   {
-    "name": "外國人區域登記辦公室（FRRO）",
-    "name_en": "Foreign Regional Registration Office, Delhi",
-    "lat": 28.56,
-    "lon": 77.185,
+    "name": "索尼帕特外國人登記辦公室（FRO）",
+    "name_en": "Foreigners Registration Office, Sonipat",
+    "lat": 28.995,
+    "lon": 77.019,
     "country": "印度",
     "region": "亞洲",
-    "quote": "他們叫做什麼? FRRO",
-    "context": "每年辦理居留證的政府大樓，景象超現實"
+    "quote": "然後呢就是電梯是空的 所以就是如果你下去看然後就可以看到地下水了 電梯是一個洞",
+    "context": "每年辦居留證的行政大樓，沒有玻璃窗，電梯是空洞"
   },
   {
     "name": "國道一號（Grand Trunk Road／NH44）",
     "name_en": "National Highway 1 (Delhi–Sonipat)",
-    "lat": 28.835,
-    "lon": 77.095,
+    "lat": 28.855,
+    "lon": 77.12,
     "country": "印度",
     "region": "亞洲",
-    "quote": "我們回來從德里到Sony Park是要搭國道1號",
-    "context": "路邊有烤玉米、椰子水攤，也被賈特人暴動封鎖"
+    "quote": "就他們高速公路旁邊曾經還有大象跟那個駱駝在旁邊走的 所以就是比較沒有辦法符合我們想像的高速公路",
+    "context": "德里往返索尼帕特的公路，有路邊攤，曾遭賈特人封鎖"
+  },
+  {
+    "name": "諾伊達",
+    "name_en": "Noida",
+    "lat": 28.57,
+    "lon": 77.32,
+    "country": "印度",
+    "region": "亞洲",
+    "context": "搭車去展場途中，司機停在產業道路，一場驚魂",
+    "quote": "那其實那個區域叫 noida 所以如果你在德里附近你會聽過這個區域 它還在建置中"
+  },
+  {
+    "name": "德里",
+    "name_en": "Delhi",
+    "lat": 28.644,
+    "lon": 77.216,
+    "country": "印度",
+    "region": "亞洲",
+    "context": "每週進城採買，冬季空污嚴重，PM2.5可達900",
+    "quote": "冬天德里市區它是比較沒有風的 所以它的這些污染是吹不太出去的 它整個凝聚在城市裡面這樣",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jama_Masjid_2011.jpg/330px-Jama_Masjid_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

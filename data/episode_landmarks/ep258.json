@@ -6,7 +6,7 @@
     "lon": 14.291,
     "country": "利比亞",
     "region": "非洲",
-    "quote": "我講到兩個世界隱藏 第一個叫做 La Peace Magana",
+    "quote": "然後你什麼道路你都看的蠻清楚 然後你可以看到當年就是有建一條路就是一路從亞歷山卓那邊可以騎馬車過來",
     "context": "保存完整的羅馬遺跡，有澡堂、道路與競技場",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Leptis_Magna_%2829%29_%288288918733%29.jpg/330px-Leptis_Magna_%2829%29_%288288918733%29.jpg"
   },
@@ -17,38 +17,38 @@
     "lon": 12.484,
     "country": "利比亞",
     "region": "非洲",
-    "quote": "Sablana的話 它是比較偏向 也是一樣是遺跡",
+    "quote": "然後它是一個更完整的算是一個圓形劇場 圓形劇場很像是羅馬競技場縮小版一點點",
     "context": "擁有保存完整的圓形劇場，內戰中未遭破壞"
   },
   {
-    "name": "的黎波里新博物館",
-    "name_en": "New Museum of Tripoli",
+    "name": "利比亞國家博物館",
+    "name_en": "Libya National Museum (Assaraya Alhamra), Tripoli",
     "lat": 32.899,
     "lon": 13.176,
     "country": "利比亞",
     "region": "非洲",
-    "quote": "剛好它有個最新的博物館 剛好11月才開幕",
-    "context": "高科技互動展示利比亞歷史，卡扎菲時期一筆帶過"
+    "quote": "它裡面就是蠻高科技的喔蠻酷的喔 就是它會講解整個利比亞的歷史給你看",
+    "context": "新開幕，高科技互動展示利比亞歷史，格達費時期一筆帶過"
   },
   {
-    "name": "的黎波里老城區麥迪娜",
-    "name_en": "Tripoli Medina",
+    "name": "的黎波里舊城麥地那",
+    "name_en": "Medina of Tripoli",
     "lat": 32.898,
     "lon": 13.183,
     "country": "利比亞",
     "region": "非洲",
-    "quote": "在第一波的老城區 這樣子就對了 麥迪娜",
-    "context": "老市集，遇到經商的中國人"
+    "quote": "所以他們也叫麥地那 就在那邊有遇到去畫廊看的時候遇到一個中國人他們",
+    "context": "老市集，在畫廊遇到經商的中國人"
   },
   {
-    "name": "米蒂加機場",
+    "name": "米提加國際機場",
     "name_en": "Mitiga International Airport",
     "lat": 32.894,
     "lon": 13.276,
     "country": "利比亞",
     "region": "非洲",
-    "quote": "所以他是飛到隔壁的小機場 叫米迪格機場",
-    "context": "主機場被炸毀後的軍民兩用替代機場"
+    "quote": "就是在那時候北約在轟炸的時候已經被炸爛了 所以它就是飛到隔壁的小機場叫米提加機場",
+    "context": "主機場被北約轟炸毀損後的軍民兩用替代機場"
   },
   {
     "name": "的黎波里麗笙酒店",
@@ -57,18 +57,18 @@
     "lon": 13.181,
     "country": "利比亞",
     "region": "非洲",
-    "quote": "五星級飯店 Reddison 他說那個中央銀行壞掉",
-    "context": "無法刷卡，作者在此遭遇電梯故障"
+    "quote": "我在飯店有一天早上電梯突然壞掉了 我被困在電梯裡面",
+    "context": "全國無法刷卡須付現，強尼曾受困電梯"
   },
   {
-    "name": "班加西電臺",
+    "name": "班加西廣播電台",
     "name_en": "Benghazi Radio Station",
     "lat": 32.116,
     "lon": 20.07,
     "country": "利比亞",
     "region": "非洲",
-    "quote": "他一個人進去就佔領電臺了",
-    "context": "卡扎菲1969年政變宣佈革命成功之處"
+    "quote": "所以他其實所謂佔領電台其實是走進去坐下來 對走進去坐下來然後正式宣布說我們革命成功了這樣子",
+    "context": "格達費1969年政變時獨自走進並宣布革命成功之處"
   },
   {
     "name": "雅典衛城",
@@ -77,8 +77,18 @@
     "lon": 23.726,
     "country": "希臘",
     "region": "歐洲",
-    "quote": "衛城 有點失望",
-    "context": "以其遺跡殘破對比利比亞遺跡的完整",
+    "quote": "衛城我覺得還不錯耶 衛城算是相對完整的 但是也是剩一點點而已",
+    "context": "相對完整但所剩不多，對比利比亞遺跡的完整",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/330px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "name": "的黎波里",
+    "name_en": "Tripoli",
+    "lat": 32.887,
+    "lon": 13.191,
+    "country": "利比亞",
+    "region": "非洲",
+    "context": "利比亞首都，本集主要停留地，治安不錯、民風保守",
+    "quote": "我覺得你說那邊的旅遊景點那那邊其實最重要在的黎波里啊 它就是你可以去它的一些老市集啊"
   }
 ]

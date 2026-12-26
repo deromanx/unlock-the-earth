@@ -6,8 +6,8 @@
     "lon": 22.8,
     "country": "南非",
     "region": "非洲",
-    "quote": "花園大道是蠻多歐洲人移民的地方",
-    "context": "講者定居地，山海兼具的南非海岸路線與移民聚落"
+    "quote": "那我覺得它之所以叫花園大道是因為它的地理條件 一面山 然後另外一方面是面海",
+    "context": "講者定居地，一面山一面海的海岸路線，歐洲移民多"
   },
   {
     "name": "開普敦",
@@ -16,8 +16,8 @@
     "lon": 18.424,
     "country": "南非",
     "region": "非洲",
-    "quote": "除了開普敦之外，剩下Downtown都不要去",
-    "context": "南非西南部城市，自駕環線的起終點",
+    "quote": "與其飛到伊莉莎白港開過去開普敦 直接飛到開普敦 然後繞一個 o 字型",
+    "context": "南非西南部城市，O字型自駕環線的起終點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Camps_bay_%2853460319478%29_%28cropped%29.jpg/330px-Camps_bay_%2853460319478%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -27,8 +27,8 @@
     "lon": 20.007,
     "country": "南非",
     "region": "非洲",
-    "quote": "過了那個非洲最南端的那個點",
-    "context": "非洲大陸最南端，花園大道方位參照"
+    "quote": "花園大道就是你從開普敦沿著海邊走 然後過了那個非洲最南端的那個點厄加勒斯角",
+    "context": "非洲大陸最南端，從開普敦往花園大道途經"
   },
   {
     "name": "約翰尼斯堡市中心",
@@ -37,8 +37,8 @@
     "lon": 28.044,
     "country": "南非",
     "region": "非洲",
-    "quote": "約翰尼斯堡CBD我從來沒去過",
-    "context": "治安差的市中心，連南非人都避開"
+    "quote": "所以約翰尼斯堡 CBD 我從來沒去過 如果我要去的話會被所有人阻止",
+    "context": "治安差的市中心，連在地人都會阻止前往"
   },
   {
     "name": "伊莉莎白港市中心",
@@ -47,8 +47,8 @@
     "lon": 25.619,
     "country": "南非",
     "region": "非洲",
-    "quote": "他在伊利莎白港的Downtown被搶",
-    "context": "臺灣旅客遭搶的地點，也是自駕路線起點"
+    "quote": "今年年初才有一組台灣人 他臨時跟我聯絡說他在伊莉莎白港的 downtown 被搶",
+    "context": "台灣旅客遭搶處，連南非人都不會去"
   },
   {
     "name": "克魯格國家公園",
@@ -57,8 +57,8 @@
     "lon": 31.554,
     "country": "南非",
     "region": "非洲",
-    "quote": "克魯哥國家公園一定要去",
-    "context": "南非經典賞動物景點，住宿等級差異大"
+    "quote": "因為克魯格國家公園它的住宿等級差異非常大",
+    "context": "南非經典賞動物景點，住宿從營地到高級飯店差異大"
   },
   {
     "name": "德班",
@@ -67,8 +67,8 @@
     "lon": 31.022,
     "country": "南非",
     "region": "非洲",
-    "quote": "有個地方叫德本，德本有很多的印度人",
-    "context": "印度裔與祖魯人聚居地",
+    "quote": "例如說有個地方叫德班 德班有很多的印度人",
+    "context": "印度裔與祖魯人聚居的城市",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Durban_from_the_Balcony_%28Dennis_Sylvester_Hurd%29_1.jpg/330px-Durban_from_the_Balcony_%28Dennis_Sylvester_Hurd%29_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -78,8 +78,8 @@
     "lon": 18.415,
     "country": "南非",
     "region": "非洲",
-    "quote": "甚至開普敦有一個區域，就是有很多",
-    "context": "馬來奴隸後裔聚居區，伊斯蘭與飲食文化"
+    "quote": "甚至開普敦有一個區域 就是有很多我們會講 Cape Malay 它就是這群人馬來人",
+    "context": "開普馬來人聚居區，帶來伊斯蘭教與飲食文化"
   },
   {
     "name": "好望角",
@@ -88,8 +88,8 @@
     "lon": 18.474,
     "country": "南非",
     "region": "非洲",
-    "quote": "你就可以多花點時間去好望角好好的看",
-    "context": "開普半島一日遊重點",
+    "quote": "反而走開普半島那一塊你就可以多花點時間去好望角好好地看",
+    "context": "開普半島一日遊重點，建議多花時間細看",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/CapeHopePeninsulaMap.png/330px-CapeHopePeninsulaMap.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -99,8 +99,8 @@
     "lon": 18.451,
     "country": "南非",
     "region": "非洲",
-    "quote": "一個是Simon's Town旁邊的Borders Beach",
-    "context": "熱門企鵝觀賞點，有圍欄"
+    "quote": "一個是 Simons Town 旁邊的 Boulders Beach 那個是大部分人家在做開埠半島一日遊",
+    "context": "開普半島一日遊途中的熱門企鵝觀賞點"
   },
   {
     "name": "斯托尼角",
@@ -109,17 +109,17 @@
     "lon": 18.887,
     "country": "南非",
     "region": "非洲",
-    "quote": "另外一個地方叫Stoning Point",
-    "context": "遊客少、野生自由的企鵝棲地"
+    "quote": "然後甚至你要發動引擎離開之前它就有一個小告示牌說 你要檢查你車底下有沒有企鵝",
+    "context": "遊客少、企鵝自由活動的野生棲地"
   },
   {
     "name": "鯨魚之路",
-    "name_en": "Whale Route",
+    "name_en": "Whale Coast Route",
     "lat": -34.42,
     "lon": 19.23,
     "country": "南非",
     "region": "非洲",
-    "quote": "海岸線這條路有名的是",
+    "quote": "鯨魚之路顧名思義是看得到鯨魚在海裡 所以常常在陸地上你用肉眼就可以看到海岸上面的鯨魚",
     "context": "可從岸上肉眼看到鯨魚的海岸公路"
   }
 ]

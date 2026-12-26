@@ -1,13 +1,13 @@
 [
   {
-    "name": "班糾島",
+    "name": "斑鳩島",
     "name_en": "Ilhéu das Rolas",
     "lat": -0.0042,
     "lon": 6.5333,
     "country": "聖多美普林西比",
     "region": "非洲",
-    "quote": "聖多美的下面還有一個班糾島 它是小島 大概跟小琉球一樣",
-    "context": "赤道經過的離島，度假、游泳潛水勝地"
+    "quote": "然後它剛好赤道經過那個斑鳩島這樣子 赤道島嶼 所以它是一個什麼游泳潛水的地方",
+    "context": "聖多美南方離島，赤道經過，游泳潛水的旅遊勝地"
   },
   {
     "name": "聖多美市",
@@ -16,37 +16,58 @@
     "lon": 6.7273,
     "country": "聖多美普林西比",
     "region": "非洲",
-    "quote": "聖多美市就有這樣的區域",
-    "context": "擁有葡式歷史中心區，但維護不如維德角"
+    "quote": "那個歷史中心區其實基本上跟聖多美一模一樣 聖多美也有這樣的區域 有有有聖多美就有這樣的區域這樣子",
+    "context": "也有葡式歷史中心區，但維護不如維德角"
   },
   {
-    "name": "火之島（福古島）",
-    "name_en": "Fogo Island",
+    "name": "福戈島（火之島）",
+    "name_en": "Fogo",
     "lat": 14.95,
     "lon": -24.3833,
     "country": "維德角",
     "region": "非洲",
-    "quote": "有個叫火之島的 這個地方 它是一個火山島",
-    "context": "維德角唯一土壤肥沃的火山島"
+    "quote": "然後它的西側是非常的 有土壤肥沃的地方 它是島裡面唯一一個有土壤的地方",
+    "context": "維德角火山島，西側土壤肥沃，是群島中唯一有土壤之處"
   },
   {
     "name": "奴隸之門",
-    "name_en": "Gate of Slaves (Cidade Velha)",
+    "name_en": "",
     "lat": 14.9155,
     "lon": -23.6061,
     "country": "維德角",
     "region": "非洲",
-    "quote": "圍德角有個地方 叫做奴隸之門 就是那個門只有奴隸可以過",
-    "context": "殖民時期奴隸專用之門，象徵歷史卑微處境"
+    "quote": "所以維德角有個地方叫做奴隸之門 就是那個門只有奴隸可以過這樣子 就是他們那時候是非常卑微的",
+    "context": "殖民時期只有奴隸可通過的門，象徵當年卑微處境"
   },
   {
     "name": "咖啡山",
     "name_en": "Monte Café",
-    "lat": 0.2833,
-    "lon": 6.6333,
+    "lat": 0.3,
+    "lon": 6.64,
     "country": "聖多美普林西比",
     "region": "非洲",
-    "quote": "我們有時候去那個 Monti Cafe 就是在有個咖啡山",
-    "context": "咖啡種植園，由義大利人承包，可參觀"
+    "quote": "所以我們有時候去那個 Monte Café 就是那有個咖啡山 然後那邊有種植咖啡這樣子",
+    "context": "種植咖啡的山區，由義大利人整座承包，可參觀種植與處理"
+  },
+  {
+    "name": "聖多美峰",
+    "name_en": "Pico de São Tomé",
+    "lat": 0.2694,
+    "lon": 6.5417,
+    "country": "聖多美普林西比",
+    "region": "非洲",
+    "context": "聖多美島最高點，約 2000 公尺，由台地陡升而上",
+    "quote": "它整個聖多美普林西比它只有 1000 平方公里 可是它卻有 2000 公尺的高山"
+  },
+  {
+    "name": "普拉亞",
+    "name_en": "Praia",
+    "lat": 14.933,
+    "lon": -23.513,
+    "country": "維德角",
+    "region": "非洲",
+    "context": "維德角首都，荒漠地景中的葡式紅頂建築城市",
+    "quote": "其實我覺得下來是蠻震撼的就是一片荒漠這樣子 首都就一片荒漠",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Pal%C3%A1cio_da_Cultura%2C_Praia%2C_Cape_Verde.jpg/330px-Pal%C3%A1cio_da_Cultura%2C_Praia%2C_Cape_Verde.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

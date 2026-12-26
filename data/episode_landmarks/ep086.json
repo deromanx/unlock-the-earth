@@ -6,7 +6,7 @@
     "lon": 101.26,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "霹靂州的打巴就對了",
+    "quote": "來自霹靂州的打巴的小植 我覺得我跟其他的吉隆坡首都的小孩不一樣我真的就是鄉下山裡面的小孩",
     "context": "來賓小植的家鄉，位於霹靂州的山間小鎮"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 101.684,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "在馬來西亞的黑風洞每一年都會有那個遊行",
+    "quote": "在馬來西亞的黑風洞每一年都會有那個遊行 就是看到那個針刺進去然後扛神轎之類遊行的那種活動",
     "context": "大寶森節遊行地點，全民同歡的宗教節慶"
   },
   {
@@ -26,17 +26,17 @@
     "lon": 101.151,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "我自己推薦因為我住在霹靂州，所以我很推",
+    "quote": "但在金寶巴剎這裡附近呢他們那個房子還是以前 非常矮的那種矮房 可能要有照片形容就是很矮的瓦房",
     "context": "來賓推薦的傳統市集與美食中心，周邊保留老屋"
   },
   {
-    "name": "神山",
+    "name": "京那巴魯山（神山）",
     "name_en": "Mount Kinabalu",
     "lat": 6.075,
     "lon": 116.558,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "一個是神山啊如果是愛爬山的人",
+    "quote": "就是還是要去走看一下沙巴的神山 它好像是東南亞最高的山吧之類的有點忘了",
     "context": "沙巴著名登山景點，被視為東南亞高峰",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg/330px-Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -47,28 +47,28 @@
     "lon": 118.611,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "先本那是一個海島",
+    "quote": "然後它那邊連著是幾個不同的海島 然後在仙本那我覺得跳島浮潛這種都是蠻好玩的東西",
     "context": "跳島浮潛勝地，也見到無國籍的巴瑤族人生活",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Semporna_Waterfront%2C_Sabah%2C_Malaysia.jpg/330px-Semporna_Waterfront%2C_Sabah%2C_Malaysia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "巴瑤族水上屋",
-    "name_en": "Bajau Laut Stilt Village (Semporna)",
+    "name_en": "",
     "lat": 4.4,
     "lon": 118.7,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "他們一定會帶我們去一個景點叫做無國界他們巴窯族的水上屋",
+    "quote": "他們一定會帶我們去一個景點叫做無國界他們巴瑤族的水上屋 看他們居住的環境",
     "context": "旅遊行程參觀無國籍巴瑤族居所，帶有表演性質"
   },
   {
     "name": "瓜拉十八丁",
     "name_en": "Kuala Sepetang",
-    "lat": 4.834,
-    "lon": 100.604,
+    "lat": 4.836,
+    "lon": 100.63,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "叫刮拉十八丁它其實就在霹靂州裡面的",
+    "quote": "然後還有一些什麼傳統的什麼木炭窯烤 因為那邊附近也有紅樹林沼澤地",
     "context": "太平附近漁村，有紅樹林、木炭窯與海鮮",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Charcoal_factory%2C_Kuala_Sepetang_%286134069135%29.jpg/330px-Charcoal_factory%2C_Kuala_Sepetang_%286134069135%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

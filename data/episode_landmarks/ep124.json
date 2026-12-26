@@ -6,8 +6,8 @@
     "lon": -47.87,
     "country": "巴西",
     "region": "美洲",
-    "quote": "我是去巴西利亞大學交換",
-    "context": "講者交換與日後念碩士的學校所在地",
+    "quote": "然後我是去巴西利亞大學交換 巴西利亞大學就是在他們首都裡面的大學",
+    "context": "講者大四交換、2017年再回來念碩士的學校",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Webysther_20160322_-_Logo_UnB_%28sem_texto%29.svg/330px-Webysther_20160322_-_Logo_UnB_%28sem_texto%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,7 +17,7 @@
     "lon": -47.882,
     "country": "巴西",
     "region": "美洲",
-    "quote": "巴西利亞它是一個被創造出來的城市",
+    "quote": "但是在巴西利亞因為它整個城市其實有點無聊 然後我們大家就是下課之後就回家念書",
     "context": "人工規劃的首都，講者最初落腳處，城市較無聊"
   },
   {
@@ -27,8 +27,8 @@
     "lon": -43.182,
     "country": "巴西",
     "region": "美洲",
-    "quote": "就會看到很多里約人不是都喜歡躺在海灘上嗎",
-    "context": "裡約海灘文化、身材焦慮與泳裝風格"
+    "quote": "現在膚色好像有點白掉了我們去曬一下太陽 就會看到很多里約人不是都喜歡躺在海灘上嗎",
+    "context": "里約海灘文化、曬膚色的身材焦慮與小件泳裝"
   },
   {
     "name": "聖保羅",
@@ -37,18 +37,28 @@
     "lon": -46.633,
     "country": "巴西",
     "region": "美洲",
-    "quote": "聖保羅其實就等於是一個臺北",
-    "context": "巴西最大都會，效率高、亞裔多，與裡約對比",
+    "quote": "聖保羅其實就等於是一個台北 就是你該有的捷運系統你就是搭上去就是了",
+    "context": "巴西第一大城，效率高、亞裔多，像台北，與里約對比",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Marginal_Pinheiros_e_Jockey_Club.jpg/330px-Marginal_Pinheiros_e_Jockey_Club.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "里約貧民窟",
-    "name_en": "Rio de Janeiro Favela",
-    "lat": -22.95,
-    "lon": -43.23,
+    "name": "羅西尼亞貧民窟",
+    "name_en": "Rocinha",
+    "lat": -22.988,
+    "lon": -43.248,
     "country": "巴西",
     "region": "美洲",
-    "quote": "裡約的貧民窟其實也都在城市的裡面",
-    "context": "講者長期當志工，山坡上階層與膚色分佈明顯"
+    "quote": "你看光是在一個貧民窟裡頭你就會看到 就越往下大家就越白 然後越往上大家就越黑",
+    "context": "講者在此托兒所當志工，越往山上越窮、膚色越深"
+  },
+  {
+    "name": "里約熱內盧",
+    "name_en": "Rio de Janeiro",
+    "lat": -22.907,
+    "lon": -43.173,
+    "country": "巴西",
+    "region": "美洲",
+    "context": "講者住過兩三年，海灘風、超chill、效率最差",
+    "quote": "里約就是超 chill chill 到就是聖保羅來可能就會生氣 就會覺得什麼事情都辦不好"
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
-    "name": "馬賽馬拉",
+    "name": "馬賽馬拉國家保護區",
     "name_en": "Maasai Mara National Reserve",
     "lat": -1.489,
     "lon": 35.144,
     "country": "肯亞",
     "region": "非洲",
-    "quote": "在馬賽馬拉應該很多",
-    "context": "野生動物保護區，講者看獅子與角馬大遷徙的經驗",
+    "quote": "馬賽馬拉是那個少數民族很多的那個地方 就是有馬賽人部落 然後那邊也去看動物",
+    "context": "野生動物保護區，講者看獅子與牛羚大遷徙的經驗",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Masai_Mara_at_Sunset.jpg/330px-Masai_Mara_at_Sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,8 +17,8 @@
     "lon": 37.34,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "去坦尚尼亞的Moshi",
-    "context": "吉力馬札羅山登山前休息的城鎮"
+    "quote": "Moshi 這個一個城鎮就是很多人去 Kilimanjaro 山 可以爬最高峰的時候會在這個鎮裡面 開始休息幾天然後去出發",
+    "context": "吉力馬札羅山登山前休息的城鎮，講者住兩天"
   },
   {
     "name": "吉力馬札羅山",
@@ -27,60 +27,60 @@
     "lon": 37.355,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "就是很多人去Kiri Manjaro山",
+    "quote": "便宜的大概也要 1200 美金 因為它一次爬好像是 6 7 天左右",
     "context": "非洲最高峰，因費用太貴而放棄攀登",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/330px-Kilimanjaro_from_Amboseli.jpg"
   },
   {
-    "name": "尚西巴島",
+    "name": "尚吉巴島",
     "name_en": "Zanzibar Island",
     "lat": -6.165,
     "lon": 39.202,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "所以山吉巴島是一個有名的度假小島",
-    "context": "受阿曼統治的度假島，講者在海灘休息一週多"
+    "quote": "其實還蠻漂亮的就是那海都是那種藍綠色的海 那邊待了大概一個多禮拜 就每天都在沙灘旁邊這樣子睡覺",
+    "context": "曾受阿曼統治的度假島，講者在海灘休息一週多"
   },
   {
-    "name": "尚西巴東岸海灘",
-    "name_en": "Zanzibar East Coast Beach",
+    "name": "尚吉巴東岸海灘",
+    "name_en": "",
     "lat": -6.17,
     "lon": 39.425,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "所以我們就先去一個地一個東邊的沙灘",
+    "quote": "沒有啊就認識還不知道然後就蠻聊得來啦所以我們就先去一個東邊的沙灘 待了大概三四天以後",
     "context": "講者在島東邊沙灘待三四天"
   },
   {
-    "name": "尚西巴北岸海灘",
-    "name_en": "Nungwi Beach",
+    "name": "尚吉巴北岸海灘",
+    "name_en": "",
     "lat": -5.725,
     "lon": 39.295,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "然後之後再去北邊的沙灘",
-    "context": "講者之後前往島北邊沙灘停留"
+    "quote": "然後之後再去北邊的沙灘待了大概三四天",
+    "context": "講者之後前往島北邊沙灘停留三四天"
   },
   {
-    "name": "石頭鎮",
+    "name": "石頭城",
     "name_en": "Stone Town",
     "lat": -6.163,
     "lon": 39.19,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "三七八有石頭鎮",
-    "context": "尚西巴主要古城，保有舊時文化",
+    "quote": "反而是尚吉巴島好一點 在裡面還有石頭鎮就是他們主要的鎮還有一些以前的一些文化的東西",
+    "context": "尚吉巴主要城鎮，保有以前的文化",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Zanzibar_sultan_palace.jpg/330px-Zanzibar_sultan_palace.jpg"
   },
   {
-    "name": "三藍港",
+    "name": "三蘭港",
     "name_en": "Dar es Salaam",
     "lat": -6.792,
     "lon": 39.208,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "三藍港算是臺上尼亞的很大的城市吧",
-    "context": "最大城市，治安差、賭場多，講者辦簽證處"
+    "quote": "其實三蘭港還有一件事可以做就是很多人去那邊賭博 去那邊賭博 對那邊很多賭場",
+    "context": "最大城市，治安差、賭場多，講者辦美簽處"
   },
   {
     "name": "坦贊鐵路",
@@ -89,7 +89,49 @@
     "lon": 33.45,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "我拿到美國簽證後我就馬上去買坦上鐵路的火車票",
-    "context": "連接坦尚尼亞與尚比亞的長途鐵路，搭乘經歷"
+    "quote": "就坦尚尼亞跟尚比亞之間的火車 從三蘭港直接開到尚比亞",
+    "context": "連接坦尚尼亞與尚比亞的鐵路，表定三天兩夜實際約四天"
+  },
+  {
+    "name": "奈洛比",
+    "name_en": "Nairobi",
+    "lat": -1.286,
+    "lon": 36.817,
+    "country": "肯亞",
+    "region": "非洲",
+    "context": "非洲第一站，號稱危險城市，講者搭公車進市區",
+    "quote": "而且去之前就有查過資料說奈洛比是世界上最危險的城市之一",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nairobi_skyline_from_Gem_Hotel.jpg/330px-Nairobi_skyline_from_Gem_Hotel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "地獄之門國家公園",
+    "name_en": "Hell's Gate National Park",
+    "lat": -0.917,
+    "lon": 36.317,
+    "country": "肯亞",
+    "region": "非洲",
+    "context": "可騎腳踏車看斑馬等動物的國家公園",
+    "quote": "所以我隔天去國家公園買門票的時候 我有問那個窗口說裡面真的有獅子嗎 那他就他只回答我說 hakuna matata"
+  },
+  {
+    "name": "奈瓦夏",
+    "name_en": "Naivasha",
+    "lat": -0.717,
+    "lon": 36.433,
+    "country": "肯亞",
+    "region": "非洲",
+    "context": "離地獄之門最近的湖邊城鎮，講者住一晚",
+    "quote": "它是離國家公園最近的一個城鎮 就去湖邊那個是一個湖 湖邊住了一個晚上然後去的前一晚上我還在查"
+  },
+  {
+    "name": "塞倫蓋提國家公園",
+    "name_en": "Serengeti National Park",
+    "lat": -2.333,
+    "lon": 34.833,
+    "country": "坦尚尼亞",
+    "region": "非洲",
+    "context": "與馬賽馬拉並列的看動物遷徙地，講者考慮後未去",
+    "quote": "對確實這個季節好像是正好動物要從馬賽馬拉遷徙到Serengeti 他們就是照季節這樣子",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Serengeti-Landscape-2012.JPG/330px-Serengeti-Landscape-2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

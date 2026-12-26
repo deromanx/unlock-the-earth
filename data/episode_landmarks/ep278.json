@@ -1,13 +1,13 @@
 [
   {
-    "name": "提奧蒂華坎",
+    "name": "特奧蒂瓦坎",
     "name_en": "Teotihuacan",
     "lat": 19.692,
     "lon": -98.844,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "他是一個巨大的遺址",
-    "context": "西元200至600年的20萬人大城，影響瑪雅"
+    "quote": "它是在墨西哥城的東北角 它是一個巨大的遺址 大概是西元 200 年到 600 年之間",
+    "context": "西元200至600年的20萬人大城，曾出兵征服提卡爾"
   },
   {
     "name": "太陽金字塔",
@@ -16,7 +16,7 @@
     "lon": -98.844,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "一個是太陽金字塔",
+    "quote": "因為它有兩個三個主要的金字塔一個是太陽金字塔然後月亮金字塔然後最後一個就是它的飛龍在天",
     "context": "提奧蒂華坎主要金字塔之一，可攀登",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2020-02-11_Teotihuacan_la_Avenida_de_los_Muertos_y_la_Pir%C3%A1mide_del_Sol.jpg/330px-2020-02-11_Teotihuacan_la_Avenida_de_los_Muertos_y_la_Pir%C3%A1mide_del_Sol.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -27,7 +27,7 @@
     "lon": -98.844,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "月亮金字塔",
+    "quote": "例如說那個提奧蒂華坎的那個月亮金字塔 他就會說這個是世界上底面積最大的",
     "context": "號稱底面積最大的金字塔"
   },
   {
@@ -37,7 +37,7 @@
     "lon": -98.846,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "飛龍在天與蛇神廟",
+    "quote": "結果掉下去之後就發現裡面有一個超級長的隧道 然後直接通到那個羽蛇神神廟的中軸線",
     "context": "遠離主路線，有羽蛇與雨神浮雕，下有隧道"
   },
   {
@@ -47,7 +47,7 @@
     "lon": -99.34,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "托爾特克的首都叫土拉",
+    "quote": "你去圖拉 你就會看到很多跟奇琴伊察很像的東西",
     "context": "托爾特克首都，傳說與奇琴伊察有關"
   },
   {
@@ -57,7 +57,7 @@
     "lon": -88.568,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "世界新七大集井",
+    "quote": "那其中一個最有名的就是世界新七大奇景 墨西哥人最愛賣的祖產 叫做奇琴伊察",
     "context": "馬雅與托爾特克融合，門票昂貴",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/330px-Chichen_Itza_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -68,7 +68,7 @@
     "lon": -99.131,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "特諾奇地特蘭城就是今天的墨西哥城",
+    "quote": "然後最後他邀請他們參觀他們的首都 特諾奇提特蘭城 就是今天的墨西哥城",
     "context": "阿茲特克首都，西班牙人造訪之地"
   },
   {
@@ -78,7 +78,7 @@
     "lon": -99.131,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "阿茲特克大神廟",
+    "quote": "目前的話在墨西哥城的歷史中心區其實挖出來就是阿茲特克大神廟 跟阿茲特克的宮殿的其中一部分",
     "context": "墨西哥城歷史中心出土的阿茲特克神廟"
   },
   {
@@ -88,17 +88,17 @@
     "lon": -99.134,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "就叫三種文化廣場",
+    "quote": "所以墨西哥城裡面就乾脆有一個廣場 就叫三種文化廣場",
     "context": "阿茲特克、殖民與現代並存"
   },
   {
-    "name": "國立人類學博物館",
+    "name": "墨西哥國立人類學博物館",
     "name_en": "National Museum of Anthropology",
     "lat": 19.426,
     "lon": -99.186,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "第一個當然人類學博物館",
+    "quote": "那我們這次其實在人類學博物館也會看到 就真的是很大的一個大頭",
     "context": "可看奧梅克巨石頭像，行程關在裡面一天"
   },
   {
@@ -108,8 +108,8 @@
     "lon": -99.117,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "瓜達路配聖母的聖殿",
-    "context": "聖母信仰中心，12月12日朝聖"
+    "quote": "然後這個聖母信仰開始被介紹出來 那當時候在墨西哥城的郊外有一座聖山是大地之母的聖山",
+    "context": "聖母信仰中心，12月12日為聖母生日"
   },
   {
     "name": "喬盧拉大金字塔",
@@ -118,18 +118,18 @@
     "lon": -98.302,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "醜魯拉的那個金字塔",
+    "quote": "然後 Cholula 的那個金字塔還沒有挖出來 但我們相信它是世界上最大的金字塔",
     "context": "尚未挖出的世界最大金字塔，山頂有修道院"
   },
   {
     "name": "白狗王國遺址",
-    "name_en": "Sak Tz'i' (White Dog Kingdom) site",
+    "name_en": "Lacanjá Tzeltal",
     "lat": 16.7,
     "lon": -90.9,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "歡迎來參觀我農場裡面的白狗王國",
-    "context": "恰帕斯農場中新發現的馬雅遺址"
+    "quote": "後來那個農場主人他就把它他做了一張很大的海報我們還有拍照 就是歡迎來參觀我農場裡面的 白狗王國這樣子",
+    "context": "恰帕斯州農場中發現的馬雅白狗王國遺址"
   },
   {
     "name": "卡卡斯特拉",
@@ -138,17 +138,17 @@
     "lon": -98.34,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "卡卡什塔拉",
+    "quote": "然後裡面有豐富的壁畫彩色的 然後這些壁畫呢 竟然是 1000 公里外馬雅的風格",
     "context": "冷門遺址，有馬雅風格壁畫宮殿"
   },
   {
-    "name": "蒙特阿爾班",
+    "name": "阿爾班山",
     "name_en": "Monte Albán",
     "lat": 17.044,
     "lon": -96.768,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "Monte Alban",
+    "quote": "Monte Albán 它也是世界文化遺產之一 然後有非常大型的神廟",
     "context": "薩波特克遺址，山頂平臺大型神廟"
   },
   {
@@ -158,7 +158,7 @@
     "lon": -96.725,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "瓦哈卡就是他們原著名語發音的一個地名",
+    "quote": "沒關係它很厲害就是它的美食 就是為什麼它是墨西哥的台南就是這樣 墨西哥美食之都",
     "context": "墨西哥美食之都，黑摩爾醬與木雕",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Oaxaqa_%2841%29.jpg/330px-Oaxaqa_%2841%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -169,38 +169,38 @@
     "lon": -101.257,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "瓜納華多其實是臺灣觀光客最喜歡去的地方",
-    "context": "因金銀礦興起的殖民時期觀光城",
+    "quote": "因為瓜納華托後來會興起其實是因為西班牙人在那個地方發現了一些金銀礦",
+    "context": "因金銀礦興起，台灣觀光客愛去的觀光地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Flag_of_Guanajuato.svg/330px-Flag_of_Guanajuato.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "帝王蝶保護區",
+    "name": "帝王蝶生物圈保護區",
     "name_en": "Monarch Butterfly Biosphere Reserve",
     "lat": 19.565,
     "lon": -100.285,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "墨西哥中部的一片森林裡面棲息",
+    "quote": "那但是太陽一出來 他們就會漫天飛舞 這是可能幾億隻蝴蝶",
     "context": "帝王蝶自加拿大遷徙越冬之地"
   },
   {
-    "name": "提卡爾",
+    "name": "蒂卡爾",
     "name_en": "Tikal",
     "lat": 17.222,
     "lon": -89.623,
     "country": "瓜地馬拉",
     "region": "美洲",
-    "quote": "地卡爾在瓜地馬拉",
+    "quote": "他們有曾經征服過我們現在所知的 我們知道最常聽過的一個 Maya 遺址叫做提卡爾在瓜地馬拉",
     "context": "被提奧蒂華坎征服的馬雅遺址"
   },
   {
-    "name": "安提瓜",
+    "name": "安地瓜",
     "name_en": "Antigua Guatemala",
     "lat": 14.559,
     "lon": -90.734,
     "country": "瓜地馬拉",
     "region": "美洲",
-    "quote": "安提瓜其實是古都嘛",
+    "quote": "Antigua 在西班牙就是古代的意思 那它的城外其實就有火山",
     "context": "古都，飯店窗外可見火山"
   },
   {
@@ -210,7 +210,7 @@
     "lon": -98.622,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "波波火山",
+    "quote": "從西班牙人來的時候就在冒煙冒到現在 你說波波火山",
     "context": "墨城外自西班牙人來就冒煙的火山"
   },
   {
@@ -220,7 +220,7 @@
     "lon": -90.876,
     "country": "瓜地馬拉",
     "region": "美洲",
-    "quote": "Aca Tenango也是一個火山",
+    "quote": "Acatenango 也是一個火山 很難爬兩天一夜一直在爆發那個火山",
     "context": "難爬、持續噴發的火山與咖啡產區"
   },
   {
@@ -230,18 +230,18 @@
     "lon": -91.47,
     "country": "瓜地馬拉",
     "region": "美洲",
-    "quote": "瓜地馬拉是個地名就叫灰灰天南狗",
+    "quote": "像台灣最常聽過的一個咖啡豆叫薇薇特南果 其實它在瓜地馬拉是個地名",
     "context": "咖啡產區，名字意為祖先之地"
   },
   {
-    "name": "邦南帕克",
+    "name": "波南帕克",
     "name_en": "Bonampak",
     "lat": 16.703,
     "lon": -91.065,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "那個Bonnambak",
-    "context": "需換乘小車入內的遺址"
+    "quote": "像我們那一次去那個 Bonampak 然後那時候他就說 喔你進去的話要坐我們的小車",
+    "context": "需換乘當地小車入內的遺址"
   },
   {
     "name": "米特拉",
@@ -250,7 +250,27 @@
     "lon": -96.36,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "瓦哈卡中部一個很有名的遺址叫米特拉",
+    "quote": "Oaxaca 中部一個很有名的遺址叫 Mitla 然後就拍他一個隨便一個雕刻的轉角這樣子",
     "context": "以幾何交叉紋牆面聞名"
+  },
+  {
+    "name": "瑪雅潘",
+    "name_en": "Mayapán",
+    "lat": 20.63,
+    "lon": -89.461,
+    "country": "墨西哥",
+    "region": "美洲",
+    "context": "號稱Maya一詞來源，村莊封路難以進入",
+    "quote": "Mayapan 就是號稱 Maya 這個字的來源的地方 那我們從來沒有去過因為去不了"
+  },
+  {
+    "name": "特潘蒂特拉",
+    "name_en": "Tepantitla",
+    "lat": 19.697,
+    "lon": -98.837,
+    "country": "墨西哥",
+    "region": "美洲",
+    "context": "提奧蒂華坎外圍，有特拉洛克樂園壁畫",
+    "quote": "就是那個青面獠牙怪的樂園 所以其實這片文物叫做特拉洛克樂園"
   }
 ]

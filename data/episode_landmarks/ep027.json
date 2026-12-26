@@ -6,8 +6,8 @@
     "lon": 2.332,
     "country": "法國",
     "region": "歐洲",
-    "quote": "我去的那個是要鑽30公分的洞進去的",
-    "context": "主講人探訪非法地下墓穴的驚險經歷"
+    "quote": "然後反正你要走到就是隧道的中間 然後有一個 30 公分的小洞 然後這樣你要整個人這樣鑽進去",
+    "context": "來賓持古地圖，從廢棄隧道小洞鑽入非法墓穴探險"
   },
   {
     "name": "巴黎地下墓穴博物館",
@@ -16,18 +16,39 @@
     "lon": 2.3324,
     "country": "法國",
     "region": "歐洲",
-    "quote": "你講的是在14區的一個地下墓穴博物館",
-    "context": "合法開放的地下墓穴，與非法區域對照"
+    "quote": "你講的是一樣你那個講的是在十四區的一個地下墓穴博物館",
+    "context": "位於14區、已整理開放的地下墓穴，與非法區域對照"
   },
   {
-    "name": "圖盧茲",
+    "name": "土魯斯",
     "name_en": "Toulouse",
     "lat": 43.6047,
     "lon": 1.4442,
     "country": "法國",
     "region": "歐洲",
-    "quote": "被稱為玫瑰之城",
-    "context": "主講人居住的南法紅磚城市，生活與物價",
+    "quote": "土魯斯是被稱為玫瑰之城 為什麼 它的房子全部都是紅磚的",
+    "context": "來賓居住的南法紅磚城市，聊生活步調與物價",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Toulouse_-_vue_du_Vieux_Toulouse_depuis_St_Sernin_06.jpg/330px-Toulouse_-_vue_du_Vieux_Toulouse_depuis_St_Sernin_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "巴黎",
+    "name_en": "Paris",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "country": "法國",
+    "region": "歐洲",
+    "context": "主持人與來賓都住過或旅居，談新舊並陳與地下文化",
+    "quote": "可是在巴黎的時候我覺得它的新舊並陳是非常棒的 它其實融合的蠻棒的",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "里沃利街59號藝術家空間",
+    "name_en": "59 Rivoli",
+    "lat": 48.8597,
+    "lon": 2.3474,
+    "country": "法國",
+    "region": "歐洲",
+    "context": "市中心里沃利街上由藝術家佔領、後來合法化的空間",
+    "quote": "其實是巴黎市中心市政府站的街 可是那條街就有一棟房子整個是藝術家的 squat"
   }
 ]

@@ -1,23 +1,23 @@
 [
   {
-    "name": "和田生煙（和田茂之）甜點店",
-    "name_en": "Patisserie Wada (Oyamadai area)",
+    "name": "河田勝彥甜點店",
+    "name_en": "Au Bon Vieux Temps",
     "lat": 35.601,
     "lon": 139.652,
     "country": "日本",
     "region": "亞洲",
-    "quote": "他店不在市中心 他店很遠 在尾台山",
-    "context": "法國國寶級甜點師的老派法式甜點店，如同70年代時光屋"
+    "quote": "我覺得真的你可以這麼說 你可以吃到法國 1970 年代的味道 那是一個很特別的時光屋",
+    "context": "日本國寶甜點師河田勝彥的老派法式甜點店，如70年代時光屋"
   },
   {
-    "name": "尾山臺",
+    "name": "尾山台",
     "name_en": "Oyamadai",
     "lat": 35.602,
     "lon": 139.652,
     "country": "日本",
     "region": "亞洲",
-    "quote": "他店不在市中心 他店很遠 在尾台山",
-    "context": "東京西南郊的小車站，國寶甜點店所在地",
+    "quote": "它其實是一個小站而且離市區很遠 結果為了要去吃它我還要搭電車然後往一路往西",
+    "context": "離市區很遠的小站，河田勝彥甜點店所在地",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/TokyuOyamadaiSta-FutakoGates.jpg/330px-TokyuOyamadaiSta-FutakoGates.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -27,8 +27,8 @@
     "lon": 135.7745,
     "country": "日本",
     "region": "亞洲",
-    "quote": "我記得我第一個去吃的是 呃 一個叫建善良房的",
-    "context": "京都百年老店，以葛切體驗安靜卻震撼的口感"
+    "quote": "然後我那時候我記得我第一個去吃的是一個叫鍵善良房的 它也是一個很老我不知道有沒有百年",
+    "context": "京都葛切老店，冰脆滑順的口感令作者震撼"
   },
   {
     "name": "豐島",
@@ -37,7 +37,7 @@
     "lon": 134.093,
     "country": "日本",
     "region": "亞洲",
-    "quote": "我那時候去一個其中一個島 叫豐島",
+    "quote": "那個島上面就基本上你用走的一圈大概我覺得三個小時可以走完",
     "context": "瀨戶內海小島，荒涼安靜，居民約900人"
   },
   {
@@ -47,8 +47,8 @@
     "lon": 134.0951,
     "country": "日本",
     "region": "亞洲",
-    "quote": "上面有一個豐島美術館",
-    "context": "拱形建築內水珠滾動的靈性空間，作者人生最強烈體驗"
+    "quote": "但反正那些水就很像水銀的感覺 然後會咕嚕咕嚕咕嚕從一個洞冒出來",
+    "context": "拱形空間內水珠滾動的靈性空間，作者人生最強烈體驗之一"
   },
   {
     "name": "瀨戶內海",
@@ -57,7 +57,7 @@
     "lon": 133.9,
     "country": "日本",
     "region": "亞洲",
-    "quote": "賴湖內海 賴湖內海上面很多島",
+    "quote": "像他們前北方那邊就是瀨戶內海瀨戶內海上面很多島 然後我那時候有去一個其中一個島叫豐島",
     "context": "四國北方海域，島嶼眾多"
   },
   {
@@ -67,8 +67,8 @@
     "lon": 134.043,
     "country": "日本",
     "region": "亞洲",
-    "quote": "四國的高松 也就是這個河山盆堂的這個來源",
-    "context": "四國最大城市，港口咖啡廳與和三盆體驗",
+    "quote": "但每一家你去 它都有窗戶面向港口 因為那邊就是很大的一個港口",
+    "context": "四國最大城市，面港咖啡廳與和三盆糖體驗",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hanazyukai20220729_7a.jpg/330px-Hanazyukai20220729_7a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -78,49 +78,60 @@
     "lon": 133.531,
     "country": "日本",
     "region": "亞洲",
-    "quote": "禮拜天早上 還有一個街市",
-    "context": "高知週日朝市，販售柑橘、文旦等當地農產"
+    "quote": "你要去高知的話最好是禮拜天去 因為它禮拜天早上還有一個街市 當地有很多農夫農家他們就擺一個市集",
+    "context": "高知週日朝市，農家販售文旦、蜜柑、草莓等"
   },
   {
     "name": "高知",
-    "name_en": "Kochi",
+    "name_en": "Kōchi, Japan",
     "lat": 33.559,
     "lon": 133.531,
     "country": "日本",
     "region": "亞洲",
-    "quote": "我在四國的最後一站 然後就直接往南拉 就去到高知",
-    "context": "四國南部，柑橘產地，行程最後一站",
+    "quote": "我在四國的最後一站 我就直接往南拉 就去到高知",
+    "context": "四國南部，四國行程最後一站",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Kochi_Skyline.jpg/330px-Kochi_Skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "荷莉屋（蒙布朗專賣）",
-    "name_en": "Horiuchi-ya Mont Blanc shop",
-    "lat": 35.6586,
-    "lon": 139.7454,
+    "name": "和栗屋",
+    "name_en": "Waguriya",
+    "lat": 35.7268,
+    "lon": 139.7672,
     "country": "日本",
     "region": "亞洲",
-    "quote": "有一家店叫做荷麗屋",
-    "context": "以低奶低糖、突顯栗子風味的日式蒙布朗聞名"
+    "quote": "但它特別的一點就是它在做的時候 他把奶跟糖都壓到非常非常低 他就單純就是讓你吃栗子的風味",
+    "context": "東京的蒙布朗名店，奶與糖壓到極低，突顯和栗風味"
   },
   {
     "name": "京都",
-    "name_en": "Kyoto old town",
+    "name_en": "Kyoto",
     "lat": 35.0116,
     "lon": 135.7681,
     "country": "日本",
     "region": "亞洲",
-    "quote": "你去到一個很空靈的地方",
-    "context": "木造建築與靜謐氛圍改變作者味覺偏好"
+    "quote": "就是它很安靜 然後走在路上你很像被按了靜音鍵你知道 因為它都是木材建築嘛",
+    "context": "安靜如按下靜音鍵，木造街景改變作者的味覺偏好",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Kyoto%2C_Japan_%2849667780482%29.jpg/330px-Kyoto%2C_Japan_%2849667780482%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "勃蘭登堡門",
-    "name_en": "Brandenburg Gate",
+    "name": "布蘭登堡門",
+    "name_en": "Brandenburger Tor",
     "lat": 52.5163,
     "lon": 13.3777,
     "country": "德國",
     "region": "歐洲",
-    "quote": "布蘭燈寶門 然後那個門怎麼說呢",
-    "context": "看過太多影像，親臨反而無震撼的例子",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/330px-Brandenburger_Tor_abends.jpg"
+    "quote": "所以我在去柏林前其實我就已經 你知道就是看過那個門有沒有可能兩百多遍這樣",
+    "context": "看過太多影像，親臨反而無震撼的例子"
+  },
+  {
+    "name": "東京",
+    "name_en": "Tokyo",
+    "lat": 35.6812,
+    "lon": 139.7671,
+    "country": "日本",
+    "region": "亞洲",
+    "context": "旅程第一站，作者眼中日本最現代甜點的匯集地",
+    "quote": "而且東京一開始把它設定的目標是 它是日本的最現代甜點的一個場所",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/330px-Skyscrapers_of_Shinjuku_2009_January.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

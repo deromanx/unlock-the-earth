@@ -2,12 +2,12 @@
   {
     "name": "Sky Garden（對講機大樓）",
     "name_en": "Sky Garden (20 Fenchurch Street)",
-    "lat": 51.3112,
+    "lat": 51.5113,
     "lon": -0.0836,
     "country": "英國",
     "region": "歐洲",
-    "quote": "通常是一個地方叫Sky Garden",
-    "context": "臺灣人熟知的高空花園景點，需預約、人潮多"
+    "quote": "而且聽說呢那個當時那個玻璃的用量實在太大 然後結果太陽折射 他直接把一個路邊的一台車給燒爛",
+    "context": "對講機造型大樓頂樓溫室景觀，需預約、人潮多"
   },
   {
     "name": "Garden 120",
@@ -16,17 +16,17 @@
     "lon": -0.083,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我想推薦大家另外一棟建築叫Garden120",
+    "quote": "可是在這附近我想推薦大家另外一棟建築叫 Garden 120 它是另外一棟建築 然後它根本不太需要排隊",
     "context": "免排隊的秘密空中花園，可拍Sky Garden"
   },
   {
     "name": "康希爾街",
-    "name_en": "Cornhill Street",
+    "name_en": "Cornhill",
     "lat": 51.5133,
     "lon": -0.0866,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我們會到一個地方叫Cornhill Street",
+    "quote": "可是在這紅瓦磚上面你往上看 你會看到幾個魔鬼的雕像",
     "context": "建築師報復牧師的魔鬼雕像所在地"
   },
   {
@@ -36,8 +36,8 @@
     "lon": -0.0865,
     "country": "英國",
     "region": "歐洲",
-    "quote": "旁邊有一棟教堂他叫St. Peter's",
-    "context": "與紅磚建築的魔鬼雕像恩怨有關",
+    "quote": "你說你不能蓋這個東西在我隔壁這樣 你不可以把它蓋得這麼突兀你這個角度不可以是這樣子影響我的教堂",
+    "context": "牧師屢次退稿隔壁建案，引來魔鬼雕像報復",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/St_Peter_upon_Cornhill_20130323_055.jpg/330px-St_Peter_upon_Cornhill_20130323_055.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -47,8 +47,8 @@
     "lon": -0.0835,
     "country": "英國",
     "region": "歐洲",
-    "quote": "Harry Potter其中有一幕走斜角像就是在這個Ladenhall Market裡面",
-    "context": "維多利亞華麗市場，哈利波特取景地",
+    "quote": "Leadenhall Market 它很有名是因為 Harry Potter 其中有一幕走斜角巷就是在這個 Leadenhall Market 裡面",
+    "context": "19世紀翻修的華麗家禽市場，哈利波特斜角巷取景地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg/330px-Leadenhall_Market_In_London_-_Feb_2006_rotated.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -58,7 +58,7 @@
     "lon": -0.0877,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我們會經過一棟很大的建築物它叫做Royal Exchange",
+    "quote": "就是你走進去的時候記得到二樓 裡面的內部的牆 每一道牆都有很漂亮的壁畫",
     "context": "行會興建的交易所，二樓有壁畫"
   },
   {
@@ -68,9 +68,20 @@
     "lon": -0.0849,
     "country": "英國",
     "region": "歐洲",
-    "quote": "George and Vulture是英國著名的作家狄根斯最喜歡去的其中一個Pub",
+    "quote": "George and Vulture 是英國著名的作家狄更斯 他最喜歡去的其中一個 pub",
     "context": "狄更斯常去的Chop House酒吧",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/The_George_and_Vulture%2C_Castle_Court_-_City_Of_London._%284793266343%29.jpg/330px-The_George_and_Vulture%2C_Castle_Court_-_City_Of_London._%284793266343%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "牙買加酒屋",
+    "name_en": "Jamaica Wine House",
+    "lat": 51.5131,
+    "lon": -0.0858,
+    "country": "英國",
+    "region": "歐洲",
+    "context": "倫敦第一間咖啡屋，與金融投資起源相關",
+    "quote": "它有一個小房子它叫 Jamaican House 它是倫敦第一個我們所謂的咖啡屋文化",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Jamaica_Wine_House_20130323_049.jpg/330px-Jamaica_Wine_House_20130323_049.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "吉爾德廳",
@@ -79,8 +90,8 @@
     "lon": -0.0922,
     "country": "英國",
     "region": "歐洲",
-    "quote": "早期他們繳稅的地方不是銀行而是一個地方叫Gilt Hall",
-    "context": "倫敦金融城市政廳，地下有羅馬競技場遺址",
+    "quote": "早期他們繳稅的地方不是銀行 而是一個地方叫 Guildhall Guildhall 它現在也是一個旅遊景點",
+    "context": "早期公會繳稅處，今辦晚宴並選特區市長",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Guildhall%2C_City_of_London_-_Diliff.jpg/330px-Guildhall%2C_City_of_London_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -90,7 +101,7 @@
     "lon": -0.092,
     "country": "英國",
     "region": "歐洲",
-    "quote": "如果大家到Gilthold Art Gallery不要忘記底下還有一個羅馬競技場你可以去",
+    "quote": "在這個地標在第二次世界大戰的時候他們整個一個炸彈炸過去的時候 地底下發現竟然有羅馬競技場",
     "context": "藝廊地下展示一世紀羅馬競技場遺址"
   },
   {
@@ -100,19 +111,29 @@
     "lon": -0.0925,
     "country": "英國",
     "region": "歐洲",
-    "quote": "另外還有一個很奇怪的小博物館離他不遠他叫做警察博物館",
+    "quote": "而且在這個裡面還有各種抗爭時候發生的事 其中你還會看到一個芥末罐做出來的炸彈",
     "context": "展示開膛手傑克檔案與芥末罐炸彈"
   },
   {
-    "name": "史密斯菲爾德肉市場",
+    "name": "史密斯菲爾德市場",
     "name_en": "Smithfield Market",
     "lat": 51.5192,
     "lon": -0.1015,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我們會到一個地方叫做Smithfield也是一個很華麗的大肉鋪",
+    "quote": "他把你放進一個推肉的推籃裡面 你全身衣服要脫光進去 他們在你身上潑血",
     "context": "傳統肉市場，聖誕肉品拍賣與學徒儀式",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Smithfield_Meat_Market_tower1.jpg/330px-Smithfield_Meat_Market_tower1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "聖巴多羅買醫院",
+    "name_en": "St Bartholomew's Hospital",
+    "lat": 51.5175,
+    "lon": -0.1,
+    "country": "英國",
+    "region": "歐洲",
+    "context": "新版福爾摩斯跳樓場景，樓下有粉絲留言",
+    "quote": "就是那個 Cumberbatch 就是那個男主角 他從一個樓頂上跳下來的地方"
   },
   {
     "name": "倫敦大火終點金色小童像",
@@ -121,17 +142,17 @@
     "lon": -0.1019,
     "country": "英國",
     "region": "歐洲",
-    "quote": "這個小銅的地方底下就寫的是倫敦大火平息的交界點",
+    "quote": "這個小童的地方 底下就寫的是倫敦大火平息的交界點",
     "context": "標示1666年倫敦大火止於此處的紀念像"
   },
   {
-    "name": "巴比肯中心",
+    "name": "巴比肯屋苑",
     "name_en": "Barbican Estate",
     "lat": 51.52,
     "lon": -0.0938,
     "country": "英國",
     "region": "歐洲",
-    "quote": "像我要介紹下一個建築就叫Barbicon",
+    "quote": "所以你走上去你幾乎腳不會著地 你都一直走在高樓與高樓之間",
     "context": "戰後空中城市式住宅區，有溫室花園"
   },
   {
@@ -141,7 +162,7 @@
     "lon": -0.0985,
     "country": "英國",
     "region": "歐洲",
-    "quote": "叫做千禧橋The Millennium Bridge",
+    "quote": "往地上看 你會看到口香糖藝術 有人在口香糖上面塗鴉",
     "context": "曾搖晃的人行橋，地上有口香糖藝術"
   },
   {
@@ -151,7 +172,7 @@
     "lon": -0.1088,
     "country": "英國",
     "region": "歐洲",
-    "quote": "Fleet Street那這條街它的外號就叫媒體街",
+    "quote": "那這條街它的外號就叫媒體街 因為倫敦最早的印刷就在這條街上",
     "context": "英國報業與印刷業的傳統中心"
   },
   {
@@ -161,8 +182,8 @@
     "lon": -0.1093,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他當時就是住在 Fleet Street這一邊所以他家現在也變成一個博物館",
-    "context": "字典編纂者故居，外有貓Hodge雕像"
+    "quote": "這邊有一個雕像你一定要看到 就是你會看到他家的貓 他家的貓有雕像",
+    "context": "字典編纂者故居，外有愛貓與生蠔殼雕像"
   },
   {
     "name": "老柴郡起司酒吧",
@@ -171,7 +192,7 @@
     "lon": -0.107,
     "country": "英國",
     "region": "歐洲",
-    "quote": "也有Fleet Street最老的幾間Pub叫Old Cheshire Cheese",
+    "quote": "它是一個很古老很古老的酒吧 有些甚至說倫敦最老的酒吧就在這裡面",
     "context": "地上鋪稻草的古老酒吧"
   },
   {
@@ -181,7 +202,7 @@
     "lon": -0.1131,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我想介紹的是Twinning倫敦的HQ",
+    "quote": "但是旁邊有兩個雕像很有趣 它上面有中國人 你說它雕像是中國人",
     "context": "門上有中國人雕像，連結茶葉間諜故事"
   },
   {
@@ -191,7 +212,7 @@
     "lon": -0.1457,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我想帶大家到一個廣場這個廣場叫做Barclay Square",
+    "quote": "另外在這個 square 也有一個很奇怪很奇怪的歷史 就是他有一個超級爆老的書店",
     "context": "Annabel's夜總會與拿破崙遺物書店所在"
   },
   {
@@ -201,7 +222,7 @@
     "lon": -0.1454,
     "country": "英國",
     "region": "歐洲",
-    "quote": "因為附近有一個夜總會叫Annabelle",
+    "quote": "聽說當時戴安娜王妃就是扮成交通警察這樣殺進去",
     "context": "黛安娜王妃扮警察潛入的夜店"
   },
   {
@@ -211,7 +232,7 @@
     "lon": -0.1243,
     "country": "英國",
     "region": "歐洲",
-    "quote": "大家聽過一個地方叫柯芬園",
+    "quote": "那我再介紹大家聽過一個地方叫科芬園那邊有非常非常多的劇場",
     "context": "劇場雲集的區域，談及倫敦看戲文化"
   },
   {
@@ -221,8 +242,8 @@
     "lon": -0.1344,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我這邊想介紹一個劇院它現在還在它叫Windmill Club",
-    "context": "靜態裸體表演與旋轉舞臺的著名劇院"
+    "quote": "就是在這個裡面脫衣服是不違法的 可是你要是跳舞動起來那就是違法",
+    "context": "靜態裸體表演與旋轉舞台的著名劇院"
   },
   {
     "name": "聖馬丁劇院",
@@ -231,7 +252,7 @@
     "lon": -0.1278,
     "country": "英國",
     "region": "歐洲",
-    "quote": "St.Martin's Theatre是倫敦目前跑最久的一齣劇",
+    "quote": "但這個 Saint Martin's Theatre 是倫敦目前跑最久的一齣劇 這齣劇叫做老鼠陷阱叫 The Mousetrap",
     "context": "上演阿嘉莎克莉絲蒂《捕鼠器》的劇院"
   }
 ]

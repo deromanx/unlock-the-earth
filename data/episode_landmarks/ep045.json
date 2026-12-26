@@ -6,8 +6,8 @@
     "lon": -88.568,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "那齊千尼柵是現在世界新的七大奇景之一",
-    "context": "尤加敦半島馬雅金字塔，新七大奇景之一",
+    "quote": "它就是大家腦中想到馬雅金字塔第一個出現的 就是因為跟埃及其實還長得很不一樣 它是有階梯的",
+    "context": "猶加敦半島北部的馬雅金字塔，新七大奇景之一",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/330px-Chichen_Itza_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,8 +17,8 @@
     "lon": -72.545,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "我去年的這個時候剛好在馬丘比丘上面",
-    "context": "七大奇景之一，講者上山時遇雨"
+    "quote": "因為我們上馬丘比丘的前一天跟後一天都大太陽 但我們到上面的時候下大雨",
+    "context": "新七大奇景之一，講者帶團上山時遇雨"
   },
   {
     "name": "烏尤尼鹽湖（天空之鏡）",
@@ -27,28 +27,49 @@
     "lon": -67.489,
     "country": "玻利維亞",
     "region": "美洲",
-    "quote": "是秘魯加波利維亞的天空之徑",
-    "context": "同事帶團遇雨後鹽田，天氣絕佳"
+    "quote": "而且在天空之境要遇到剛好是下過雨的鹽田 然後你當天去拍照的時候又是晴天 那個機率很低",
+    "context": "同事帶團遇到雨後鹽田加晴天，機率很低"
   },
   {
     "name": "哈瓦那凱賓斯基飯店",
-    "name_en": "Gran Hotel Manzana Kempinski, Havana",
+    "name_en": "Gran Hotel Manzana Kempinski",
     "lat": 23.1385,
     "lon": -82.3589,
     "country": "古巴",
     "region": "美洲",
-    "quote": "住到哈瓦那最好的飯店是凱冰斯基",
-    "context": "古巴最好的五星飯店，早餐價格高昂"
+    "quote": "凱賓斯基 然後又在頂樓看著夕陽用晚餐 吃得很好每個人都還吃龍蝦",
+    "context": "哈瓦那最好的飯店，早餐昂貴，頂樓晚餐遭多收費"
   },
   {
     "name": "馬德里皇宮",
-    "name_en": "Royal Palace of Madrid",
+    "name_en": "Palacio Real de Madrid",
     "lat": 40.418,
     "lon": -3.714,
     "country": "西班牙",
     "region": "歐洲",
-    "quote": "我有一次在西班牙然後去皇宮",
-    "context": "導覽說房間用黃金，被拉美人聽到不滿",
+    "quote": "然後去皇宮裡面參觀導覽 當地的導遊就跟介紹就說 這個房間裡面用的都是 99K 金",
+    "context": "導遊說房間用黃金，被拉美遊客聽到不滿",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg/330px-Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "哈瓦那",
+    "name_en": "La Habana",
+    "lat": 23.1136,
+    "lon": -82.3666,
+    "country": "古巴",
+    "region": "美洲",
+    "context": "古巴首都，團體行程主要停留地，城市漂亮但常被坑錢",
+    "quote": "因為像我們去通常都是去哈瓦那 就是他們的首都 然後這個城市其實很漂亮啊"
+  },
+  {
+    "name": "佩特拉古城",
+    "name_en": "Petra",
+    "lat": 30.3285,
+    "lon": 35.4444,
+    "country": "約旦",
+    "region": "亞洲",
+    "context": "新七大奇景之一，主持人常在社群上看到它的照片",
+    "quote": "可是我在 IG 或是臉書上大概每一天都會被佩特拉古城洗版 洗到一次至少一次",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/330px-Al_Deir_Petra.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

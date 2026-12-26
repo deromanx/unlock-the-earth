@@ -6,7 +6,7 @@
     "lon": -0.165,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我們沿著海德公園就看到一堆鮮花",
+    "quote": "可是我們沿著我們剛去的時候我們沿著海德公園就看到一堆鮮花",
     "context": "1997年黛安娜王妃去世後民眾獻花悼念之處",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Aerial_view_of_Hyde_Park.jpg/330px-Aerial_view_of_Hyde_Park.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,8 +17,8 @@
     "lon": -0.127,
     "country": "英國",
     "region": "歐洲",
-    "quote": "那個西敏寺就做了一個很大的這個哀悼",
-    "context": "黛安娜王妃葬禮舉行地，艾爾頓強演唱"
+    "quote": "我到學校隔一天那個西敏寺就做了一個很大的這個哀悼",
+    "context": "黛安娜王妃大型哀悼儀式舉行地，艾爾頓強演唱"
   },
   {
     "name": "中央聖馬丁藝術學院",
@@ -27,18 +27,18 @@
     "lon": -0.125,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我的學校是聖馬丁",
+    "quote": "然後我的學校是聖馬丁 然後聖馬丁就是很多時尚人會去的",
     "context": "來賓就讀的藝術學院，培育眾多時尚設計師",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Central_Saint_Martins_College_of_Arts_and_Design_King%27s_Cross.jpg/330px-Central_Saint_Martins_College_of_Arts_and_Design_King%27s_Cross.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "泰德美術館",
+    "name": "泰特現代美術館",
     "name_en": "Tate Modern",
     "lat": 51.508,
     "lon": -0.099,
     "country": "英國",
     "region": "歐洲",
-    "quote": "你就說這個早上十點半在泰德美術館見面這樣子",
+    "quote": "這個早上 10 點半在泰特美術館見面這樣子然後這個地方在這個見面",
     "context": "來賓早期舉辦博物館導覽的集合地點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Tate_Modern_-_Bankside_Power_Station.jpg/330px-Tate_Modern_-_Bankside_Power_Station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -49,7 +49,7 @@
     "lon": -0.128,
     "country": "英國",
     "region": "歐洲",
-    "quote": "倫敦的國家美術館好了",
+    "quote": "就說國家美術倫敦的國家美術館好了 倫敦最大的西洋美術史的經典 裡面一定有達文西啊米開朗基羅啊拉斐爾啊",
     "context": "導覽西洋美術史經典、梵谷畫作與爭議肖像的地點"
   },
   {
@@ -59,7 +59,7 @@
     "lon": -0.127,
     "country": "英國",
     "region": "歐洲",
-    "quote": "大英博物館裡面的復活島石雕",
+    "quote": "我個人覺得最近讓我很感動的一個文物 就是在大英博物館裡面的復活島石雕",
     "context": "收藏復活島石雕等爭議文物，本集討論核心",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/British_Museum_from_NE_2.JPG/330px-British_Museum_from_NE_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -70,7 +70,7 @@
     "lon": -0.117,
     "country": "英國",
     "region": "歐洲",
-    "quote": "就是倫敦政經學院",
+    "quote": "他其實一開始是去 LSE 就是之前那個滿有爭議性的那個 LSE 就是倫敦政經學院",
     "context": "徐志摩在倫敦旁聽的學校"
   },
   {
@@ -80,8 +80,8 @@
     "lon": -0.125,
     "country": "英國",
     "region": "歐洲",
-    "quote": "叫Bloomsbury這一代的作家們",
-    "context": "大英博物館附近的文人聚集區，徐志摩常串門子",
+    "quote": "一群有點接近大英博物館那一群叫 Bloomsbury 這一代的作家們 他常常喜歡跟他們串門子",
+    "context": "大英博物館附近的文人圈，徐志摩常串門子",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/British_Museum_from_NE_2_%28cropped%29.JPG/330px-British_Museum_from_NE_2_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -91,8 +91,8 @@
     "lon": -0.102,
     "country": "英國",
     "region": "歐洲",
-    "quote": "所以倫敦最大的肉鋪叫Smithfield Market",
-    "context": "倫敦最大肉鋪，外科手術興起之地",
+    "quote": "所以倫敦最大的肉舖叫 Smithfield Market 那邊是倫敦做手術崛起的地方",
+    "context": "倫敦最大肉鋪，外科手術崛起之地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Smithfield_Meat_Market_tower1.jpg/330px-Smithfield_Meat_Market_tower1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -102,8 +102,8 @@
     "lon": -0.088,
     "country": "英國",
     "region": "歐洲",
-    "quote": "那個地方就在倫敦橋附近",
-    "context": "教堂閣樓古老手術室的所在區域",
+    "quote": "結果他們那個地方就在倫敦橋附近 London Bridge 附近",
+    "context": "教堂樓上古老手術室的所在區域",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/London_Bridge_from_St_Olaf_Stairs.jpg/330px-London_Bridge_from_St_Olaf_Stairs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -113,8 +113,19 @@
     "lon": -109.35,
     "country": "智利",
     "region": "美洲",
-    "quote": "復活島它是在南美智利外面的一個小島",
-    "context": "石雕來源地，居民抗議要求歸還文物",
+    "quote": "那其實這個島上的人他們是想要獨立的他們島上從原來的 1 萬 5 千人到現在只剩 4 千多人",
+    "context": "石雕來源地，居民到大英博物館抗議要求歸還",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Easter_Island_5.jpg/330px-Easter_Island_5.jpg"
+  },
+  {
+    "name": "倫敦",
+    "name_en": "London",
+    "lat": 51.507,
+    "lon": -0.128,
+    "country": "英國",
+    "region": "歐洲",
+    "context": "來賓擔任藍牌導遊、規劃主題導覽的城市",
+    "quote": "所以倫敦的這個醫療歷史我覺得很有趣倫敦其實有很多像這樣的東西",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/330px-London_Skyline_%28125508655%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

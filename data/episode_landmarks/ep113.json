@@ -6,7 +6,7 @@
     "lon": -68.303,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "烏斯華雅是阿根廷最南端的小鎮",
+    "quote": "就是烏斯懷亞是阿根廷最南端的小鎮",
     "context": "前往南極的主要出發港，行前集合住宿地",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ushuaia_aerial_panorama.jpg/330px-Ushuaia_aerial_panorama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,18 +17,18 @@
     "lon": -62.0,
     "country": "南極洲",
     "region": "極地",
-    "quote": "反正他們會帶你到南極半島晃",
+    "quote": "反正他們會帶你到南極半島晃 可是你真正去停下來的地方不一定是你當初在行程上看到的",
     "context": "航程目的地，登陸看企鵝、冰山與研究站"
   },
   {
-    "name": "德雷克海峽",
+    "name": "德瑞克海峽",
     "name_en": "Drake Passage",
     "lat": -59.0,
     "lon": -65.0,
     "country": "南極洲",
     "region": "極地",
-    "quote": "你要通過一個海峽叫做什麼 drag passage",
-    "context": "最難航行的海峽，船程兩天、暈船嚴重"
+    "quote": "它那個海峽好像是數一數二非常難開的海峽 就是很多船可能都會沉啊",
+    "context": "數一數二難航行的海峽，船程約兩天、暈船嚴重"
   },
   {
     "name": "蓬塔阿雷納斯",
@@ -37,8 +37,8 @@
     "lon": -70.917,
     "country": "智利",
     "region": "美洲",
-    "quote": "智利的 Puntas Arenas",
-    "context": "可搭飛機前往南極的另一齣發點",
+    "quote": "對有很多不同的出發點像是你可以從智利好像可以從智利的 Puntas Arenas",
+    "context": "另一出發點，可飛約兩小時到南極再換船",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Montaje_Punta_Arenas.png/330px-Montaje_Punta_Arenas.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -48,7 +48,7 @@
     "lon": -36.508,
     "country": "英屬南喬治亞",
     "region": "極地",
-    "quote": "好像是南喬治亞島吧",
-    "context": "較長行程可抵達，能看到國王企鵝"
+    "quote": "那 South Georgia 就是其他的島去 然後那邊就可以看到更多企鵝",
+    "context": "14至20天較長行程可抵達，能看到國王企鵝"
   }
 ]

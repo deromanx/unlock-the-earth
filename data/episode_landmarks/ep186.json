@@ -6,8 +6,8 @@
     "lon": 135.775,
     "country": "日本",
     "region": "亞洲",
-    "quote": "熊野古道真的就是比較少人知道",
-    "context": "本集主軸，與聖雅各之路締結姐妹道的世界遺產朝聖路"
+    "quote": "它是跟聖雅各之路算是姊妹道 它們是世界遺產唯二兩條 以參拜路為世界遺產唯二兩條",
+    "context": "本集主軸，與聖雅各之路締結姊妹道的世界遺產參拜路"
   },
   {
     "name": "熊野本宮大社",
@@ -16,7 +16,7 @@
     "lon": 135.7733,
     "country": "日本",
     "region": "亞洲",
-    "quote": "三天走到本宮大社終點",
+    "quote": "對 3 天走到本宮大社終點你就可以去領這個雙朝聖證書",
     "context": "熊野古道各路線的終點，可領雙朝聖證書",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Shrine_Kumano_hongu_torii01.jpg/330px-Shrine_Kumano_hongu_torii01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -24,10 +24,10 @@
     "name": "瀧尻王子",
     "name_en": "Takijiri-oji",
     "lat": 33.7646,
-    "lon": 135.526,
+    "lon": 135.4936,
     "country": "日本",
     "region": "亞洲",
-    "quote": "從一個叫做龍寒王子的地方走到雄野本宮大社",
+    "quote": "第一個路線是從一個叫做瀧尻王子的地方走到熊野本宮大社 瀧尻王子到熊野本宮大社 38 公里",
     "context": "38公里路線的起點"
   },
   {
@@ -37,8 +37,8 @@
     "lon": 135.8883,
     "country": "日本",
     "region": "亞洲",
-    "quote": "從另外一個神社叫做納志大社",
-    "context": "30公里路線起點，坡度最陡",
+    "quote": "就是它的坡度非常的高 對就是你要很短好像我記得 5 公里吧 5 公里以內要上升 800 公尺",
+    "context": "30公里路線起點，坡度最陡、最難走",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kumano-Nachi-shrine002.JPG/330px-Kumano-Nachi-shrine002.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -48,8 +48,8 @@
     "lon": 135.747,
     "country": "日本",
     "region": "亞洲",
-    "quote": "從發西門王子走到本宮大社 7公里",
-    "context": "最短最輕鬆的路線起點"
+    "quote": "發心門王子它其實已經很靠近本宮大社你只要從那邊出發就好了 從那邊出發走 7 公里",
+    "context": "7公里最短最簡單路線的起點"
   },
   {
     "name": "高野山",
@@ -58,8 +58,8 @@
     "lon": 135.585,
     "country": "日本",
     "region": "亞洲",
-    "quote": "從高野山走到本宮大社 這一條70公里",
-    "context": "第四條70公里路線起點"
+    "quote": "然後後面還有一條是從高野山走到本宮大社這條 70 公里",
+    "context": "第四條70公里路線起點，聽說不好走"
   },
   {
     "name": "速玉大社",
@@ -68,19 +68,19 @@
     "lon": 135.9861,
     "country": "日本",
     "region": "亞洲",
-    "quote": "你要去參拜另外兩間神社 叫做納智大社跟樹玉大社",
-    "context": "發心門王子路線需參拜的神社之一",
+    "quote": "但是它有一個但是你要去參拜另外兩間神社 叫做那智大社跟速玉大社",
+    "context": "發心門王子路線需另外參拜的神社之一",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Kumanohayatama-taisha10s4s4440.jpg/330px-Kumanohayatama-taisha10s4s4440.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "聖雅各之路（法國之路）",
     "name_en": "Camino de Santiago (Camino Francés)",
-    "lat": 42.8782,
-    "lon": -8.5448,
+    "lat": 43.1636,
+    "lon": -1.2378,
     "country": "西班牙",
     "region": "歐洲",
-    "quote": "我也是走從頭走到尾800公里",
-    "context": "作者徒步生涯起點，800公里朝聖路"
+    "quote": "我走多遠 我也是走從頭走到尾 800 公里 走了一個多月",
+    "context": "來賓失戀後走的第一條朝聖路，全程800公里"
   },
   {
     "name": "聖地牙哥德孔波斯特拉",
@@ -89,8 +89,8 @@
     "lon": -8.5457,
     "country": "西班牙",
     "region": "歐洲",
-    "quote": "因為天主教徒想要去看聖雅各的遺體",
-    "context": "聖雅各之路終點，安葬使徒聖雅各"
+    "quote": "像西班牙聖雅各就是因為天主教徒想要去看聖雅各的遺體 所以才會研發出這個朝聖之路",
+    "context": "天主教徒朝聖瞻仰聖雅各遺體之地"
   },
   {
     "name": "葡萄牙之路",
@@ -99,8 +99,8 @@
     "lon": -8.648,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "葡萄牙之路大概240",
-    "context": "作者接著走的第二條朝聖路線"
+    "quote": "而且我還接著去走葡萄牙之路 葡萄牙之路大概 240 等於是前前後後我走了 1000 多公里",
+    "context": "接著走的第二條朝聖路，約240公里"
   },
   {
     "name": "英國之路（費羅爾港）",
@@ -109,8 +109,8 @@
     "lon": -8.234,
     "country": "西班牙",
     "region": "歐洲",
-    "quote": "它是從西班牙北邊的一個港口",
-    "context": "英國朝聖者登陸出發的港口路線"
+    "quote": "就是它是從西班牙北邊的一個港口 那那個港口以前就是蘇格蘭英格蘭的朝聖者從那邊渡海而來",
+    "context": "從西班牙北部港口出發，昔日英國朝聖者由此登陸"
   },
   {
     "name": "太平洋屋脊步道",
@@ -119,7 +119,17 @@
     "lon": -119.0,
     "country": "美國",
     "region": "美洲",
-    "quote": "她就去走那個太平洋無極",
-    "context": "電影主角療傷的野外長程步道"
+    "quote": "那條超難那條非常難那條是路上不會有住宿不會有餐廳",
+    "context": "電影女主角療傷走的野外步道，沿途無住宿餐廳"
+  },
+  {
+    "name": "胎內岩（胎內くぐり）",
+    "name_en": "Tainai-kuguri",
+    "lat": 33.765,
+    "lon": 135.496,
+    "country": "日本",
+    "region": "亞洲",
+    "context": "瀧尻起點附近的石縫，據說鑽過可保佑懷孕順產",
+    "quote": "如果你今天是想要懷孕啊 或是你今天剛懷孕它是可以保佑你順產保佑你懷孕之類的那種"
   }
 ]

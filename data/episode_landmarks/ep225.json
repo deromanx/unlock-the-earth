@@ -6,7 +6,7 @@
     "lon": -0.1745,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我覺得你第一個一定要去的就是我們的科學博物館",
+    "quote": "那所以這個青黴菌其中一個也是在這個 Science Museum 裡面 算是鎮館之寶級的這些物件",
     "context": "本集核心，收藏詹納牛痘刀、首張X光、DNA模型等醫療史文物"
   },
   {
@@ -16,17 +16,17 @@
     "lon": -0.1738,
     "country": "英國",
     "region": "歐洲",
-    "quote": "就是他的英文叫Alexander Fleming's Laboratory",
+    "quote": "然後他就會帶你去看他們鎮館之寶 就是 Alexander Fleming 當年用的桌子",
     "context": "盤尼西林發現地，保存弗萊明當年的實驗桌"
   },
   {
-    "name": "聖巴多羅買醫院博物館",
-    "name_en": "St Bartholomew's Hospital Museum",
+    "name": "聖巴多羅買醫院",
+    "name_en": "St Bartholomew's Hospital",
     "lat": 51.5176,
     "lon": -0.1005,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他旁邊有一個小小的博物館",
+    "quote": "其實也蠻不可思議的因為這個聖巴塞羅姆醫院 它是 12 世紀開始經營到現在 所以它等於說它大概 900 年以上",
     "context": "始於12世紀的古老醫院，有霍加斯壁畫與募款大廳"
   },
   {
@@ -36,7 +36,7 @@
     "lon": -0.0993,
     "country": "英國",
     "region": "歐洲",
-    "quote": "倫敦氣氛最獨特的教堂就是St. Barnum Church",
+    "quote": "它旁邊你還能夠進的倫敦氣氛最獨特的教堂就是 St Bartholomew Church",
     "context": "羅馬式教堂，多部電影取景地"
   },
   {
@@ -46,7 +46,7 @@
     "lon": -0.1024,
     "country": "英國",
     "region": "歐洲",
-    "quote": "靠近我們的肉市場這個Smithfield Market這邊出現了",
+    "quote": "那邊有英國最老的這個 我們最老的肉市場裡面就有很多很多屠夫",
     "context": "倫敦最古老肉市場，理髮外科醫師公會所在附近",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Smithfield_Meat_Market_tower1.jpg/330px-Smithfield_Meat_Market_tower1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -57,18 +57,18 @@
     "lon": -0.1623,
     "country": "英國",
     "region": "歐洲",
-    "quote": "Chelsea Physic Garden就是在Chelsea那邊",
+    "quote": "就是在 Chelsea 那邊我們有個很老很老的藥草花園 它是我們的古藥草公會成立的",
     "context": "古老藥草園，由藥草工會成立，漢斯·斯隆贊助",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/II_Chelsea_Physic_Garden%2C_London%2C_UK.jpg/330px-II_Chelsea_Physic_Garden%2C_London%2C_UK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "威廉·巴特勒之首酒館",
-    "name_en": "William Butler's Head Pub",
+    "name": "巴特勒醫生之首酒館",
+    "name_en": "Dr Butler's Head",
     "lat": 51.5133,
     "lon": -0.09,
     "country": "英國",
     "region": "歐洲",
-    "quote": "靠近這個bankstation這裡有一個小小的pub",
+    "quote": "有一個小小的 pub 它叫做 William Butler's Head pub",
     "context": "紀念十七世紀怪異御醫威廉·巴特勒的酒館"
   },
   {
@@ -78,7 +78,7 @@
     "lon": -0.1415,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他們是在牛津街是英國當時最紅最紅的購物街",
+    "quote": "而且他們是在牛津街是英國當時最紅最紅的購物街他們有整棟建築 都在賣什麼腰帶",
     "context": "二十世紀初電療腰帶與美容產品的販售地"
   }
 ]

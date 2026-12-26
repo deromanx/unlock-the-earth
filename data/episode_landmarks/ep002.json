@@ -1,13 +1,13 @@
 [
   {
-    "name": "吐斯倫屠殺紀念館（S21）",
+    "name": "吐斯廉屠殺博物館（S-21）",
     "name_en": "Tuol Sleng Genocide Museum",
     "lat": 11.5493,
     "lon": 104.917,
     "country": "柬埔寨",
     "region": "亞洲",
-    "quote": "他的名字叫土司聯屠殺紀念館",
-    "context": "原為中學，紅色高棉時期改建為S21集中營，本集核心"
+    "quote": "那 S-21 集中營它陸續在四年內關押了 14,000 名犯人 一個小小的中學關了 14,000 人",
+    "context": "原為中學，紅色高棉改建為S-21集中營，四年關押1.4萬人"
   },
   {
     "name": "金邊",
@@ -16,8 +16,8 @@
     "lon": 104.9282,
     "country": "柬埔寨",
     "region": "亞洲",
-    "quote": "我主要會著重在他們的首都金邊",
-    "context": "作者旅遊的主要城市，殖民建築、嘟嘟車與街頭印象"
+    "quote": "其實金邊的市容是很不錯的 就它很多充滿了殖民時期味道的一些公寓",
+    "context": "本集主要城市，殖民時期公寓、滿街嘟嘟車與老鼠"
   },
   {
     "name": "吳哥窟",
@@ -26,8 +26,8 @@
     "lon": 103.867,
     "country": "柬埔寨",
     "region": "亞洲",
-    "quote": "吳歌窟它不是一個廟而已哦",
-    "context": "柬埔寨最著名景點，是龐大園區，建議停留三天",
+    "quote": "因為吳哥窟它不是一個廟而已喔你知道嗎 就它是一整個園區 非常非常大",
+    "context": "柬埔寨最著名景點，是龐大園區，建議至少待三天",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/330px-Angkor_Wat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -37,18 +37,28 @@
     "lon": 103.8564,
     "country": "柬埔寨",
     "region": "亞洲",
-    "quote": "我就先飛了先例",
-    "context": "吳哥窟旁的城市，作者先抵達此地再搭巴士至金邊"
+    "quote": "但是很多人都推薦說直接進暹粒暹粒就是吳哥窟旁邊的城市",
+    "context": "吳哥窟旁的城市，作者先飛抵此地再搭夜車到金邊"
   },
   {
-    "name": "巴柱",
-    "name_en": "Ba Chuc",
-    "lat": 10.419,
+    "name": "巴祝",
+    "name_en": "Ba Chúc",
+    "lat": 10.5,
     "lon": 104.9,
     "country": "越南",
     "region": "亞洲",
-    "quote": "巴柱是一個他們柬埔寨跟越南交界處的一個小村落",
-    "context": "紅色高棉屠殺越南平民之處，引爆柬越戰爭",
+    "quote": "巴祝是一個他們柬埔寨跟越南交界處的一個小村落 那個巴祝他們這邊大概有一萬多個越南人住在這邊",
+    "context": "柬越邊界小村，紅色高棉屠殺三千多人，引爆柬越戰爭",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/An_%C4%91%E1%BB%8Bnh%2Ctt_Ba_ch%C3%BAc%2C_tri_t%C3%B4n%2C_angiang%2C_vietnam_-_panoramio.jpg/330px-An_%C4%91%E1%BB%8Bnh%2Ctt_Ba_ch%C3%BAc%2C_tri_t%C3%B4n%2C_angiang%2C_vietnam_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "高雄內門",
+    "name_en": "Neimen",
+    "lat": 22.9433,
+    "lon": 120.4628,
+    "country": "台灣",
+    "region": "台灣",
+    "context": "作者應徵 Lonely Planet 試寫稿的地點，有廟宇與宋江陣",
+    "quote": "然後內門也算比較有特色你知道內門就有 廟嗎 有一些廟還有傳統的陣頭文化宋江陣什麼的"
   }
 ]

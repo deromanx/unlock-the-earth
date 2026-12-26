@@ -6,7 +6,7 @@
     "lon": 84.948,
     "country": "俄羅斯",
     "region": "亞洲",
-    "quote": "我是在托木斯克是在西伯利亞州的一個小城鎮",
+    "quote": "對所以像我住的那個托木斯克的城市它其實是一個學術之都 所謂學術之都是說很多學者很多學術機構這樣",
     "context": "來賓求學與工作多年的西伯利亞學術小城",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tomsk0293.JPG/330px-Tomsk0293.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": 108.165,
     "country": "俄羅斯",
     "region": "亞洲",
-    "quote": "貝加爾湖我倒是非常推薦大家可以去看看",
+    "quote": "對然後你開在湖上的那個 我覺得那個經驗很特別因為你很少會開在一個湖上",
     "context": "冬季結冰可開車行駛，景緻冷冽，觀光客眾多"
   },
   {
@@ -27,7 +27,7 @@
     "lon": 37.617,
     "country": "俄羅斯",
     "region": "歐洲",
-    "quote": "莫斯科真的是一個商業氣息比較濃厚的城市",
+    "quote": "因為莫斯科就是一個首都 也是一個商業大城 所以人們的步調都是很匆忙的",
     "context": "來賓讀碩士與工作之處，與西伯利亞對比",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/330px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -38,7 +38,7 @@
     "lon": 30.336,
     "country": "俄羅斯",
     "region": "歐洲",
-    "quote": "那聖彼得堡就是比較 relax 就是觀光的城市",
+    "quote": "那聖彼得堡就是比較 relax 就是觀光的城市 畢竟靠海嘛 對然後又離芬蘭很近",
     "context": "靠海近芬蘭，氛圍輕鬆國際化的觀光城市"
   },
   {
@@ -48,17 +48,17 @@
     "lon": 82.935,
     "country": "俄羅斯",
     "region": "亞洲",
-    "quote": "西伯利亞的大城市其實是新西伯利亞市",
+    "quote": "然後我們就會去新西伯利亞市 那邊有肯德基 我們可能就會一個月開車 4 個小時",
     "context": "西伯利亞大城，距托木斯克約四小時車程，有肯德基"
   },
   {
-    "name": "托木斯克無線電子系統與無線電工程大學",
+    "name": "托木斯克國立控制系統與無線電子大學",
     "name_en": "Tomsk State University of Control Systems and Radioelectronics",
     "lat": 56.469,
     "lon": 84.954,
     "country": "俄羅斯",
     "region": "亞洲",
-    "quote": "我們學校它就是無線電子系統工資大學",
+    "quote": "然後那個日子就會除舊佈新 所以你就會把所有的舊時代的電腦 電視冰箱所有的舊電器往下砸",
     "context": "以無線電技術聞名，每年無線電日砸舊電器"
   }
 ]

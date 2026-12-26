@@ -6,19 +6,18 @@
     "lon": 45.435,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "我主要是待在蘇萊曼尼亞",
-    "context": "作者見習一個月的主要城市，描述治安與生活",
+    "quote": "我主要是待在蘇萊曼尼亞就是第二大城",
+    "context": "見習一個月的主要城市，治安好、半夜可安心走路",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sulaymaniyah_City_-_Grand_Millenium_Hotel.jpg/330px-Sulaymaniyah_City_-_Grand_Millenium_Hotel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "哈拉布賈",
-    "name_en": "Halabja",
-    "lat": 35.177,
-    "lon": 45.986,
+    "name": "哈烏拉曼",
+    "name_en": "Hawraman",
+    "lat": 35.21,
+    "lon": 46.17,
     "country": "伊拉克",
     "region": "亞洲",
-    "quote": "一個叫做哈拉馬的城市",
-    "context": "被邊界分隔的觀光城市，一腳跨兩國",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Halabja.jpg/330px-Halabja.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "quote": "算是那時候就簽洛桑條約的時候就被切成兩半 一半在庫德斯坦然後一半在伊朗",
+    "context": "被國界一分為二，一條水溝隔開伊拉克與伊朗"
   }
 ]

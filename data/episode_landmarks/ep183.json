@@ -6,7 +6,7 @@
     "lon": -88.568,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "它應該是說後骨點其中算巔峰時期的一個代表性建築物",
+    "quote": "它應該是說後古典期中算巔峰時期的一個代表性建築物 代表性城邦 所以它非常的大",
     "context": "羽蛇神廟光影蛇影、階梯暗藏曆法的瑪雅遺址",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/330px-Chichen_Itza_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,17 +17,17 @@
     "lon": -88.569,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "它其實是有一段階梯階梯的下方是一個舌頭那這個就是代表雨蛇神的意思",
+    "quote": "它去變換所以會有這個光影的轉換 那這個樓梯呢 它的陰影就會很像真的蛇這樣蠕動起來",
     "context": "春秋分光影如蛇蠕動，階梯數對應曆法"
   },
   {
-    "name": "圖盧姆",
+    "name": "圖倫",
     "name_en": "Tulum",
     "lat": 20.215,
     "lon": -87.429,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "它是建在那個沿海上所以你在去參觀這個遺址的時候你還可以去眺望到這個大海",
+    "quote": "它是建在那個沿海上 所以你在去參觀這個遺址的時候 你還可以去眺望到這個大海",
     "context": "少見的海岸瑪雅遺址，有風神廟",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tulum_2.jpg/330px-Tulum_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -38,18 +38,18 @@
     "lon": -87.429,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "裡面有一個風神廟那據說這個風神廟它是有這個景紹的功能",
+    "quote": "然後它裡面有一個風神廟 那據說這個風神廟 它是有這個警哨的功能",
     "context": "據說能在颶風來臨前發出警示聲"
   },
   {
-    "name": "聖諾特（天坑）",
-    "name_en": "Cenote (Yucatan)",
+    "name": "奇琴伊察聖井（天然井）",
+    "name_en": "Sacred Cenote (Cenote Sagrado), Chichen Itza",
     "lat": 20.684,
     "lon": -88.567,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "Sanote是熔岩洞",
-    "context": "石灰岩天坑，瑪雅人用於活人獻祭"
+    "quote": "如果你去奇琴伊察的話 這個園區它裡面其實就有一個溶岩洞 那這個就是他們活人獻祭的地方",
+    "context": "奇琴伊察園區內的石灰岩天坑，瑪雅人用於活人獻祭"
   },
   {
     "name": "墨西哥城舊城區憲法廣場",
@@ -58,7 +58,7 @@
     "lon": -99.133,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "就是在墨西哥市的舊城區它的縣府廣場那邊",
+    "quote": "但是我們還是有一點點遺跡可以看的 那這個就是位在剛剛所說的舊城區憲法廣場",
     "context": "阿茲特克首都遺蹟與西班牙教堂所在"
   },
   {
@@ -68,17 +68,17 @@
     "lon": -99.133,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "那邊有一棟很維爾的這個西班牙祖教堂",
+    "quote": "你首先可能會看到那邊有一棟很巍峨的這個西班牙主教堂 那這個主教堂底下其實就是曾經的阿茲特克的遺跡的地基",
     "context": "建於阿茲特克遺蹟之上的殖民教堂"
   },
   {
-    "name": "大神廟遺址",
+    "name": "大神廟",
     "name_en": "Templo Mayor",
     "lat": 19.435,
     "lon": -99.131,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "在這個祖教堂它的北邊它其實還有一塊",
+    "quote": "那我們剛剛說到哪邊可以看到 Tenochtitlan 的一個主神廟呢 就是在這個主教堂它的北邊 它其實還有一塊",
     "context": "阿茲特克主神廟遺蹟，有骷髏頭祭臺"
   },
   {
@@ -88,17 +88,17 @@
     "lon": -99.132,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "創建了這個湖中央的一個水中威尼斯叫做特諾奇迪特蘭",
+    "quote": "他們就把這邊開闢成了他們家園創建了這個湖中央的一個水中威尼斯叫做 Tenochtitlan",
     "context": "阿茲特克湖中首都，被科爾特斯攻陷"
   },
   {
-    "name": "特奧蒂瓦坎（日月神廟）",
+    "name": "特奧蒂瓦坎",
     "name_en": "Teotihuacan",
     "lat": 19.692,
     "lon": -98.844,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "其實這個日月神廟一開始它並不是阿茲特克的所建的一個遺址",
+    "quote": "其實這個日月神廟一開始 它並不是阿茲特克的所建的一個遺址 它是阿茲特克前期的一支文明所建的",
     "context": "前阿茲特克文明遺址，羽蛇神信仰來源"
   },
   {
@@ -108,7 +108,7 @@
     "lon": -96.134,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "那這個是Velacruz海港登陸",
+    "quote": "那他一開始在墨西哥登陸是就是在墨西哥中部 那這個是 Veracruz 海港登陸",
     "context": "科爾特斯登陸墨西哥之地"
   },
   {
@@ -118,7 +118,7 @@
     "lon": -96.768,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "阿爾班山Monte Aarban那就是薩坡特克他們的遺址",
+    "quote": "然後裡面就是可以一大片的這個園區你可以去逛 那這個就是當初薩波特克的政治中心",
     "context": "薩波特克政治中心金字塔遺址"
   },
   {
@@ -128,7 +128,7 @@
     "lon": -96.36,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "在米特拉這個地方就是算是後期的一個壯大起來的行政中心之一",
+    "quote": "但在米特拉我自己覺得那個建築非常的漂亮尤其是它那個雕花",
     "context": "薩波特克獨特回紋雕花建築"
   },
   {
@@ -138,7 +138,7 @@
     "lon": -96.636,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "他其實是世界上樹為最大的樹而且他不是並幕",
+    "quote": "就是它其實是世界上樹圍最大的樹 而且它不是並木",
     "context": "瓦哈卡著名巨木，有傳說與動物形樹根"
   },
   {
@@ -148,8 +148,8 @@
     "lon": -96.725,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "他的老家在瓦哈卡就是在墨西哥的南部",
-    "context": "主講者婆家，17個原住民族聚居",
+    "quote": "旅遊聖經 Lonely Planet 就是有說 Oaxaca 是墨西哥最有魅力的城市之一",
+    "context": "來賓婆家，全州有17支原住民族",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Oaxaqa_%2841%29.jpg/330px-Oaxaqa_%2841%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

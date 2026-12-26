@@ -6,8 +6,8 @@
     "lon": -0.1263,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他第一個登入的就是Saint Pancras火車站",
-    "context": "孫文抵倫敦首站，維多利亞式火車飯店"
+    "quote": "而且它看起來富麗堂皇 是一個 19 世紀的很屌的我們叫火車飯店",
+    "context": "孫文搭火車抵倫敦首站，19世紀火車飯店"
   },
   {
     "name": "沃里克庭院",
@@ -16,8 +16,8 @@
     "lon": -0.1118,
     "country": "英國",
     "region": "歐洲",
-    "quote": "你走進這個Walwick Court這邊然後大概走幾步路就在你的右手邊",
-    "context": "孫文紀念碑所在小街，近霍本地鐵站"
+    "quote": "然後你走進這個 Warwick Court 這邊 然後大概走幾步路 就在你的右手邊你就會看到一個孫文的紀念雕像",
+    "context": "孫文租屋處，巷內有孫文浮雕紀念碑"
   },
   {
     "name": "老陰影酒館",
@@ -26,8 +26,8 @@
     "lon": -0.1263,
     "country": "英國",
     "region": "歐洲",
-    "quote": "靠近特拉法家廣場就是Trafalgo Square那裡有一個pop叫做The Old Shade",
-    "context": "孫文獲釋後舉行記者會的酒館"
+    "quote": "所以他們就到了 The Old Shades 的小酒館去辦了一場記者會 所以這個酒館現在還在",
+    "context": "孫文獲釋後舉行記者會的酒館，至今仍在"
   },
   {
     "name": "特拉法加廣場",
@@ -36,18 +36,18 @@
     "lon": -0.1281,
     "country": "英國",
     "region": "歐洲",
-    "quote": "你就想這個整個廣場特拉法加廣場中間有一根巨大的這個雕像",
-    "context": "孫文演講場所周邊的倫敦中心廣場"
+    "quote": "你就想這個整個廣場特拉法加廣場中間有一根巨大的雕像 那納爾遜的雕像然後後面是國家藝廊",
+    "context": "中央有納爾遜雕像，北側為國家藝廊"
   },
   {
-    "name": "聖馬田教堂",
+    "name": "聖馬丁教堂",
     "name_en": "St Martin-in-the-Fields",
     "lat": 51.509,
     "lon": -0.1263,
     "country": "英國",
     "region": "歐洲",
-    "quote": "有一棟白色的教堂那棟教堂就是聖馬丁教堂",
-    "context": "傳聞孫文在此演講三民主義"
+    "quote": "那棟教堂就是聖馬丁教堂 所以傳聞孫文就是在那固定的做三民主義還有他目前革命的故事的演講",
+    "context": "傳聞孫文在此固定演講三民主義"
   },
   {
     "name": "波特蘭街中國大使館舊址",
@@ -56,7 +56,7 @@
     "lon": -0.1445,
     "country": "英國",
     "region": "歐洲",
-    "quote": "當時這個中國大使館的地址現在已經變成波蘭大使館",
+    "quote": "當時孫文被囚禁的地方現在的波蘭大使館 中國大使館目前在旁邊",
     "context": "孫文被囚禁處，現為波蘭大使館"
   },
   {
@@ -66,8 +66,8 @@
     "lon": -0.1167,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他是先進LSE London School of Economic倫敦政經學院",
-    "context": "徐志摩初到倫敦就讀之處"
+    "quote": "所以徐志摩來的時候剛好就碰到英國的 LSE 就是倫敦政經學院的高峰 因為當時有很多的反體制的討論",
+    "context": "徐志摩1920年初到倫敦就讀之處"
   },
   {
     "name": "劍橋國王學院",
@@ -76,8 +76,8 @@
     "lon": 0.1166,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他就弄了一顆這個徐志摩的石頭在他的國王學院裡",
-    "context": "設有徐志摩詩碑"
+    "quote": "他就弄了一顆這個徐志摩的石頭 在他的國王學院裡 然後上面就寫了他那個很有名的那一首詩",
+    "context": "設有刻中文〈再別康橋〉的徐志摩詩碑"
   },
   {
     "name": "劍橋聖約翰學院",
@@ -86,8 +86,8 @@
     "lon": 0.117,
     "country": "英國",
     "region": "歐洲",
-    "quote": "你就要去聖約翰學院找金庸的金庸石",
-    "context": "金庸求學並留有對聯石碑"
+    "quote": "你就要去聖約翰學院找金庸的金庸石 所以在 2005 年金庸留下了一對對聯",
+    "context": "金庸晚年攻讀博士，留有對聯石碑"
   },
   {
     "name": "萊姆豪斯",
@@ -96,8 +96,8 @@
     "lon": -0.0353,
     "country": "英國",
     "region": "歐洲",
-    "quote": "倫敦的這個最多的華人其實聚集在今天的Limehouse",
-    "context": "倫敦最早的唐人街與港口區"
+    "quote": "今天的 Limehouse 是在倫敦的東邊這個地方它就在靠近泰晤士河那邊全部都是倉庫",
+    "context": "倫敦最早唐人街，泰晤士河畔倉庫區"
   },
   {
     "name": "傑拉德街唐人街",
@@ -106,8 +106,8 @@
     "lon": -0.1318,
     "country": "英國",
     "region": "歐洲",
-    "quote": "叫Jerrod Street那當時政府可能意識到",
-    "context": "蘇活區內現今的倫敦唐人街"
+    "quote": "它沒有住戶 大部分的人都是像是來工作一樣 上面有很多很多的餐廳",
+    "context": "蘇活區內現今唐人街，餐廳多但無住戶"
   },
   {
     "name": "科林代爾",
@@ -116,8 +116,8 @@
     "lon": -0.25,
     "country": "英國",
     "region": "歐洲",
-    "quote": "很多人喜歡聚集在一個地方叫Colendale",
-    "context": "華人聚居的倫敦郊區"
+    "quote": "很多人喜歡聚集在一個地方叫 Colindale 因為是比較遠大家可以買到比較大的房子",
+    "context": "華人聚居的倫敦郊區，房子較大"
   },
   {
     "name": "利物浦港",
@@ -126,8 +126,8 @@
     "lon": -2.9916,
     "country": "英國",
     "region": "歐洲",
-    "quote": "Liverpool是當時一個很大的港口",
-    "context": "早期華人登陸港口，1946年事件發生地"
+    "quote": "因為 Liverpool 是當時一個很大的港口 那它銜接很多世界各地的大船隻 所以那華人就開始聚落在 Liverpool",
+    "context": "早期華人登陸港口，1945–46年事件發生地"
   },
   {
     "name": "佛光山倫敦分院",
@@ -136,8 +136,8 @@
     "lon": -0.143,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在倫敦市中心有一條街叫Margaret Street靠近牛津街那邊",
-    "context": "舊圖書館改建的華人佛寺"
+    "quote": "它是一個老的圖書館改造的 就是一個有點像氣質的圖書館改造的 修得漂漂亮亮的這樣子",
+    "context": "瑪格麗特街舊圖書館改建的華人佛寺"
   },
   {
     "name": "倫敦大學學院",
@@ -146,7 +146,7 @@
     "lon": -0.134,
     "country": "英國",
     "region": "歐洲",
-    "quote": "讓他們到了倫敦的倫敦大學UCL大學就是偷偷去留學這樣子",
+    "quote": "不同的宗教信仰不同的宗族都可以進這個學校 所以因此也讓這個長州五傑能夠順利的進來這樣子留學這樣子",
     "context": "長州五傑留學處，設有紀念碑"
   },
   {
@@ -156,8 +156,8 @@
     "lon": -0.0885,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在英格蘭銀行裡面還有一個文物和這個長州五節有幹",
-    "context": "收藏長州五傑兌換日幣的紀錄"
+    "quote": "裡面就有當時這個長州五傑來兌換錢的支票 當初換錢的支票居然還保留到現在",
+    "context": "收藏長州五傑兌換日幣的本票"
   },
   {
     "name": "格林威治",
@@ -166,8 +166,8 @@
     "lon": -0.0077,
     "country": "英國",
     "region": "歐洲",
-    "quote": "像格里尼茨那邊受到近代的海軍訓練",
-    "context": "日本海軍學習英國海軍之處"
+    "quote": "很多人也來了這個英國的海軍像格林威治那邊受到近代的海軍訓練 所以很多的這個日本的這個海軍的設計",
+    "context": "日本人來此受近代英國海軍訓練"
   },
   {
     "name": "海德公園",
@@ -176,19 +176,19 @@
     "lon": -0.1657,
     "country": "英國",
     "region": "歐洲",
-    "quote": "日本在這個倫敦在海德公園的另外一個角落辦了一個日本原意展",
-    "context": "1910年日英博覽會場地",
+    "quote": "所以在這個 1910 年的時候日本在這個倫敦海德公園的另外一個角落辦了一個日本園藝展大展這樣子",
+    "context": "1910年日本園藝大展舉辦地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Aerial_view_of_Hyde_Park.jpg/330px-Aerial_view_of_Hyde_Park.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "邱園日式勅使門",
-    "name_en": "Chokushimon, Kew Gardens",
+    "name": "邱園敕使門",
+    "name_en": "Chokushi-mon, Kew Gardens",
     "lat": 51.4787,
     "lon": -0.2956,
     "country": "英國",
     "region": "歐洲",
-    "quote": "現在還留在倫敦的Q Garden裡面",
-    "context": "仿京都西本願寺門的日本庭園之門"
+    "quote": "這個敕使之門其實是仿造一個 在日本京都的西本願寺大門的一個複製",
+    "context": "仿京都西本願寺大門，1910年展後留存"
   },
   {
     "name": "日本館",
@@ -197,18 +197,18 @@
     "lon": -0.1916,
     "country": "英國",
     "region": "歐洲",
-    "quote": "所以他們在那裡也成立了一個日本中心叫Japan House",
-    "context": "肯辛頓高街的日本文化展示中心"
+    "quote": "那這個 Japan House 就有不定期非常高水準的日本工藝展覽 策展得非常非常棒",
+    "context": "肯辛頓大街的日本工藝展覽與文化中心"
   },
   {
-    "name": "皇家阿爾伯特音樂廳",
+    "name": "皇家亞伯特音樂廳",
     "name_en": "Royal Albert Hall",
     "lat": 51.501,
     "lon": -0.1774,
     "country": "英國",
     "region": "歐洲",
-    "quote": "所以在我們倫敦的亞伯特廳就辦了一個這個日本相鋪",
-    "context": "舉辦大相撲倫敦巡演"
+    "quote": "所以都是他們最高段的相撲選手來比賽這樣子然後一席難求 一張票超貴隨便就破一兩萬台幣這樣子",
+    "context": "相撲睽違30多年重返倫敦的比賽場地"
   },
   {
     "name": "溫莎城堡",
@@ -217,7 +217,7 @@
     "lon": -0.6044,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在我們的這個溫莎堡其實有一幅他的畫像",
+    "quote": "可是很有趣就是在我們的這個溫莎堡 其實有一幅她的畫像",
     "context": "收藏沈福宗畫像",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Windsor_Castle_at_Sunset_-_Nov_2006.jpg/330px-Windsor_Castle_at_Sunset_-_Nov_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -228,18 +228,18 @@
     "lon": -1.254,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在牛津的圖書館在Bowden Library有他寫的幾張翻譯文件",
-    "context": "收藏沈福宗十二星座手稿"
+    "quote": "在 Bodleian Library 有他寫的幾張翻譯文件 然後我最喜歡的一張是上面寫著十二星座",
+    "context": "收藏沈福宗翻譯的十二星座手稿"
   },
   {
-    "name": "臺南歷史博物館",
+    "name": "國立臺灣歷史博物館",
     "name_en": "National Museum of Taiwan History",
-    "lat": 23.0386,
-    "lon": 120.1136,
-    "country": "臺灣",
+    "lat": 23.0584,
+    "lon": 120.2349,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "在我們臺南的那個歷史博物館在第一櫃臺南就有他的那一本書",
-    "context": "藏有假臺灣人撰寫的《福爾摩沙》"
+    "quote": "雖然倫敦沒有立刻有他的遺跡可是你如果在我們台南的那個歷史博物館在第一櫃 台南 就有他的那一本書",
+    "context": "展出假台灣人撰寫的福爾摩沙著作"
   },
   {
     "name": "利物浦華人事件紀念碑",
@@ -248,7 +248,17 @@
     "lon": -2.993,
     "country": "英國",
     "region": "歐洲",
-    "quote": "在Levelpool港口這邊就有一個華人的事件的道歉紀念碑",
-    "context": "紀念1946年遭驅逐華人海員"
+    "quote": "所以在這個 2006 年在 Liverpool 港口這邊 就有一個華人的事件的道歉紀念碑",
+    "context": "2006年設於港口，為華人遭流放事件致歉"
+  },
+  {
+    "name": "日本駐英國大使館",
+    "name_en": "Embassy of Japan in the United Kingdom",
+    "lat": 51.5067,
+    "lon": -0.1438,
+    "country": "英國",
+    "region": "歐洲",
+    "context": "展出日本人在英國辦文化活動的歷史",
+    "quote": "我們在日本倫敦的日本大使館 他們有展一系列的日本人在英國辦的各種活動 文化活動"
   }
 ]

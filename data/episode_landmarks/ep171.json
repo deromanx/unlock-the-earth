@@ -6,17 +6,17 @@
     "lon": -89.623,
     "country": "瓜地馬拉",
     "region": "美洲",
-    "quote": "萬裡馬拉最大的考古遺址是蒂卡爾",
+    "quote": "瓜地馬拉最大的考古遺址是提卡爾 那提卡爾我們一般認為 它可能有個 5 到 10 萬人住在那個城市",
     "context": "瓜地馬拉最大瑪雅遺址，曾被卡拉科擊敗"
   },
   {
-    "name": "卡拉科遺址",
+    "name": "卡拉科爾",
     "name_en": "Caracol",
     "lat": 16.764,
     "lon": -89.116,
     "country": "貝里斯",
     "region": "美洲",
-    "quote": "在他的麻雅的地區有一個叫卡拉庫的遺址",
+    "quote": "其實貝里斯也可以提供一個很巨大的馬雅城邦 在他的 Maya Mountain 的地區有一個叫 Caracol 的遺址",
     "context": "貝里斯巨大瑪雅城邦，擊敗蒂卡爾，英國王室造訪"
   },
   {
@@ -26,27 +26,27 @@
     "lon": -89.069,
     "country": "貝里斯",
     "region": "美洲",
-    "quote": "貝離斯西部的第一大城叫Saint Ignatium",
+    "quote": "貝里斯西部的第一大城叫 San Ignacio 它就在 San Ignacio 外面的 就是城旁邊的一個山坡上",
     "context": "貝里斯西部大城，旁邊山坡即作者考古遺址"
   },
   {
     "name": "ATM洞穴",
     "name_en": "Actun Tunichil Muknal",
-    "lat": 17.112,
-    "lon": -88.866,
+    "lat": 17.13,
+    "lon": -88.8658,
     "country": "貝里斯",
     "region": "美洲",
-    "quote": "有一個叫ATM ATM CAVE",
+    "quote": "然後 ATM Cave 裡面就是古代馬雅人其實會把人帶到那裡面活人獻祭",
     "context": "瑪雅活人獻祭洞穴遺址，需涉水進入"
   },
   {
-    "name": "貝爾莫潘",
+    "name": "貝爾墨潘",
     "name_en": "Belmopan",
     "lat": 17.251,
     "lon": -88.759,
     "country": "貝里斯",
     "region": "美洲",
-    "quote": "我要去他們首都就是Belmopan",
+    "quote": "然後我要去他們首都 就是貝爾墨潘 然後就停在貝爾墨潘",
     "context": "貝里斯首都，作者在巴士上見聞辣醬趣事"
   },
   {
@@ -56,7 +56,7 @@
     "lon": -87.535,
     "country": "貝里斯",
     "region": "美洲",
-    "quote": "所以大藍洞啊就是海有海要遺跡有遺跡",
+    "quote": "就是海有海要有遺跡有遺跡 沒錯 所以你在台灣看到的貝里斯活動他們都會有大藍洞啊",
     "context": "貝里斯自然美景象徵，常用於觀光宣傳"
   }
 ]

@@ -1,33 +1,33 @@
 [
   {
-    "name": "學院美術館",
+    "name": "佛羅倫斯學院美術館",
     "name_en": "Galleria dell'Accademia",
     "lat": 43.7776,
     "lon": 11.2589,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "佛羅倫斯有一個學院美術館",
+    "quote": "佛羅倫斯有一個學院美術館 那學院美術館裡面有大衛像",
     "context": "館內大衛像尺度震撼，用來說明親身體驗空間的重要"
   },
   {
     "name": "拉圖雷特修道院",
     "name_en": "Sainte Marie de La Tourette",
-    "lat": 45.784,
-    "lon": 4.6376,
+    "lat": 45.8194,
+    "lon": 4.6236,
     "country": "法國",
     "region": "歐洲",
-    "quote": "那些地方叫做拉圖雷特修道院",
-    "context": "柯比意晚期代表作，混凝土方盒修道院與色彩光線設計",
+    "quote": "它跟你習慣看到的修道院非常不一樣 它的外觀就是一個四方形的水泥盒子",
+    "context": "科比意晚期代表作，混凝土方盒修道院與色彩光線設計，可入住",
     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d8/Sainte_Marie_de_La_Tourette_2007.jpg/330px-Sainte_Marie_de_La_Tourette_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "艾沃（Éveux）",
     "name_en": "Éveux",
-    "lat": 45.7857,
-    "lon": 4.6383,
+    "lat": 45.824,
+    "lon": 4.619,
     "country": "法國",
     "region": "歐洲",
-    "quote": "一個叫做Eveux的小鎮",
+    "quote": "然後你就是隨著那個小鎮的那種石板路慢慢地往上爬 你就越走越到鄉下 就越走越偏僻",
     "context": "拉圖雷特修道院所在的里昂西北小鎮"
   },
   {
@@ -37,7 +37,7 @@
     "lon": 2.1744,
     "country": "西班牙",
     "region": "歐洲",
-    "quote": "譬如說我看聖家堂",
+    "quote": "所以其實聖家堂它全部的元素 你其實可以去找一些資料 它其實都是可能是神的故事",
     "context": "高第作品，以表現對神的信仰為首要，人的行為次之",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/SF_maig_2_cropped.jpg/330px-SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -46,9 +46,9 @@
     "name_en": "Taipei Performing Arts Center",
     "lat": 25.0879,
     "lon": 121.5249,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "臺北的建壇站有一棟叫做表演藝術中心",
+    "quote": "有一棟叫做表演藝術中心 那一個就是 Rem Koolhaas 設計的",
     "context": "庫哈斯設計，用來介紹威尼斯建築雙年展策展人",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Taipei_Performing_Arts_Center_07.23_%282%29.jpg/330px-Taipei_Performing_Arts_Center_07.23_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -59,7 +59,7 @@
     "lon": 12.3562,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "意大利要舉行那個建築雙年展",
+    "quote": "義大利要舉行建築雙年展 它是每兩年會有一次建築雙年展",
     "context": "旅程動機之一，在威尼斯停留較多天看展"
   },
   {
@@ -69,7 +69,47 @@
     "lon": 110.3695,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "爪哇島中部的一個算是一個古城",
+    "quote": "大概傍晚的時候街上已經充滿了人這樣 就是它完全擠到你完全不能動這樣",
     "context": "傍晚街道擁擠，說明旅人與當地人心境差異"
+  },
+  {
+    "name": "科比意之墓",
+    "name_en": "Tombe de Le Corbusier",
+    "lat": 43.7609,
+    "lon": 7.4655,
+    "country": "法國",
+    "region": "歐洲",
+    "context": "科比意自己設計的簡潔水泥塊墓，靠雜貨店老闆娘指路才找到",
+    "quote": "那他的墳墓其實也很有趣 它其實就是一塊水泥塊上面呢"
+  },
+  {
+    "name": "羅克布呂訥-卡普馬丹",
+    "name_en": "Roquebrune-Cap-Martin",
+    "lat": 43.7633,
+    "lon": 7.4706,
+    "country": "法國",
+    "region": "歐洲",
+    "context": "科比意墓所在的南法小鎮，地中海風情，居民熱情",
+    "quote": "真的說非常非常漂亮 就是地中海大家想像的地中海的風情在那邊就是 全部實現"
+  },
+  {
+    "name": "廊香教堂",
+    "name_en": "Notre-Dame du Haut, Ronchamp",
+    "lat": 47.7044,
+    "lon": 6.6206,
+    "country": "法國",
+    "region": "歐洲",
+    "context": "科比意名作，位置偏僻，來賓搭錯火車只看到一眼",
+    "quote": "叫做廊香教堂 他也是在一個窮鄉僻壤的地方"
+  },
+  {
+    "name": "荷蘭國家博物館",
+    "name_en": "Rijksmuseum",
+    "lat": 52.36,
+    "lon": 4.8852,
+    "country": "荷蘭",
+    "region": "歐洲",
+    "context": "阿姆斯特丹行程看到最後一刻，四人背包狂奔趕火車",
+    "quote": "然後我們就從國家美術館 就看到四個男生然後背著大包包然後一路從國家美術館這樣跑到火車站"
   }
 ]

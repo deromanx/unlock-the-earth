@@ -1,13 +1,13 @@
 [
   {
-    "name": "馬斯克特國際機場",
+    "name": "馬斯喀特國際機場",
     "name_en": "Muscat International Airport",
     "lat": 23.593,
     "lon": 58.284,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "我們就是在馬斯克機場抵達",
-    "context": "抵達阿曼的第一站，燈光與地毯給人豪華印象",
+    "quote": "我們就是在馬斯喀特機場抵達 然後 它機場超大超華麗很像很豪華的飯店",
+    "context": "抵達第一站，燈光講究、鋪沙色地毯，像豪華飯店",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Aerial_view_of_Muscat_International_Airport_%28Ank_Kunar%2C_Infosys_Limited%29_02.jpg/330px-Aerial_view_of_Muscat_International_Airport_%28Ank_Kunar%2C_Infosys_Limited%29_02.jpg"
   },
   {
@@ -17,8 +17,8 @@
     "lon": 59.529,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "我們那時候從馬斯克拉要前往那個海灣的城市叫 Sur",
-    "context": "海灣城市，車子拋錨後前往，登上碉堡俯瞰"
+    "quote": "像我們在 Sur 那個城市的碉堡往下看的時候就是 它那邊就是也是海跟那個城市的交界",
+    "context": "海灣城市，前往途中車子拋錨；登碉堡可俯瞰海、跨海大橋與房子"
   },
   {
     "name": "瓦希巴沙漠",
@@ -27,8 +27,8 @@
     "lon": 58.8,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "就是 Wahiba 沙漠",
-    "context": "住貝都因營地、拍婚紗、騎駱駝、看星空"
+    "quote": "就是 Wahiba 沙漠 然後我們這次去沙漠的重點就是要拍婚紗",
+    "context": "住貝都因人營地，拍婚紗、騎駱駝、看星空"
   },
   {
     "name": "尼茲瓦",
@@ -37,8 +37,8 @@
     "lon": 57.53,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "往他們的算第二大城也是以前的首都叫 Nizwa",
-    "context": "古城，有夜市、堡壘與咖啡廳，停留數日",
+    "quote": "然後那天晚上我們就去 Nizwa 古城逛 就發現他們有夜市耶",
+    "context": "第二大城、舊首都，古城夜市很像台灣小夜市",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Nizwa_%287%29.jpg/330px-Nizwa_%287%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -48,18 +48,18 @@
     "lon": 57.531,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "最後就還有去它的 Nizwa Fort 就是那個堡壘那個也很值得去",
-    "context": "規模大於馬斯喀特城堡，每天有傳統歌舞表演"
+    "quote": "你一定要選一個我會建議你去 Nizwa 的那個堡 它的規模大很多 然後裡面的展品也都蠻豐富的",
+    "context": "規模大於馬斯喀特的堡，展品豐富，每天有傳統歌舞表演"
   },
   {
     "name": "阿曼跨越時空博物館",
     "name_en": "Oman Across Ages Museum",
-    "lat": 22.795,
-    "lon": 57.527,
+    "lat": 22.7781,
+    "lon": 57.5575,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "有一個是新蓋的那個國家歷史博物館",
-    "context": "建築壯麗的現代博物館，展示阿曼歷史"
+    "quote": "對但是它是一個平房就是一樓 可是它的建築的光影變化跟那個幾何的設計是非常的壯麗",
+    "context": "新蓋的國家歷史博物館，光影與幾何設計壯麗，展品可觸摸"
   },
   {
     "name": "馬納",
@@ -68,39 +68,39 @@
     "lon": 57.527,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "它叫做 Manah",
+    "quote": "隔天我們就是去了 Nizwa 南邊有一個城市可是比較不是大城市那種 那它叫做 Manah",
     "context": "Nizwa 南邊小城，國家歷史博物館所在地"
   },
   {
-    "name": "巴赫拉小鎮",
+    "name": "巴赫拉",
     "name_en": "Bahla",
     "lat": 22.964,
     "lon": 57.305,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "巴勒哈小鎮",
-    "context": "購買彎刀、咖啡廳位於老宅區，像迪化街",
+    "quote": "然後我們今天的那個咖啡廳它是 地板是鋪地毯是席地而坐就很阿拉伯式的那種 就覺得超級漂亮的很可愛",
+    "context": "歷史小鎮，買到銅製彎刀；老宅區咖啡廳席地而坐、番紅花拿鐵",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Bahla_Fort.jpg/330px-Bahla_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "米斯法特阿布里恩",
+    "name": "米斯法特阿布里因",
     "name_en": "Misfat Al Abriyyin",
     "lat": 23.125,
     "lon": 57.268,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "他們以前的傳統住宿在那邊它就是在大岩石的那個山壁",
-    "context": "山城，傳統巖洞住宅改民宿，有健行步道與灌溉系統"
+    "quote": "他們以前的傳統住宿在那邊它就是在大岩石的那個山壁 就會直接鑿洞就住在那個山壁",
+    "context": "綠洲山城，山壁鑿洞的傳統住宅改民宿，健行步道多"
   },
   {
-    "name": "廢棄城鎮（哈拉特・巴尼・米斯法特）",
-    "name_en": "Old Birkat Al Mouz",
+    "name": "廢棄城鎮",
+    "name_en": "",
     "lat": 22.87,
     "lon": 57.52,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "然後它是一個廢棄的城鎮",
-    "context": "內戰後被毀的廢墟，旁有山與完整清真寺"
+    "quote": "可是因為很壯麗的點是它這邊你現在眼前看的是廢墟 但它在遠處其實又有高山 然後之後在右邊是完整的清真寺",
+    "context": "內戰後被毀的廢墟，遠處有高山、旁有完整清真寺"
   },
   {
     "name": "西卜",
@@ -109,8 +109,8 @@
     "lon": 58.189,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "有在經過 Moscow 旁邊的一個城市叫 Siebe",
-    "context": "有極簡現代清真寺，光影設計令人驚豔"
+    "quote": "清真寺它是蓋的跟傳統的清真寺蠻不一樣的 它沒有傳統清真寺那個很像阿拉伯的那個尖尖的那個 沒有尖塔 它是做得比較極簡",
+    "context": "極簡無尖塔的現代清真寺，光影設計驚豔；有批發價紀念品總店"
   },
   {
     "name": "蘇丹卡布斯大清真寺",
@@ -119,8 +119,8 @@
     "lon": 58.384,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "我們回到首都的時候有去他們的那個大清真寺",
-    "context": "紀念品店可議價，價格比外面便宜",
+    "quote": "而且那個剛剛說的市區的大清真寺它的那個紀念品店的紀念品 一般我們都會覺得感覺會比較貴 但是其實比外面還要便宜",
+    "context": "官方紀念品店可議價，價格比外面便宜",
     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5b/Sultan_Qaboos_Grand_Mosque_RB.jpg/330px-Sultan_Qaboos_Grand_Mosque_RB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -130,8 +130,8 @@
     "lon": 58.567,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "我們就有先去中央市場然後買好會員整套的阿福",
-    "context": "首日購買傳統服飾阿袍與帽子的市場"
+    "quote": "那個 Wayne 我們就有先去中央市場然後買好 Wayne 整套的阿服就是阿袍啊 然後阿曼帽子啊",
+    "context": "首日在中央市場購買阿袍與阿曼帽子"
   },
   {
     "name": "夏布峽谷",
@@ -140,7 +140,29 @@
     "lon": 59.236,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "一個叫 wadi shop 的地方",
-    "context": "最後一站，步行四十分鐘的溯溪與瀑布景點"
+    "quote": "對沒錯就是有機會一定要去因為那邊水很清澈 它不是那個海水就是你喝起來不會鹹 它是有點像山泉水吧",
+    "context": "最後一站，步行約四十分鐘進入，溪水清澈可爬瀑布跳水"
+  },
+  {
+    "name": "馬斯喀特",
+    "name_en": "Muscat",
+    "lat": 23.588,
+    "lon": 58.383,
+    "country": "阿曼",
+    "region": "亞洲",
+    "context": "首都，路面絲滑、城市乾淨多色彩，一邊海一邊大岩石；最後四天停留",
+    "quote": "你也會覺得它整個城市比較乾淨然後跟顏色比較多 比如說建築物會有不同種顏色",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Al_Alam_Palace.jpg/330px-Al_Alam_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "索科特拉島",
+    "name_en": "Socotra",
+    "lat": 12.5,
+    "lon": 53.9,
+    "country": "葉門",
+    "region": "亞洲",
+    "context": "葉門的龍血島，有龍血樹；須從葉門首都機場飛，最後未去",
+    "quote": "對但其實葉門原本也會蠻想去因為葉門有一個龍血島 就上面有那個龍血樹",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Socotra_satview.jpg/330px-Socotra_satview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

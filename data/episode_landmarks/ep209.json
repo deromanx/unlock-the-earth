@@ -6,18 +6,18 @@
     "lon": -72.545,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "我們花了五天的時間從Cuzco走到馬丘比丘",
-    "context": "徒步印加古道五天抵達馬丘比丘，本集旅程重點"
+    "quote": "秘魯大部分人去秘魯當然第一個一定是想說馬丘比丘 然後還有古老的印加遺址們",
+    "context": "從庫斯科徒步五天四夜抵達，本集旅程重點"
   },
   {
-    "name": "印加古道",
-    "name_en": "Inca Trail",
-    "lat": -13.215,
-    "lon": -72.5,
+    "name": "薩爾坎泰步道",
+    "name_en": "Salkantay Trek",
+    "lat": -13.342,
+    "lon": -72.553,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "我們徒步了85公里",
-    "context": "從庫斯科徒步五天，最高海拔4600公尺"
+    "quote": "徒步我們徒步了 85 公里 超級久徒步了 5 天 然後海拔從 4600 最高 4600 然後最低到 1000 多",
+    "context": "徒步85公里走五天，最高海拔4600公尺，從雪山走到叢林"
   },
   {
     "name": "庫斯科",
@@ -26,18 +26,18 @@
     "lon": -71.967,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "然後我們就從Cuzco開始走",
-    "context": "印加古道徒步起點"
+    "quote": "因為我們花了五天的時間 從 Cusco 走到馬丘比丘",
+    "context": "徒步前往馬丘比丘的起點"
   },
   {
-    "name": "萬那比丘山",
+    "name": "瓦納比丘",
     "name_en": "Huayna Picchu",
     "lat": -13.157,
     "lon": -72.547,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "我們之後還有去爬玩那比丘",
-    "context": "登上馬丘比丘旁的山俯瞰遺址"
+    "quote": "然後我們最後還有去爬瓦納比丘就是在馬丘比丘旁邊的山 然後我們就爬到最上面去看馬丘比丘",
+    "context": "馬丘比丘旁的山，爬上山頂俯瞰遺址"
   },
   {
     "name": "亞馬遜雨林",
@@ -46,8 +46,8 @@
     "lon": -69.2,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "大概四天三夜",
-    "context": "包場式雨林行程，參訪原住民",
+    "quote": "就是有點像是你真的親眼看到 你在國家地理頻道才會看到的景色 所以我就覺得其實蠻震撼",
+    "context": "淡季意外包場四天三夜，參訪原住民生活，星空難忘",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Amazon_rainforest.jpg/330px-Amazon_rainforest.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -57,18 +57,18 @@
     "lon": -71.537,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "叫阿里吉巴",
-    "context": "火山灰建成的白色之城，三座火山環繞"
+    "quote": "它很漂亮它是白色之城 就它建築都是白色 因為它都是用那個火山灰蓋的",
+    "context": "以火山灰建造的白色之城，三座火山環繞"
   },
   {
-    "name": "阿雷基帕周邊火山",
-    "name_en": "Volcano near Arequipa",
-    "lat": -16.23,
-    "lon": -71.41,
+    "name": "米斯蒂火山",
+    "name_en": "El Misti",
+    "lat": -16.294,
+    "lon": -71.409,
     "country": "秘魯",
     "region": "美洲",
-    "quote": "一路爬到5822公尺",
-    "context": "攀登近5800公尺火山，遭導遊拋下"
+    "quote": "然後從 4700 然後一路爬到 5822 公尺 然後那個真的是超冷 因為大概只有可能應該是負十幾度吧",
+    "context": "凌晨攻頂5822公尺，下山時遭導遊拋下"
   },
   {
     "name": "拉巴斯",
@@ -77,8 +77,8 @@
     "lon": -68.119,
     "country": "玻利維亞",
     "region": "美洲",
-    "quote": "我們在首都的拉巴斯我們待了兩週",
-    "context": "在玻利維亞首都停留兩週，進行各種挑戰"
+    "quote": "我們在首都的拉巴斯我們待了兩週 在拉巴斯待兩週 我史上從來沒有聽過有人在拉巴斯待兩週",
+    "context": "在首都待了兩週，遇上大罷工又多留幾天"
   },
   {
     "name": "死亡公路",
@@ -87,8 +87,8 @@
     "lon": -67.79,
     "country": "玻利維亞",
     "region": "美洲",
-    "quote": "死亡公路是他的official name",
-    "context": "騎單車下坡，驚險萬分"
+    "quote": "因為那條公路是玻利維亞以前的 鄉村開往市區的一條路 然後每年都會死幾百個人",
+    "context": "雨中騎單車從海拔4700下到1700，曾走錯路落單"
   },
   {
     "name": "阿塔卡馬沙漠",
@@ -97,8 +97,8 @@
     "lon": -69.133,
     "country": "智利",
     "region": "美洲",
-    "quote": "自立北邊的那個阿塔嘎瑪沙漠",
-    "context": "觀星、租越野腳踏車探索沙漠",
+    "quote": "之後我們就去智利最上智利北邊的那個 Atacama 沙漠 我們先到那個全世界最乾的地方",
+    "context": "全世界最乾之地，觀星、騎越野腳踏車、鹽湖漂浮",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Atacama.png/330px-Atacama.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -108,8 +108,8 @@
     "lon": -58.382,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "我們去不運動在伊麗絲的時候我們有去跟當地人學Tango",
-    "context": "體驗探戈舞會與眼神邀舞文化",
+    "quote": "我們去 Buenos Aires 的時候我們有去跟當地人學 tango 當地人的 tango party 學",
+    "context": "參加當地探戈舞會，認識用眼神邀舞的文化",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Puerto_Madero%2C_Buenos_Aires_%2840689219792%29_%28cropped%29.jpg/330px-Puerto_Madero%2C_Buenos_Aires_%2840689219792%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -119,8 +119,8 @@
     "lon": -54.436,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "伊瓜書就是它是世界上最寬的瀑布",
-    "context": "震撼的大瀑布，可順道一日遊巴西"
+    "quote": "伊瓜蘇 就是它是世界上最寬的瀑布 就從阿根廷一路到巴西都有",
+    "context": "世界最寬的瀑布，可搭船體驗沖瀑，也能一日遊巴西"
   },
   {
     "name": "魔鬼咽喉",
@@ -129,7 +129,17 @@
     "lon": -54.444,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "那個時候魔鬼咽喉被沖斷",
-    "context": "步道遭沖毀後重建，剛啟用時造訪"
+    "quote": "然後那時候我們很幸運那個時候魔鬼咽喉被沖斷 因為雨太大 就被沖斷",
+    "context": "豪雨沖斷後花一年重建，剛蓋好時造訪"
+  },
+  {
+    "name": "瓦伊納波托西山",
+    "name_en": "Huayna Potosí",
+    "lat": -16.262,
+    "lon": -68.154,
+    "country": "玻利維亞",
+    "region": "美洲",
+    "context": "挑戰6088公尺雪攀，前一天有人罹難，寫好遺書後在5500公尺撤退",
+    "quote": "我們就去挑戰 6088 公尺的雪山 所以它是要雪攀 就是爬在雪上 它到 5200 之後都是雪"
   }
 ]

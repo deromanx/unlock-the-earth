@@ -6,8 +6,8 @@
     "lon": 74.573,
     "country": "巴基斯坦",
     "region": "亞洲",
-    "quote": "有一個非常非常有名,就是一個那個降旗典禮",
-    "context": "印巴邊境降旗儀式,軍人踢正步,險遇司機騷擾的起點"
+    "quote": "軍人他們在降旗的時候會互相 battle 就是他們會踢正步會踢到大概額頭這麼高",
+    "context": "印巴邊境降旗儀式，軍人踢正步，險遇司機騷擾的起點"
   },
   {
     "name": "拉合爾",
@@ -16,8 +16,8 @@
     "lon": 74.351,
     "country": "巴基斯坦",
     "region": "亞洲",
-    "quote": "我是從馬來西亞飛進去的,到的城市叫做拉荷爾",
-    "context": "旅程起點,遭遇司機危險事件的城市",
+    "quote": "有差有差就是我想提到就是我是從馬來西亞飛進去的 到的城市叫做拉合爾 拉合爾也是米卡的起點",
+    "context": "旅程起點，遭遇司機危險事件的城市",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Lahore_Fort_view_from_Baradari.jpg/330px-Lahore_Fort_view_from_Baradari.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -27,7 +27,7 @@
     "lon": 71.72,
     "country": "巴基斯坦",
     "region": "亞洲",
-    "quote": "我去了一個卡拉遜的一個山谷,它是一個秘境",
+    "quote": "它是一個完全不同人種不同的宗教 它不是伊斯蘭教他們是自己的宗教 後來還有它的語言也完全不一樣",
     "context": "擁有獨特宗教、服飾與長相的卡拉什族聚居山谷"
   },
   {
@@ -37,8 +37,8 @@
     "lon": 71.525,
     "country": "巴基斯坦",
     "region": "亞洲",
-    "quote": "叫做白沙瓦的城市",
-    "context": "靠近阿富汗邊界,槍械工廠與熱情款待的城市",
+    "quote": "在五天內我得到的最多幫助就是在白沙瓦 在相對於在拉合爾的不好經驗之外 在白沙瓦真的是像天堂一樣",
+    "context": "靠近阿富汗邊界，槍械工廠與熱情款待的城市",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Islamia_College_Peshawar_%28Public_Sector_University%29%2C_Khyber_Pakhtunkhwa%2C_Pakistan_cropped.jpg/330px-Islamia_College_Peshawar_%28Public_Sector_University%29%2C_Khyber_Pakhtunkhwa%2C_Pakistan_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -48,18 +48,18 @@
     "lon": 74.314,
     "country": "巴基斯坦",
     "region": "亞洲",
-    "quote": "就是北部的山區,就是吉爾吉特",
+    "quote": "後來我就到了 Gilgit 後來之後我就在北部的山區玩了一周",
     "context": "搭小螺旋槳飛機前往的北部山區據點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gilgit_City_a_View_from_Gilgit_serena_hotel.jpg/330px-Gilgit_City_a_View_from_Gilgit_serena_hotel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "罕薩",
+    "name": "罕薩谷地",
     "name_en": "Hunza Valley",
     "lat": 36.316,
     "lon": 74.65,
     "country": "巴基斯坦",
     "region": "亞洲",
-    "quote": "我們那時候在汪渣就遇到",
-    "context": "旅人聚集的北部山谷,與德國旅伴相遇處"
+    "quote": "因為那邊你知道太小了 可是我們那時候在 Hunza 就遇到後來那時候我就",
+    "context": "與德國旅伴在同一旅館巧遇之處"
   }
 ]

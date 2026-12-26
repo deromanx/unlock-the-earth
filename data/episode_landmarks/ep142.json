@@ -4,9 +4,9 @@
     "name_en": "Nangan, Matsu",
     "lat": 26.158,
     "lon": 119.951,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "馬祖的話南竿的話它算是一個就是馬祖的行政中心",
+    "quote": "那馬祖的話南竿的話它算是一個就是馬祖的行政中心 那所有重要的機關其實都在南竿這個地方",
     "context": "作者服役之地，馬祖行政中心與主要敘事場域"
   },
   {
@@ -14,19 +14,19 @@
     "name_en": "Beigan, Matsu",
     "lat": 26.224,
     "lon": 119.998,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "北竿的話因為我也只有去過一次",
-    "context": "透過眷探計劃造訪，介紹板裡與芹壁"
+    "quote": "然後北竿的話因為我也只有去過一次 那我只有去兩個地方就是坂里跟芹壁",
+    "context": "透過眷探計劃造訪，介紹坂里與芹壁"
   },
   {
     "name": "津沙村",
     "name_en": "Jinsha Village",
-    "lat": 26.1385,
-    "lon": 119.9425,
-    "country": "臺灣",
+    "lat": 26.137,
+    "lon": 119.915,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "金沙的話它其實就叫金沙村",
+    "quote": "那是我在南竿最喜歡的地方就是我當兵當到很幹很煩的時候我就一定會去這個地方",
     "context": "南竿最愛地點，閩東聚落與沙灘，療癒人心"
   },
   {
@@ -34,9 +34,9 @@
     "name_en": "Jieshou Village (Shanlong)",
     "lat": 26.1555,
     "lon": 119.9535,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "它就是馬祖的西門町",
+    "quote": "它就是馬祖的西門町 所以你要買東西要去山隴買 對對對我們剛到那邊的時候就是要採買各項物品就要去那邊買",
     "context": "南竿最熱鬧商圈，採買與小吃集中地"
   },
   {
@@ -44,9 +44,9 @@
     "name_en": "Shizi Market",
     "lat": 26.1555,
     "lon": 119.954,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "那邊有一個市場叫獅子市場",
+    "quote": "那裡面就是馬祖最大的市場還有賣青菜啊水果這類的東西 然後同時還有一些馬祖特有的小吃像這邊有鼎邊糊",
     "context": "馬祖最大市場，賣蔬果與地方小吃"
   },
   {
@@ -54,9 +54,9 @@
     "name_en": "Matsu Tianhou Temple (Magang)",
     "lat": 26.1535,
     "lon": 119.9235,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "這邊就是有一個最特色的東西就是馬祖的天后宮",
+    "quote": "可是後續這邊的人就是幫她在這邊建了一個衣冠塚 然後就說這個地方是馬祖顯靈的地方",
     "context": "馬祖地名由來，媽祖衣冠塚與巨大媽祖像"
   },
   {
@@ -64,39 +64,39 @@
     "name_en": "Matsu Sword Monument",
     "lat": 26.152,
     "lon": 119.9245,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "就是馬祖劍碑",
+    "quote": "就是它有一個轉角然後有插一支劍 然後上面寫馬祖兩個字",
     "context": "馬港轉角插劍並刻有「馬祖」的地標"
   },
   {
-    "name": "鐵板村",
-    "name_en": "Tieban Village",
-    "lat": 26.15,
-    "lon": 119.989,
-    "country": "臺灣",
+    "name": "仁愛村（鐵板）",
+    "name_en": "Ren'ai Village (Tieban)",
+    "lat": 26.146,
+    "lon": 119.941,
+    "country": "台灣",
     "region": "台灣",
     "quote": "南竿的話還有另外一個地方我也覺得蠻好玩就是鐵板",
-    "context": "北海坑道、大漢據點所在，也有名產繼餅"
+    "context": "在地人稱鐵板，北海坑道、大漢據點所在，有名蠣餅"
   },
   {
     "name": "北海坑道",
     "name_en": "Beihai Tunnel",
-    "lat": 26.152,
-    "lon": 119.993,
-    "country": "臺灣",
+    "lat": 26.1445,
+    "lon": 119.94,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "北海坑道跟大漢區點",
-    "context": "軍事坑道，現為賞藍眼淚勝地"
+    "quote": "因為坑道裡面非常非常的黑 那藍眼淚的話你要撥動它然後就會發亮 所以說坑道是一個最合適的一個地點",
+    "context": "停汽艇的軍事坑道，現為賞藍眼淚勝地"
   },
   {
     "name": "大漢據點",
     "name_en": "Dahan Stronghold",
-    "lat": 26.1465,
-    "lon": 119.9955,
-    "country": "臺灣",
+    "lat": 26.1435,
+    "lon": 119.944,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "還有另外一個大漢據點這就是軍事的設施就是開放給民眾去看看",
+    "quote": "然後還有另外一個大漢據點這就是軍事的設施就是開放給民眾去看看 然後我覺得風景也還算秀麗這樣子",
     "context": "開放參觀的軍事據點，設有大口徑火炮"
   },
   {
@@ -104,39 +104,39 @@
     "name_en": "Yuntai Mountain Military Intelligence Hall",
     "lat": 26.162,
     "lon": 119.951,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "一個就是雲台山軍情館",
-    "context": "南竿最高處觀測所，可遠眺對岸"
+    "quote": "對然後而且它裡面這個軍情館裡面是可以參觀的 然後它現在還是有士兵是在裡面駐守的",
+    "context": "南竿最高處觀測所，仍有駐軍，晴天可見對岸"
   },
   {
     "name": "勝利山莊",
     "name_en": "Victory Villa",
     "lat": 26.1495,
     "lon": 119.933,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我最推薦有一個景點叫勝利山莊",
+    "quote": "它是軍方的招待所 是真的你民眾只要申請就可以住 它是在一個山洞裡面",
     "context": "山洞內軍方招待所，有總統套房與歷史照片"
   },
   {
-    "name": "金沙至馬港戰備道",
+    "name": "津沙至馬港戰備道",
     "name_en": "Jinsha–Magang Coastal Military Road",
-    "lat": 26.145,
-    "lon": 119.934,
-    "country": "臺灣",
+    "lat": 26.143,
+    "lon": 119.92,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "從這個金沙一路走走到那個馬港的這條戰備道",
+    "quote": "那我也蠻推薦有一段路就是從這個金沙一路走走到那個馬港的這條戰備道 那條戰備道其實蠻舒服的",
     "context": "沿海岸徒步的水泥戰備道路"
   },
   {
-    "name": "板里大宅",
+    "name": "坂里大宅",
     "name_en": "Banli Mansion",
     "lat": 26.2245,
     "lon": 120.001,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "傳統閩東式的超大宅院叫做板裡大宅",
+    "quote": "坂里的話它其實是一個算是當地一個聚落啦 那當地有一個就是傳統閩東式的超大宅院叫做坂里大宅",
     "context": "北竿免費參觀的閩東大宅與宗祠"
   },
   {
@@ -144,19 +144,19 @@
     "name_en": "Baima Zunwang Temple",
     "lat": 26.224,
     "lon": 120.0,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "白馬大王的廟",
-    "context": "板裡的閩東信仰廟宇"
+    "quote": "然後坂里的話它這邊也有 就是馬祖很有名的這個 白馬大王的廟",
+    "context": "坂里的閩東信仰廟宇"
   },
   {
     "name": "芹壁村",
     "name_en": "Qinbi Village",
     "lat": 26.2285,
     "lon": 119.985,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "再來的話就是秦碧村了",
+    "quote": "然後那邊就是有少數幾戶住家然後剩下的都是一些咖啡廳什麼所以其實蠻適合坐在那邊喝咖啡放鬆放空",
     "context": "馬祖第一印象，閩東石屋聚落有地中海風情"
   },
   {
@@ -164,19 +164,19 @@
     "name_en": "Daqiu Island",
     "lat": 26.238,
     "lon": 120.021,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "就是大丘島",
-    "context": "梅花鹿棲息的無人島，居民已遷往北竿"
+    "quote": "對大坵應該大家都很有名就是上面有一些梅花鹿 然後這些梅花鹿也不是原生的是後來聽說有人放養在上面的",
+    "context": "放養梅花鹿的小島，昔日居民已遷往北竿"
   },
   {
-    "name": "赤鳥咖啡",
-    "name_en": "Chiwu Cafe (Bunker Cafe)",
+    "name": "刺鳥咖啡",
+    "name_en": "",
     "lat": 26.17,
     "lon": 119.943,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "它其實就是以前的碉堡去改建的咖啡廳啦",
+    "quote": "那我那個時候當兵的時候它是可以就是非預約式的它其實就是以前的碉堡去改建的咖啡廳啦",
     "context": "碉堡改建的文青咖啡廳，景色優美"
   },
   {
@@ -184,10 +184,20 @@
     "name_en": "Kinmen",
     "lat": 24.449,
     "lon": 118.377,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我非常喜歡金門啊",
+    "quote": "一來就是因為金門它其實可以看的點真的很多 而且金門比我想像中的大很多耶",
     "context": "與馬祖對比，有軍事氛圍並可望對岸廈門",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kinmen_Montage.png/330px-Kinmen_Montage.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "馬港（馬祖村）",
+    "name_en": "Magang (Matsu Village)",
+    "lat": 26.15,
+    "lon": 119.927,
+    "country": "台灣",
+    "region": "台灣",
+    "context": "南竿西側聚落，有天后宮、劍碑與繼光餅雞排",
+    "quote": "那我比較常去的是馬港 馬港的話其實就是地圖上看到的馬祖村"
   }
 ]

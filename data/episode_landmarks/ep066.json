@@ -1,22 +1,22 @@
 [
   {
-    "name": "海雲臺",
+    "name": "海雲台",
     "name_en": "Haeundae Beach",
     "lat": 35.1587,
     "lon": 129.1604,
-    "country": "韓國",
+    "country": "南韓",
     "region": "亞洲",
-    "quote": "我大概我住在釜山是住海雲臺那個區域",
+    "quote": "然後海雲台它不像是鬧區一樣它比較像是海水浴場 但是那邊同時又有很多的店家然後有很多的商店街可以逛",
     "context": "釜山代表性海水浴場與住宿區，沿海步道、咖啡廳林立"
   },
   {
     "name": "The Bay 101",
     "name_en": "The Bay 101",
-    "lat": 35.1553,
-    "lon": 129.1245,
-    "country": "韓國",
+    "lat": 35.1563,
+    "lon": 129.1522,
+    "country": "南韓",
     "region": "亞洲",
-    "quote": "叫做Le Bay 101",
+    "quote": "它就是後面是一大片的那種市景 然後剛好它下面有一個湖 然後就等於說市景倒映那個湖有點海市蜃樓很漂亮",
     "context": "孔劉拍廣告而爆紅的夜景景點，當地人也愛去"
   },
   {
@@ -24,9 +24,9 @@
     "name_en": "Jagalchi Market",
     "lat": 35.0967,
     "lon": 129.0306,
-    "country": "韓國",
+    "country": "南韓",
     "region": "亞洲",
-    "quote": "他們那邊有一個加嘎雞市場",
+    "quote": "然後它就是會直接就是有一棟市場 它有點像代客料理的方式就是你直接在一樓選你要哪一隻螃蟹",
     "context": "海鮮市場，可代客料理、吃活章魚與帝王蟹"
   },
   {
@@ -34,9 +34,9 @@
     "name_en": "Shinsegae Centum City Spa Land",
     "lat": 35.1688,
     "lon": 129.1307,
-    "country": "韓國",
+    "country": "南韓",
     "region": "亞洲",
-    "quote": "新世界百貨它就有一個Spa Land",
+    "quote": "然後那個新世界百貨它就有一個 SPA Land 它那個 SPA Land 就有點像是很高級版的三溫暖",
     "context": "五星級汗蒸幕，約四百元臺幣可泡四小時"
   },
   {
@@ -44,29 +44,29 @@
     "name_en": "Gamcheon Culture Village",
     "lat": 35.0975,
     "lon": 129.0106,
-    "country": "韓國",
+    "country": "南韓",
     "region": "亞洲",
-    "quote": "他們還有一個叫做幹川洞文化村",
+    "quote": "然後就是你過去逛就是很五彩繽紛 所以你在那個山坡上你走到每一個地方都是一個可以拍照的景點",
     "context": "山坡上五彩繽紛的房屋，是拍照好去處"
   },
   {
-    "name": "天空步道",
-    "name_en": "Busan Skywalk",
-    "lat": 35.0757,
-    "lon": 129.0176,
-    "country": "韓國",
+    "name": "青沙浦踏石展望台",
+    "name_en": "Cheongsapo Daritdol Skywalk",
+    "lat": 35.1592,
+    "lon": 129.1928,
+    "country": "南韓",
     "region": "亞洲",
-    "quote": "那個步道可能下面就是透明的",
+    "quote": "然後那個步道可能下面就是透明的 但是讓你很親近的直接走在那個海崖上面",
     "context": "海崖上的透明步道，需套鞋套，景色刺激"
   },
   {
-    "name": "紅白燈塔",
-    "name_en": "Busan Red and White Lighthouses",
-    "lat": 35.0786,
-    "lon": 129.0192,
-    "country": "韓國",
+    "name": "青沙浦紅白雙燈塔",
+    "name_en": "Cheongsapo Twin Lighthouses",
+    "lat": 35.1617,
+    "lon": 129.1915,
+    "country": "南韓",
     "region": "亞洲",
-    "quote": "就是你遠遠看到就兩隻胖胖的燈塔在那邊",
+    "quote": "你遠遠看到就兩隻胖胖的燈塔在那邊然後一紅一白",
     "context": "一紅一白的雙胞胎燈塔，天空步道後的拍照點"
   },
   {
@@ -74,19 +74,30 @@
     "name_en": "Seomyeon",
     "lat": 35.1579,
     "lon": 129.0595,
-    "country": "韓國",
+    "country": "南韓",
     "region": "亞洲",
-    "quote": "其實我們去西面",
-    "context": "釜山鬧區商圈，逛街小路多，像高雄新堀江"
+    "quote": "譬如說我們去西面 就是有樂天百貨那邊就有點像是新崛江那邊",
+    "context": "釜山鬧區商圈，有樂天百貨、逛街小路多，像高雄新崛江"
   },
   {
     "name": "Korea Plaza",
     "name_en": "Korea Plaza Taipei",
     "lat": 25.0338,
     "lon": 121.5645,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "它是在那個世貿中心信義區那邊附近的一個空間",
-    "context": "釜山觀光公社駐臺空間，七月辦釜山主題活動"
+    "quote": "就是釜山為主題的一個算是釜山月這種感覺 的一個系列活動 那到時候就會有很多釜山相關的小活動還有拍照區",
+    "context": "釜山觀光公社在台北的空間，七月辦釜山主題活動"
+  },
+  {
+    "name": "釜山",
+    "name_en": "Busan",
+    "lat": 35.1796,
+    "lon": 129.0756,
+    "country": "南韓",
+    "region": "亞洲",
+    "context": "本集主角，有海有山有河有溫泉的四抱之鄉",
+    "quote": "然後它有大海高山大河溫泉所以被稱為是四抱之鄉這個美名",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Busan_City_Haeundae_District_%2801%29.jpg/330px-Busan_City_Haeundae_District_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

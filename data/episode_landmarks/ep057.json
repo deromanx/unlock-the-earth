@@ -6,7 +6,7 @@
     "lon": 28.047,
     "country": "南非",
     "region": "非洲",
-    "quote": "我那時候在約翰尼斯堡下他的旅館",
+    "quote": "甚至是他在約翰尼斯堡 有些地區他是完全不會去的 可是約翰尼斯堡是全世界治安數一數二爛的地方",
     "context": "治安疑慮，辛巴威籍酒保提醒部分區域不能去",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Johannesburg_skyline_2017.jpg/330px-Johannesburg_skyline_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,19 +17,19 @@
     "lon": 25.857,
     "country": "辛巴威",
     "region": "非洲",
-    "quote": "當我們抵達我們要去的維多利亞瀑布那邊的時候",
-    "context": "旅程終點，觀光化地區，也是泛舟地點",
+    "quote": "那像我們的最終站其實是抵達維多利亞瀑布那邊 那到那裡其實就非常的觀光化 那邊一定是全辛巴威最富有的地區",
+    "context": "旅程終點，觀光化，度假村林立，與當地貧窮對比",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_04.jpg/330px-Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "贊比西河下游峽谷",
-    "name_en": "Zambezi River Gorge (Batoka Gorge)",
+    "name": "尚比西河下游峽谷",
+    "name_en": "Batoka Gorge",
     "lat": -17.98,
     "lon": 25.85,
     "country": "辛巴威",
     "region": "非洲",
-    "quote": "我們是在那個上筆河的下游",
-    "context": "19個急流的激流泛舟，媽媽落水"
+    "quote": "我們是在那個尚比西河的下游 其實真的是一條非常非常長的一個泛舟行程",
+    "context": "19個急流的激流泛舟，媽媽落水被捲入漩渦"
   },
   {
     "name": "南非與辛巴威邊境（貝特橋口岸）",
@@ -38,7 +38,7 @@
     "lon": 30.0,
     "country": "辛巴威",
     "region": "非洲",
-    "quote": "從南非到星巴威的那個邊境",
+    "quote": "情勢很緊張 對因為那邊好像也被稱之為世界上最貪腐的一個 border",
     "context": "以貪腐聞名的邊境，電子簽證被刁難"
   },
   {
@@ -48,7 +48,7 @@
     "lon": 32.017,
     "country": "南非",
     "region": "非洲",
-    "quote": "從莫山比克回到南非的那個邊界",
-    "context": "海關請作者寫中文名字，氣氛輕鬆"
+    "quote": "就是從莫三比克回到南非的那個邊界 就是很輕鬆的很 chill",
+    "context": "海關請作者把名字寫成中文，氣氛輕鬆"
   }
 ]

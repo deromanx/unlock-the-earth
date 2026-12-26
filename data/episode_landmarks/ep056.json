@@ -1,22 +1,22 @@
 [
   {
-    "name": "佛羅倫斯百花大教堂",
+    "name": "聖母百花大教堂",
     "name_en": "Florence Cathedral (Santa Maria del Fiore)",
     "lat": 43.773,
     "lon": 11.256,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "我看到百花大教堂之後我就覺得好你現在把我殺了我OK",
+    "quote": "百花大教堂嘛對不對 我看到百花大教堂之後我就覺得 好你現在把我殺了我 ok",
     "context": "講者在歐陸最愛的城市，看到後死而無憾"
   },
   {
     "name": "托斯卡尼鄉間莊園",
-    "name_en": "Tuscan countryside farmhouse",
+    "name_en": "",
     "lat": 43.55,
     "lon": 10.8,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "他就是住在田中間",
+    "quote": "所以他是怎樣他該不會是真的住在一個莊園裡吧 他真的就是一個莊園耶 他就是住在田中間",
     "context": "借住朋友莊園一週，體驗慢活與鄉村社交"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 10.4017,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "離附近最近的景點就是比薩",
+    "quote": "那離附近最近的景點就是比薩 離比薩很近喔 就是大概搭公車大概一個小時",
     "context": "莊園附近的景點，搭公車約一小時",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Italy_-_Pisa.jpg/330px-Italy_-_Pisa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -37,7 +37,7 @@
     "lon": 12.4922,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "就你一齣捷運站明明是羅馬市中心就看到羅馬競技場",
+    "quote": "這裡一出捷運站明明是羅馬市中心 卻看到羅馬競技場 競技場真的很驚人",
     "context": "出地鐵站即見，震撼的古羅馬遺跡",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/330px-Colosseo_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -48,7 +48,7 @@
     "lon": 14.4869,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "它龐貝的古蹟其實是非常龐大",
+    "quote": "它旁邊的古蹟其實是非常龐大 它是一整個城市嘛對不對 它是一整個對它就是很像一個戶外博物館",
     "context": "整座城市如戶外博物館，火山災難遺跡",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg/330px-Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -59,7 +59,7 @@
     "lon": 16.8719,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "他就是在意大利東南部斜根的地方叫巴里",
+    "quote": "它就是在義大利東南部鞋跟的地方叫巴里 有我聽過這個地方 它其實被譽為比拿坡里還要更危險的城市",
     "context": "據稱危險但實際安靜，保有真實義大利感",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Bari_-_Lungomare_Imperatore_Augusto_%26_Mare.jpg/330px-Bari_-_Lungomare_Imperatore_Augusto_%26_Mare.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -70,8 +70,8 @@
     "lon": 17.301,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "它是一個很local的沿海鄉鎮",
-    "context": "無人海灘，自稱比聖托里尼更美",
+    "quote": "它是一個很 local 的沿海鄉鎮 但我可以這樣說 它其實比聖托里尼還漂亮",
+    "context": "很local的沿海鄉鎮，講者認為比聖托里尼美且沒人",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Vedutamonopoli2.jpg/330px-Vedutamonopoli2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -81,8 +81,8 @@
     "lon": 17.219,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "那還有叫Poliano",
-    "context": "巴里附近的冷門沿海小鎮"
+    "quote": "除了馬特拉是比較稍微稍微有一點知名度之外 另外兩個是可能單純純種的義大利人才會去的地方",
+    "context": "巴里附近冷門小鎮，多為義大利國內遊客造訪"
   },
   {
     "name": "阿貝羅貝洛蘑菇村",
@@ -91,7 +91,7 @@
     "lon": 17.2402,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "就是比較熱門一點點叫做蘑菇村",
+    "quote": "它是傳統就是這樣建築 對就是他們傳統居民的一個建築 但我覺得那種地方就是很適合拍照",
     "context": "傳統蘑菇屋聚落，適合拍照"
   },
   {
@@ -101,7 +101,38 @@
     "lon": 16.6115,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "它是一座廢墟古城",
+    "quote": "它是一座廢墟古城 大概非常大它是一大片廢墟古城沿著山壁這種感覺",
     "context": "依山壁而建的石造古城，日夜風貌不同"
+  },
+  {
+    "name": "拿坡里",
+    "name_en": "Naples (Napoli)",
+    "lat": 40.8518,
+    "lon": 14.2681,
+    "country": "義大利",
+    "region": "歐洲",
+    "context": "披薩發源地，街道混亂，被視為義大利生活原貌",
+    "quote": "可是事實上義大利的原貌可能不是長這樣 對就是坦白講義大利的原貌可能就是拿坡里這樣子"
+  },
+  {
+    "name": "羅馬",
+    "name_en": "Rome",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "country": "義大利",
+    "region": "歐洲",
+    "context": "市中心小可步行探索，古城區與百貨新舊並存",
+    "quote": "雖然這一區全部都是古城區 或是說比較上古時期的一些建築物 但中間都會穿插一些百貨大樓",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg/330px-Trevi_Fountain%2C_Rome%2C_Italy_2_-_May_2007.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "威尼斯",
+    "name_en": "Venice",
+    "lat": 45.4408,
+    "lon": 12.3155,
+    "country": "義大利",
+    "region": "歐洲",
+    "context": "世上絕無僅有的城市，計程車是船，觀光客擠爆",
+    "quote": "就是在這個世界上是絕無僅有 就是這個地方這麼有特點這樣 對連計程車都是船這樣子就很大"
   }
 ]

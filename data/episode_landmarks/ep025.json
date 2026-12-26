@@ -1,22 +1,22 @@
 [
   {
-    "name": "大金塔",
+    "name": "仰光大金塔",
     "name_en": "Shwedagon Pagoda",
     "lat": 16.798,
     "lon": 96.149,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "比如說大金塔在那邊就做一個下午這樣子",
+    "quote": "或是他們其實自己的娛樂就是他們幾乎每個禮拜就會去那個廟裡 就譬如說大金塔那邊就做一個下午這樣子",
     "context": "當地人每週去寺廟的休閒方式，以大金塔為例"
   },
   {
     "name": "仰光",
     "name_en": "Yangon",
-    "lat": 16.841,
-    "lon": 96.173,
+    "lat": 16.795,
+    "lon": 96.16,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "陽光是緬甸的首都他確實是第一大城",
+    "quote": "一開始其實我就發現一件很有趣的事就是仰光的房租真的非常非常的貴 貴到一個沒有辦法想像的",
     "context": "講者工作與生活的主要城市，房租、停電、塞車",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/ShwedagonPagoda.jpg/330px-ShwedagonPagoda.jpg"
   },
@@ -27,7 +27,7 @@
     "lon": 96.078,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "他政治上的首都叫做Nabito然後中文翻叫奈比多",
+    "quote": "就是其實很少觀光客會特別跑到那邊 因為超級不順路 而且那邊真的非常的無聊",
     "context": "緬甸政治首都，遊客少、很無聊",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/NPT_Water_Fountain.jpg/330px-NPT_Water_Fountain.jpg"
   },
@@ -38,7 +38,7 @@
     "lon": 97.628,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "應該是毛蛋棉就是算南部的一個二線城市",
+    "quote": "應該是毛淡棉 就是算南部的一個二線城市 然後就那天客戶就突然說那不然他煮東西請我們吃好了",
     "context": "出差二線城市，客戶現場殺雞借廚房煮雞",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Kyaikthanlan_Pagoda-15.jpg/330px-Kyaikthanlan_Pagoda-15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

@@ -6,8 +6,8 @@
     "lon": 37.355,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "今天吉利馬雜洛山",
-    "context": "本集主題，非洲最高峰，分享八天七夜攀登經驗",
+    "quote": "因為它是非洲第一高峰 而且它是全世界最高的獨立山 就是它沒有連著",
+    "context": "非洲最高峰，來賓走Lemosho路線八天七夜攻頂",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/330px-Kilimanjaro_from_Amboseli.jpg"
   },
   {
@@ -17,7 +17,7 @@
     "lon": 37.074,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "大部分人直接飛到Kilimanjaro Airport",
+    "quote": "那所以大部分的人如果去坦尚尼亞玩都是飛 Kilimanjaro Airport",
     "context": "前往登山與野生動物園的主要入境機場"
   },
   {
@@ -27,8 +27,8 @@
     "lon": 36.683,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "然後在Arusha待一晚",
-    "context": "吉力馬札羅機場附近，野生動物園出發城鎮",
+    "quote": "但大部分的人都是飛那個 Kilimanjaro Airport 然後在 Arusha 待一晚然後才開始 Safari",
+    "context": "從吉力馬札羅機場入境後待一晚再出發Safari的城鎮",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Arusha_City_view.jpg/330px-Arusha_City_view.jpg"
   },
   {
@@ -38,8 +38,8 @@
     "lon": 35.144,
     "country": "肯亞",
     "region": "非洲",
-    "quote": "先去坎亞那個馬賽馬拉Safari",
-    "context": "肯亞草原野生動物園，適合高度適應",
+    "quote": "如果是以馬賽馬拉的話因為它是高原 所以它海拔快 2000 然後它早晚溫度大概只有不到 15 度",
+    "context": "海拔近2000的高原草原，登山前可先Safari適應高度",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Masai_Mara_at_Sunset.jpg/330px-Masai_Mara_at_Sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -49,7 +49,37 @@
     "lon": 36.905,
     "country": "肯亞",
     "region": "非洲",
-    "quote": "我這一次就有去一個叫Opegeta",
-    "context": "可近距離接觸失明犀牛的保護區"
+    "quote": "然後它就是有一個犀牛是它眼睛瞎掉所以他們就那個保護區就特別幫它弄了一個就是園區",
+    "context": "為失明犀牛設專屬園區，可餵食並摸犀牛角"
+  },
+  {
+    "name": "伊真火山",
+    "name_en": "Ijen",
+    "lat": -8.058,
+    "lon": 114.242,
+    "country": "印尼",
+    "region": "亞洲",
+    "context": "爪哇島火山，摸黑登山、日出時抵達",
+    "quote": "那伊真火山它也是一樣就是它希望你到的時候是白天 應該也算日出的時間 過程中是暗的"
+  },
+  {
+    "name": "安博塞利國家公園",
+    "name_en": "Amboseli National Park",
+    "lat": -2.653,
+    "lon": 37.261,
+    "country": "肯亞",
+    "region": "非洲",
+    "context": "肯亞國家公園，可隔著國界遠眺吉力馬札羅山",
+    "quote": "然後我們都會推說我在那邊可以看到 Kilimanjaro 但其實它只是遠眺 它是差那麼一條國界"
+  },
+  {
+    "name": "斯瓦爾巴群島",
+    "name_en": "Svalbard",
+    "lat": 78.223,
+    "lon": 15.647,
+    "country": "挪威",
+    "region": "極地",
+    "context": "來賓搭北極郵輪從此出發找北極熊，2018年曾造訪",
+    "quote": "就是剛好北極郵輪搭了兩次但是不同航線 我這一次是從斯瓦爾巴去找北極熊"
   }
 ]

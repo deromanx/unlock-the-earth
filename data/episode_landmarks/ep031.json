@@ -6,18 +6,18 @@
     "lon": 166.9315,
     "country": "諾魯",
     "region": "大洋洲",
-    "quote": "光這個無聊我可能就可以聊一兩個小時",
-    "context": "本集核心：面積僅26平方公里的磷礦小島邦交國",
+    "quote": "所以這個他整座島隨便挖全部都是磷礦 喔對然後他們人又少 所以這樣分下來的話每個人就是哇有錢到爆",
+    "context": "面積僅26平方公里的磷礦小島邦交國",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Flag_of_Nauru.svg/330px-Flag_of_Nauru.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "圖瓦魯",
+    "name": "吐瓦魯",
     "name_en": "Tuvalu (Funafuti Atoll)",
     "lat": -8.5211,
     "lon": 179.1983,
-    "country": "圖瓦魯",
+    "country": "吐瓦魯",
     "region": "大洋洲",
-    "quote": "它是環礁",
+    "quote": "那其實到吐瓦魯它其實跟諾魯最大的差別就是它是環礁 它是一圈然後中間是有一個潟湖這樣子",
     "context": "環礁小國，島民親切、郵票與八角形硬幣特色"
   },
   {
@@ -27,8 +27,8 @@
     "lon": 166.915,
     "country": "諾魯",
     "region": "大洋洲",
-    "quote": "他是有一個類似...一個農場這樣子",
-    "context": "技術團養雞、種香菇，作者借住義男宿舍"
+    "quote": "它是有一個類似一個 一個農場這樣子 然後那邊有養雞養豬然後還有種植一些東西這樣子",
+    "context": "技術團養雞養豬、種香菇，作者借住役男宿舍"
   },
   {
     "name": "諾魯難民營",
@@ -37,27 +37,27 @@
     "lon": 166.925,
     "country": "諾魯",
     "region": "大洋洲",
-    "quote": "澳洲政府那時候說很多難民",
-    "context": "澳洲將難民安置於諾魯山上，推高物價"
+    "quote": "所以他們就說那找一塊小島 剛好諾魯 然後就把那個難民營設置在諾魯的那個山上",
+    "context": "澳洲設於諾魯山上的難民營，警衛多進不去"
   },
   {
-    "name": "圖瓦魯最窄處",
+    "name": "吐瓦魯最窄處",
     "name_en": "Narrowest Point of Funafuti Island",
     "lat": -8.5,
     "lon": 179.195,
-    "country": "圖瓦魯",
+    "country": "吐瓦魯",
     "region": "大洋洲",
-    "quote": "穿越島這樣子要十步吧",
+    "quote": "他們會有一個就是那個潮汐現象 大潮 king's tide 國王大潮 就那段路就會被淹沒這樣子",
     "context": "國王大潮時被淹沒的最窄處，沉沒象徵"
   },
   {
-    "name": "圖瓦魯潟湖",
+    "name": "吐瓦魯潟湖",
     "name_en": "Funafuti Lagoon",
     "lat": -8.55,
     "lon": 179.15,
-    "country": "圖瓦魯",
+    "country": "吐瓦魯",
     "region": "大洋洲",
-    "quote": "一邊是海一邊是細湖然後一邊就是南太平洋",
+    "quote": "我們的秘書因為那時候曾經剛到那邊的時候 吃了潟湖裡面的魚 然後中毒",
     "context": "島民洗澡如廁之處，秘書曾吃魚中毒"
   },
   {
@@ -65,9 +65,19 @@
     "name_en": "Funafuti International Airport",
     "lat": -8.5256,
     "lon": 179.196,
-    "country": "圖瓦魯",
+    "country": "吐瓦魯",
     "region": "大洋洲",
-    "quote": "他們的機場就只有一層樓",
-    "context": "平房機場、無行李轉盤，航班超賣"
+    "quote": "每到黃昏時刻太陽西下的時候 整個飛機場上都是踢足球啦 打羽毛球啦",
+    "context": "平房機場無行李轉盤，黃昏跑道變運動場"
+  },
+  {
+    "name": "吐瓦魯郵局",
+    "name_en": "",
+    "lat": -8.524,
+    "lon": 179.196,
+    "country": "吐瓦魯",
+    "region": "大洋洲",
+    "context": "販售67款郵票，郵票銷售占GDP兩成",
+    "quote": "真的是一進去它是整個弄落地的 然後那個玻璃櫃裡面全部 總共有 67 個"
   }
 ]

@@ -6,7 +6,7 @@
     "lon": 139.547,
     "country": "日本",
     "region": "亞洲",
-    "quote": "連昌就在我的心中種下了一個種子這樣子",
+    "quote": "然後鎌倉又是一個 我覺得是蠻漂亮的地方 就是蠻古色古香的 然後我蠻喜歡那種日本傳統的建築啊",
     "context": "20歲沙發衝浪借宿咖啡廳，種下移居日本的種子"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 139.752,
     "country": "日本",
     "region": "亞洲",
-    "quote": "東京巨蛋",
+    "quote": "因為昨天就是台日大戰嘛 東京巨蛋 然後 4 比 0 玩瘋",
     "context": "錄音前一天台日棒球大戰的比賽場地"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 139.703,
     "country": "日本",
     "region": "亞洲",
-    "quote": "所以我覺得住在新宿",
+    "quote": "對對對可能就是真的比較少觀光客然後真的是當地人才會去的一些地方這樣子 所以我覺得住在新宿",
     "context": "推薦居住的東京西邊區域，生活感較濃"
   },
   {
@@ -36,7 +36,18 @@
     "lon": 139.664,
     "country": "日本",
     "region": "亞洲",
-    "quote": "或住在中野",
-    "context": "推薦居住的東京西邊住宅區，小巷與小車站多"
+    "quote": "所以我覺得住在新宿 或住在中野",
+    "context": "推薦居住的東京西邊區域，老住家與小街道多"
+  },
+  {
+    "name": "世田谷區",
+    "name_en": "Setagaya",
+    "lat": 35.646,
+    "lon": 139.653,
+    "country": "日本",
+    "region": "亞洲",
+    "context": "推薦居住的東京西邊住宅區，小車站多",
+    "quote": "住在那種世田谷區有很多小小的車站 只要離車站近一點那些地方我覺得就是都可以考慮一下這樣",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Komazawa_Gymnasium_%26_Control_Tower_2009.jpg/330px-Komazawa_Gymnasium_%26_Control_Tower_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

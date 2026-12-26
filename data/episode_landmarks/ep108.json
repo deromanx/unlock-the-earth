@@ -6,7 +6,7 @@
     "lon": -0.1419,
     "country": "英國",
     "region": "歐洲",
-    "quote": "其實當時白金漢宮也被炸掉了",
+    "quote": "其實當時這個白金漢宮也被炸掉了 也被炸到幾次 女王自己的爸爸也差點被炸死",
     "context": "女王日常、國宴、花園派對與廚房運作的核心場所"
   },
   {
@@ -16,29 +16,29 @@
     "lon": -0.6044,
     "country": "英國",
     "region": "歐洲",
-    "quote": "就待在倫敦和溫莎，決定跟大家共患難",
-    "context": "王室二戰留守之地，亦是溫莎王朝名稱由來",
+    "quote": "因為她當時他們家選擇不要離開倫敦 就待在倫敦和溫莎 決定跟大家共患難",
+    "context": "二戰時王室選擇留守倫敦與溫莎，與民眾共患難",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Windsor_Castle_at_Sunset_-_Nov_2006.jpg/330px-Windsor_Castle_at_Sunset_-_Nov_2006.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "威斯敏斯特宮（國會大廈）",
+    "name": "西敏宮（國會大廈）",
     "name_en": "Palace of Westminster",
     "lat": 51.4995,
     "lon": -0.1248,
     "country": "英國",
     "region": "歐洲",
-    "quote": "所以女王就會到上議院去",
+    "quote": "所以就發生當國王女王要去經過下議院的時候 下議院就會故意的把門給關起來",
     "context": "國會開議儀式與下議院當面關門的傳統"
   },
   {
-    "name": "皇家雅士谷賽馬場",
-    "name_en": "Royal Ascot",
+    "name": "雅士谷賽馬場",
+    "name_en": "Ascot Racecourse",
     "lat": 51.4089,
     "lon": -0.6764,
     "country": "英國",
     "region": "歐洲",
-    "quote": "那女王每年他都會去他的Royal Asco",
-    "context": "女王每年觀賽、情緒最外露的皇家賽馬盛事"
+    "quote": "就是英國的這個皇室賽馬區是屬於皇室的 所以裡面的建案包含裡面的翻新全部都是皇室在經營 皇室的私人財產之一",
+    "context": "屬皇室私產的賽馬場，女王每年觀賽，情緒最外露"
   },
   {
     "name": "福南梅森百貨",
@@ -47,7 +47,7 @@
     "lon": -0.1389,
     "country": "英國",
     "region": "歐洲",
-    "quote": "有一間百貨公司叫Fortnite & Mason",
+    "quote": "有一間百貨公司叫 Fortnum and Mason 就是在離白金漢宮不遠的一個百貨公司 他們有皇家認證",
     "context": "皇家認證茶葉供應商，女王喜愛的煙燻伯爵茶"
   },
   {
@@ -57,7 +57,17 @@
     "lon": -0.1527,
     "country": "英國",
     "region": "歐洲",
-    "quote": "你可以在Selfridges買到",
-    "context": "可買到女王愛用品牌包款的倫敦百貨公司"
+    "quote": "這個包包你可以在 Selfridges 買到 就是倫敦有個百貨公司叫 Selfridges 百貨公司你可以去看一下",
+    "context": "可買到女王愛用 Launer 包款的倫敦百貨公司"
+  },
+  {
+    "name": "薩默塞特府",
+    "name_en": "Somerset House",
+    "lat": 51.511,
+    "lon": -0.1172,
+    "country": "英國",
+    "region": "歐洲",
+    "context": "藝術學院所在地，雙面諜 Anthony Blunt 曾任校長",
+    "quote": "Somerset House 就是在倫敦中心離白金漢宮不遠那邊有一個藝術學院 那那個學院專門教藝術歷史"
   }
 ]

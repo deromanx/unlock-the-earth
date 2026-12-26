@@ -1,102 +1,102 @@
 [
   {
     "name": "瑪家部落（原鄉）",
-    "name_en": "Makazayazaya Old Village (Maga)",
+    "name_en": "Makazayazaya",
     "lat": 22.708,
     "lon": 120.699,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "就看到很多過去的石板屋",
-    "context": "排灣族原鄉舊部落，石板屋、室內葬與入山儀式所在"
+    "quote": "在原鄉瑪家裡面有好幾棟房子 在排灣族的建築物就是石板屋底下 其實大部分都還有老人家的遺骸",
+    "context": "排灣族原鄉舊部落，保有石板屋，屋下有室內葬遺骸"
   },
   {
     "name": "禮納里部落",
-    "name_en": "Rinari Village",
+    "name_en": "Rinari",
     "lat": 22.7285,
     "lon": 120.656,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "所以才移居到現在的裡納裡聚落",
-    "context": "八八風災後三個部落遷居的永久屋聚落"
+    "quote": "所以等於說他們三個原來不同的部落然後被同時遷居到禮納里現在這個聚落這邊",
+    "context": "八八風災後瑪家、好茶、大社三部落遷居的永久屋聚落"
   },
   {
     "name": "好茶部落",
-    "name_en": "Kochapongan (Haocha) Village",
+    "name_en": "Kochapongan",
     "lat": 22.661,
     "lon": 120.749,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "好茶部落整個被沖不見了",
-    "context": "魯凱族原鄉，風災後遷居禮納裡"
+    "quote": "像是裡面其中一個叫最嚴重的是好茶部落 就是他原鄉的好茶部落整個被沖不見了",
+    "context": "魯凱族部落，原居隘寮溪畔，八八風災被沖毀後遷居禮納里"
   },
   {
     "name": "大社部落",
     "name_en": "Dashe Village",
     "lat": 22.753,
     "lon": 120.665,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "大社村大社部落是排灣族",
-    "context": "三地門鄉排灣族部落，風災後半數被沖毀"
+    "quote": "還有來自三地門鄉的大社村大社部落是排灣族",
+    "context": "三地門鄉排灣族部落，八八風災約半數被沖毀，遷居禮納里"
   },
   {
     "name": "瑪家原鄉小教堂",
-    "name_en": "Old Maga Village Chapel",
+    "name_en": "",
     "lat": 22.7085,
     "lon": 120.6995,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我們那時候不知道去那個小教堂",
-    "context": "門打不開，從窗見羽毛聖母像"
+    "quote": "我覺得印象還蠻深刻的就是他們那邊有聖母的雕像 聖母的雕像是穿族服",
+    "context": "門打不開，隔窗看見穿族服、獲贈羽毛的聖母像"
   },
   {
     "name": "左營高鐵站",
     "name_en": "Zuoying THSR Station",
     "lat": 22.687,
     "lon": 120.308,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我們一開始就直接從左營高鐵站",
-    "context": "旅程出發點"
+    "quote": "我們一開始就直接從左營高鐵站 對 從左營高鐵站然後就直接衝去禮納里",
+    "context": "旅程出發點，從這裡直接前往禮納里"
   },
   {
     "name": "北大武山",
     "name_en": "Beidawu Mountain",
     "lat": 22.625,
     "lon": 120.765,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "大部分的登山客都會想要去的地方叫去爬北大武山",
-    "context": "登山客常經過瑪家的目的地"
+    "quote": "然後因為那邊大部分的登山客都會想要去的地方叫去爬北大武山 北大武山的入口在太武鄉 然後從那邊上去然後從瑪家這邊下來",
+    "context": "登山客多從泰武鄉入山，再經瑪家下山"
   },
   {
     "name": "關渡",
     "name_en": "Guandu",
     "lat": 25.117,
     "lon": 121.465,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我們會在關渡的一個遊艇上面做演出",
-    "context": "遊艇電音派對出發地"
+    "quote": "那我們去我們會在關渡的一個遊艇上面做演出",
+    "context": "7月1日遊艇電音派對的出發地"
   },
   {
     "name": "淡水河",
     "name_en": "Tamsui River",
     "lat": 25.165,
     "lon": 121.43,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "就是在淡水河上",
-    "context": "遊河電音派對航行水域"
+    "quote": "沒有就是在淡水河上 我們叫淡水河遊河這樣 然後我們裡面就會是我們這次音樂的一個電音 party",
+    "context": "遊艇電音派對航行的水域，限量20張票"
   },
   {
     "name": "女巫店",
     "name_en": "The Witch House",
     "lat": 25.021,
     "lon": 121.532,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "第一場會在 6 月 10 號在臺北的女屋店",
-    "context": "臺北巡迴演出場地"
+    "quote": "好那接下來的是第一場會在 6 月 10 號在台北的女巫店",
+    "context": "6月10日台北巡迴演出場地"
   }
 ]

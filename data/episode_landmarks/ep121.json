@@ -2,11 +2,11 @@
   {
     "name": "伊泰普水力發電廠",
     "name_en": "Itaipú Dam",
-    "lat": 25.408,
+    "lat": -25.408,
     "lon": -54.589,
     "country": "巴拉圭",
     "region": "美洲",
-    "quote": "這個發電廠真的是可以說是巴拉圭的命脈",
+    "quote": "85％ 而且一個發電廠可以提供 85％ 這個發電廠真的是可以說是巴拉圭的命脈耶",
     "context": "供應巴拉圭約85%電力的水電廠，國家命脈",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Itaipu_geral.jpg/330px-Itaipu_geral.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": -55.867,
     "country": "巴拉圭",
     "region": "美洲",
-    "quote": "我們把那個河邊當成一個好像沙灘一樣的",
+    "quote": "河邊就是我們把那個河邊當成一個好像沙灘一樣的 喔河邊還有沙灘喔這麼好",
     "context": "內陸國的河岸沙灘，夏季度假與嘉年華活動地點"
   },
   {
@@ -27,7 +27,7 @@
     "lon": -54.436,
     "country": "阿根廷",
     "region": "美洲",
-    "quote": "伊太浦附近有那個伊瓜蘇布布",
+    "quote": "這是伊泰普附近有那個伊瓜蘇瀑布 所以除了你去那個伊泰普水電廠也可以去逛那個伊瓜蘇瀑布",
     "context": "與伊泰普水電廠相近的知名觀光景點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg/330px-Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -38,17 +38,17 @@
     "lon": -57.141,
     "country": "巴拉圭",
     "region": "美洲",
-    "quote": "走到那個大教堂",
+    "quote": "所以代表說從巴拉圭可能不同鄉鎮的地方的人 他們會用徒步的走路走到那個大教堂朝聖禱告",
     "context": "12月8日聖母節朝聖的目的地，類似媽祖遶境"
   },
   {
     "name": "中央警察大學",
     "name_en": "Central Police University",
-    "lat": 25.0,
-    "lon": 121.386,
-    "country": "臺灣",
+    "lat": 25.0472,
+    "lon": 121.3524,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我已經在警大讀資訊管理系",
+    "quote": "目前在警大讀資訊管理系 已經在台灣三年了",
     "context": "來賓就讀的學校，有許多印尼、泰國外籍生"
   }
 ]

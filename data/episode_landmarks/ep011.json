@@ -4,9 +4,9 @@
     "name_en": "Yangmingshan",
     "lat": 25.156,
     "lon": 121.549,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "大家就去那個陽明山的什麼春天酒店",
+    "quote": "然後就是一個人躺在陽明山的一個沒有人的草地 然後在那邊看書",
     "context": "員工旅遊泡溫泉；也曾獨自到草地看書",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Mount_Qixing_under_clear_sky_on_13th_February_2016.jpg/330px-Mount_Qixing_under_clear_sky_on_13th_February_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": 174.763,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "我在奧克蘭等著大概十幾天",
+    "quote": "像是 Auckland 這個地方 大家都知道去紐西蘭玩的話 Auckland 一定不要待太久因為沒什麼地方可以玩的",
     "context": "首次背包旅行的轉捩點，告白與贈石頭",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Auckland_skyline_-_May_2024_%282%29.jpg/330px-Auckland_skyline_-_May_2024_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -28,7 +28,7 @@
     "lon": 175.652,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "我要去那個爬一個山叫Tanker Rural Crossing",
+    "quote": "結果去的時候她就說欸這個地方是魔戒 所以我是去的時候才知道然後在那個地方你就會認識很多",
     "context": "與德國女生同行，才得知是魔戒取景地"
   },
   {
@@ -38,7 +38,7 @@
     "lon": 175.918,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "我們當時去一個叫陶坡湖",
+    "quote": "結果很不巧的那時候陶波湖辦了一個很大的一個 好像是環整個湖的一個大活動好了",
     "context": "住宿客滿，泡溫泉認識怪異當地人"
   },
   {
@@ -48,7 +48,7 @@
     "lon": 174.776,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "在那個首都的威靈頓有遇到一個couch serving的",
+    "quote": "然後住的房子他請了很多人去他家吃飯過聖誕節",
     "context": "沙發主人宴請十多人過聖誕節",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Seddon_Statue_in_Parliament_Grounds.jpg/330px-Seddon_Statue_in_Parliament_Grounds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -59,7 +59,7 @@
     "lon": 28.978,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "那時候我在伊斯坦堡",
+    "quote": "簡單來說就是那個人其實就是跟那個黑店合作 然後就是騙旅客來",
     "context": "遭黑店詐騙，也在渡輪上結識當地女孩",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -70,27 +70,27 @@
     "lon": 106.699,
     "country": "越南",
     "region": "亞洲",
-    "quote": "我去越南西貢的時候它那邊有一個書店街",
-    "context": "買下越南文版《尋羊冒險記》捐給書店"
+    "quote": "然後我那時候就看到 就是它有一區專門放村上春樹的書 然後就很高興我就去看一看",
+    "context": "在村上春樹專區認出越南文版《尋羊冒險記》買回"
   },
   {
     "name": "燦爛時光書店",
     "name_en": "Brilliant Time Bookstore",
     "lat": 25.047,
     "lon": 121.517,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "在臺灣有一個書店叫做燦爛時光書店",
-    "context": "關注東南亞移工，發起帶一本看不懂的書回臺灣"
+    "quote": "燦爛時光書店它是針對東南亞移工的議題 有特定的關注的一個書店",
+    "context": "關注東南亞移工，發起帶一本看不懂的書回台灣"
   },
   {
     "name": "成都",
     "name_en": "Chengdu",
-    "lat": 30.573,
-    "lon": 104.066,
+    "lat": 30.6583,
+    "lon": 104.0644,
     "country": "中國",
     "region": "亞洲",
-    "quote": "那一次是在中國的成都",
+    "quote": "他還有一個專門的客房可以睡 然後早上起來發現他們在煮早餐給我們吃這樣",
     "context": "沙發衝浪主人提供客房與早餐的美好經驗"
   }
 ]

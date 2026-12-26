@@ -6,8 +6,8 @@
     "lon": 76.323,
     "country": "印度",
     "region": "亞洲",
-    "quote": "我的藏語老師住在北印度的達蘭薩拉",
-    "context": "主持人快閃拜訪藏語老師的地點"
+    "quote": "然後那些地方離達蘭薩拉有一點距離達蘭薩拉是比較靠近喜馬拉雅山 如果從印度的首都德里坐巴士過去的話大概 10 個小時",
+    "context": "來賓快閃拜訪線上藏語老師，停留不到24小時"
   },
   {
     "name": "新德里英迪拉·甘地國際機場",
@@ -16,8 +16,8 @@
     "lon": 77.1,
     "country": "印度",
     "region": "亞洲",
-    "quote": "我晚上到新德里的機場",
-    "context": "在機場過夜，分享安檢分區經驗"
+    "quote": "有警衛把守出了警衛把守的地方你就不能再進去 所以一開始就先挑好地方你要在哪裡休息",
+    "context": "在機場過夜等清晨班機，安檢後各區有警衛把守"
   },
   {
     "name": "日惹",
@@ -26,8 +26,8 @@
     "lon": 110.37,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "日澤真的很棒而且是個很有藝術氣息的地方然後很悠閒的地方",
-    "context": "藝術氣息濃厚，適合數位游牧"
+    "quote": "日惹真的很棒 而且是個很有藝術氣息的地方然後很悠閒的地方",
+    "context": "有古蹟、藝術氣息濃厚又悠閒，適合數位遊牧"
   },
   {
     "name": "雅加達",
@@ -36,8 +36,8 @@
     "lon": 106.827,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "雅加達最讓我驚訝的地方就是過馬路實在不太好過",
-    "context": "交通壅塞、殖民老建築、快捷公車",
+    "quote": "雅加達人非常多 然後它比較著名的景點是荷蘭殖民時代的一些老建築",
+    "context": "過馬路困難、荷蘭殖民老建築、快捷公車",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Bundaran_Hotel_Indonesia_%282025%29_%28cropped%29.jpg/330px-Bundaran_Hotel_Indonesia_%282025%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -47,8 +47,8 @@
     "lon": 107.619,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "萬隆它是個比較位在山上的城市",
-    "context": "高地城市，氣溫較涼爽",
+    "quote": "萬隆它是個比較位在山上的城市 所以它是大概比平地低個 5 6 度左右",
+    "context": "位在山上的城市，氣溫比平地低5、6度",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bandung_View_dari_Gedung_Wisma_HSBC_Asia_Afrika_4.jpg/330px-Bandung_View_dari_Gedung_Wisma_HSBC_Asia_Afrika_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -58,8 +58,8 @@
     "lon": 112.769,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "我從泗水坐到日舌",
-    "context": "搭火車起點，也是機場提款卡遺失之地",
+    "quote": "然後站在路邊那邊很躊躇的時候 哇每次過馬路都會有人自動過來幫我們指揮交通 當地人就是幫我們開路",
+    "context": "當地人主動協助過馬路收小費，機場遺失提款卡",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Central_Surabaya_view_taken_from_JW_Marriott_Surabaya.jpg/330px-Central_Surabaya_view_taken_from_JW_Marriott_Surabaya.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -69,8 +69,8 @@
     "lon": 114.242,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "你說的是伊箏火山對不對",
-    "context": "一大早上山看火山口與噴氣孔"
+    "quote": "就是也是火山就像小油坑大油坑 像陽明山國家公園的小油坑大油坑有那種流氣孔 但是它是規模更大的",
+    "context": "看規模比小油坑更大的噴氣孔，需一早上下坡"
   },
   {
     "name": "峇里島",
@@ -79,8 +79,8 @@
     "lon": 115.189,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "峇裡島它主要是印度教",
-    "context": "印度教寺廟、豬肉料理，休息放鬆之處"
+    "quote": "峇里島它主要是印度教 所以第一個它有很多印度教的寺廟 就跟爪哇島看到的不一樣",
+    "context": "印度教寺廟、豬肉料理，行程中放鬆休息之處"
   },
   {
     "name": "弗洛勒斯島",
@@ -89,8 +89,8 @@
     "lon": 121.08,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "可以坐船從佛羅倫斯到科摩多島",
-    "context": "前往科摩多龍的出發地"
+    "quote": "所以如果要去看科摩多龍就要從佛羅倫斯那邊坐船",
+    "context": "從峇里島飛抵，包船看科摩多龍的出發地"
   },
   {
     "name": "科摩多國家公園",
@@ -99,8 +99,8 @@
     "lon": 119.49,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "它是國家公園",
-    "context": "看野生科摩多龍，需導遊陪同",
+    "quote": "所以我們到的時候快中午所以就會看很多科摩多龍就是懶洋洋的 躺在石頭上 躺在樹下休息",
+    "context": "看野生科摩多龍，需導遊持棍陪同，可上島過夜",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Komodo_dragon_at_Komodo_National_Park.jpg/330px-Komodo_dragon_at_Komodo_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -110,8 +110,8 @@
     "lon": 119.82,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "一個地方叫做 Tana Tung Raja",
-    "context": "特殊喪葬習俗、巖洞墓與木偶",
+    "quote": "一個地方叫做 Tana Toraja 它在中央的山上 然後它有特殊的喪葬習俗",
+    "context": "歡樂喪禮、岩石鑿洞墓旁置骨骸、代表親人的木偶",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ke%27te%27_Kesu%27_1.jpg/330px-Ke%27te%27_Kesu%27_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -121,8 +121,8 @@
     "lon": 119.432,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "它生的城市就是在其中一根生出來的地方",
-    "context": "蘇拉威西最大城市，前往托拉賈的起點",
+    "quote": "然後再從泗水坐飛機到蘇拉威西有一個叫望加錫的城市 應該算蘇拉威西最大的城市",
+    "context": "蘇拉威西最大城市，搭8小時巴士前往托拉賈",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Makassar%2C_March_2019_%28cropped%29.jpg/330px-Makassar%2C_March_2019_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -132,8 +132,8 @@
     "lon": 120.03,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "中間有停有一個城市叫做 Sengan",
-    "context": "途中停留，有湖與水上人家",
+    "quote": "我去城的時候中間有停有一個城市叫做 Sengkang 它有一個湖 然後那邊有水上人家",
+    "context": "前往托拉賈途中停留一晚，有湖與水上人家",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Compassvale_Court%2C_Sep_06.JPG/330px-Compassvale_Court%2C_Sep_06.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -143,8 +143,8 @@
     "lon": 112.953,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "然後隔天看日出然後再去看火山口",
-    "context": "日出與火山口行程（推測為婆羅摩）"
+    "quote": "坐車坐整天到火山 然後第二天一早起來看日出 然後看火山口",
+    "context": "包車一整天抵達，隔天看日出與火山口（推測為婆羅摩）"
   },
   {
     "name": "烏節路",
@@ -153,7 +153,7 @@
     "lon": 103.832,
     "country": "新加坡",
     "region": "亞洲",
-    "quote": "新加坡有一條很著名的商業街叫烏節路",
+    "quote": "像新加坡有一條很著名的商業街叫烏節路 它英文叫 Orchard Road 會翻成烏節就是它是福建話的翻譯",
     "context": "舉例說明福建話音譯地名"
   },
   {
@@ -163,7 +163,7 @@
     "lon": 103.7,
     "country": "新加坡",
     "region": "亞洲",
-    "quote": "他們有一個工業區叫裕廊工業區",
+    "quote": "那裕廊福建話就是 Jurong 所以他也是這個地名也是福建話翻譯",
     "context": "舉例說明福建話音譯地名"
   }
 ]

@@ -6,7 +6,7 @@
     "lon": 83.01,
     "country": "印度",
     "region": "亞洲",
-    "quote": "橫河邊嘛 那其實我那時候住的地方 就是在橫河邊",
+    "quote": "瓦拉納西其實就是一個聖城 恆河邊 其實我那時候住的地方就是在恆河邊",
     "context": "聖城恆河畔，火葬場與日常生活交融，作者住一週"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 83.011,
     "country": "印度",
     "region": "亞洲",
-    "quote": "那個老城的路真的很窄",
+    "quote": "你知道那個老城的路真的很窄 那個路大概就是一台小車可以過而已 就那個寬度",
     "context": "狹窄巷弄中有優格店，屍體抬過街道"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 83.0107,
     "country": "印度",
     "region": "亞洲",
-    "quote": "北段跟南段都有一個火葬場",
+    "quote": "因為你剛好你的旅社就在兩個火葬場的中間 所以你每天去散步不管往北或南你就是會遇到火葬場",
     "context": "恆河畔火葬場，作者每天散步都會經過"
   },
   {
@@ -36,17 +36,17 @@
     "lon": 83.0102,
     "country": "印度",
     "region": "亞洲",
-    "quote": "有一個很有名的那個優格店 叫Blue La Sea這樣",
+    "quote": "然後我們就我就常常就坐在那邊吃 Lassi 的時候就會有那個屍體從那邊抬過去這樣",
     "context": "老城區知名優格店，邊吃邊看送葬隊伍"
   },
   {
-    "name": "加爾各達",
+    "name": "加爾各答",
     "name_en": "Kolkata",
     "lat": 22.5726,
     "lon": 88.3639,
     "country": "印度",
     "region": "亞洲",
-    "quote": "我覺得我一到加爾各達 我覺得我發現的是那個生命力超強",
+    "quote": "可是我覺得我一到加爾各答 我覺得我發現的是 那個生命力超強的",
     "context": "旅程起點，嘈雜充滿活力的老城市",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kolkata_maidan.jpg/330px-Kolkata_maidan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -57,8 +57,8 @@
     "lon": 88.3519,
     "country": "印度",
     "region": "亞洲",
-    "quote": "有一條街好像叫Souders Street吧 就很多背包客會先到那邊去",
-    "context": "加爾各達背包客聚集街道，小販糾纏"
+    "quote": "因為我那時候是住那個有一條街好像叫 Sudder Street 吧就很多背包客會先到那邊去",
+    "context": "加爾各答背包客聚集街道，小販糾纏"
   },
   {
     "name": "泰姬瑪哈陵",
@@ -67,7 +67,7 @@
     "lon": 78.0421,
     "country": "印度",
     "region": "亞洲",
-    "quote": "就是怎麼會有人為了自己愛的人 把一個東西搞這麼複利堂皇的誇張",
+    "quote": "所以就會覺得還是蠻震撼就是怎麼會有人為了自己愛的人 把一個東西搞得這麼富麗堂皇的誇張",
     "context": "大理石建築震撼，河邊角度最佳，安檢嚴格",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/330px-Taj_Mahal_%28Edited%29.jpeg"
   },
@@ -78,7 +78,7 @@
     "lon": 78.0081,
     "country": "印度",
     "region": "亞洲",
-    "quote": "阿格拉比較有趣的是 那也是我第一次遇到那個 火車delay真的很久",
+    "quote": "我覺得阿格拉比較有趣的是 那也是我第一次遇到那個火車 delay 真的很久這樣",
     "context": "看泰姬陵，火車嚴重誤點"
   },
   {
@@ -88,7 +88,7 @@
     "lon": 75.7873,
     "country": "印度",
     "region": "亞洲",
-    "quote": "塞浦河其實就是粉紅城市 你就是去市集逛",
+    "quote": "然後齋浦爾其實就是粉紅城市你就是其實去市集逛啊我覺得那個東西都反正大家其實去應該都去那邊",
     "context": "拉賈斯坦粉紅城市，逛市集、看電影、老咖啡店",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/330px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -99,17 +99,17 @@
     "lon": 74.5511,
     "country": "印度",
     "region": "亞洲",
-    "quote": "它其實Pushka它本身那個城市 它就是中間一個很大的湖",
+    "quote": "它其實普什卡它本身那個城市它就是中間一個很大的湖 喔一個湖喔在城市裡",
     "context": "湖畔嬉皮小城，可學瑜伽與西塔琴"
   },
   {
-    "name": "久德布爾",
+    "name": "久德浦爾",
     "name_en": "Jodhpur",
     "lat": 26.2389,
     "lon": 73.0243,
     "country": "印度",
     "region": "亞洲",
-    "quote": "就是那個藍色城市 藍色城市 就是他老城區 就整個塗藍色這樣",
+    "quote": "所以我覺得久德浦爾其實很推薦可以在它那個很密集的巷弄裡面去散步然後跟當地人混這樣",
     "context": "藍色老城，巷弄散步與當地人互動",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mehrangarh_Fort_sanhita.jpg/330px-Mehrangarh_Fort_sanhita.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -120,7 +120,7 @@
     "lon": 73.0185,
     "country": "印度",
     "region": "亞洲",
-    "quote": "他有個叫梅蘭加德城堡吧",
+    "quote": "它有個叫梅蘭加爾城堡吧 反正它有一個景點是一個城堡 然後那城堡附近就是坐落了一堆民居這樣",
     "context": "城堡下方民居巷弄可穿梭迷路"
   },
   {
@@ -130,7 +130,7 @@
     "lon": 74.8723,
     "country": "印度",
     "region": "亞洲",
-    "quote": "後來就是去阿姆利哲 那阿姆利哲他其實在行程上比較有趣",
+    "quote": "那阿姆利則他其實在行程上比較有趣的是他因為他是那個啦 巴基斯坦跟印度的邊界所以大家都會去那邊交界看那個",
     "context": "錫克教聖城，鄰近巴基斯坦邊界",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Golden_Temple_Amritsar_Gurudwara_%28cropped%29.jpg/330px-Golden_Temple_Amritsar_Gurudwara_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -141,7 +141,7 @@
     "lon": 74.8765,
     "country": "印度",
     "region": "亞洲",
-    "quote": "所以他那邊有一個廟叫金廟 他是席客教的聖地",
+    "quote": "所以它那邊有一個廟叫金廟它是錫克教的聖地",
     "context": "錫克教聖地，免費香客住宿與公共食堂",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7.jpg/330px-The_Golden_Temple_of_Amrithsar_7.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -152,7 +152,7 @@
     "lon": 74.5727,
     "country": "印度",
     "region": "亞洲",
-    "quote": "大家都會去那邊交界看那個 閱兵是不是",
+    "quote": "對然後那個印度人他的閱兵裡面的那些不管是掌旗或者是表演都超高 都大概選那種 190 幾那種",
     "context": "印巴邊界降旗儀式，士兵高大踢腿競賽"
   },
   {
@@ -162,7 +162,7 @@
     "lon": 73.3425,
     "country": "印度",
     "region": "亞洲",
-    "quote": "他是供奉老鼠 他是供奉老鼠",
+    "quote": "它就是老鼠跟那邊的祭司就是一起生活這樣 所以你要看到他們在讀經的時候 老鼠就在身上坐著",
     "context": "比卡內爾附近，上千隻老鼠與祭司共處"
   }
 ]

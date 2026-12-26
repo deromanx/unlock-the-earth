@@ -6,8 +6,8 @@
     "lon": 46.3003,
     "country": "伊朗",
     "region": "亞洲",
-    "quote": "我在那邊主要就是看了一些他們的一個藍色清真寺我覺得很漂亮",
-    "context": "瓷磚貼了二三十年，大不里士必訪景點"
+    "quote": "然後它那磁磚是一片一片貼 花了二三十年這樣貼上去的",
+    "context": "磁磚一片片貼了二三十年，圖案連續很漂亮"
   },
   {
     "name": "大不里士巴扎",
@@ -16,7 +16,7 @@
     "lon": 46.2919,
     "country": "伊朗",
     "region": "亞洲",
-    "quote": "還有他們的那個很古老的那個Bazaar市集",
+    "quote": "對但是大不里士我覺得它是比其他櫃門再大一些 更大 而且它裡面的設計跟一些天井我覺得都非常非常滿漂亮的",
     "context": "絲路中繼站，規模龐大的古老市集"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 52.8916,
     "country": "伊朗",
     "region": "亞洲",
-    "quote": "我去那邊主要就是要去看他們經典一個大遺蹟叫做波士波里斯",
+    "quote": "波斯波利斯就是以前波斯帝國古代的時候的首都",
     "context": "波斯帝國古都遺跡，約西元前500年",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2018-09-21_Iran%2C_Persepolis%2C_Tachara_%28from_the_southeast%29.jpg/330px-2018-09-21_Iran%2C_Persepolis%2C_Tachara_%28from_the_southeast%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -37,17 +37,17 @@
     "lon": 52.8913,
     "country": "伊朗",
     "region": "亞洲",
-    "quote": "這個地方叫做萬國門就是以前波斯帝國他征服了很多小國家",
+    "quote": "就是以前波斯帝國要征服的很多小國家 然後很多人都要來每年都要來朝貢",
     "context": "薛西斯所建，各國朝貢必經之門"
   },
   {
     "name": "亞茲德祆教聖火寺",
     "name_en": "Yazd Atash Behram Fire Temple",
-    "lat": 31.897,
-    "lon": 54.3689,
+    "lat": 31.8806,
+    "lon": 54.3711,
     "country": "伊朗",
     "region": "亞洲",
-    "quote": "還保留他們的聖火就是他們以前燃燒一直接續到現在的聖火",
+    "quote": "瑣羅亞斯德教的寺廟還保留他們的聖火 就是他們以前燃燒一直接續到現在的聖火沒有熄滅",
     "context": "拜火教聖火持續燃燒至今"
   },
   {
@@ -57,7 +57,7 @@
     "lon": 54.3,
     "country": "伊朗",
     "region": "亞洲",
-    "quote": "以前他們死掉了他們就會帶到山丘上的一個遺蹟",
+    "quote": "反正就是它是一個山坡上的一個遺跡 因為以前他們是天葬",
     "context": "拜火教天葬遺跡，山丘上圍牆中有洞"
   },
   {
@@ -67,18 +67,18 @@
     "lon": 54.3675,
     "country": "伊朗",
     "region": "亞洲",
-    "quote": "他們會有一些做一些高塔然後會有些很多洞在上面",
+    "quote": "所以他們會有一些做一些高塔 然後會有些很多洞在上面 然後它這個系統是連接整個城市所有的房屋",
     "context": "沙漠城市的傳統通風降溫系統"
   },
   {
     "name": "大不里士詩人之墓",
     "name_en": "Mausoleum of the Poets (Tabriz)",
-    "lat": 38.0725,
-    "lon": 46.3417,
+    "lat": 38.0789,
+    "lon": 46.3147,
     "country": "伊朗",
     "region": "亞洲",
-    "quote": "他說他想要去一個地方一個詩人的墓",
-    "context": "與當地母女共乘並被請客的經歷"
+    "quote": "剛好這一群母女她們也要去 她們也要去那個詩人的墓 她們說那你們就跟我們去吧我們就大家一起搭車上車",
+    "context": "與當地母女共乘前往，獲請客與導覽"
   },
   {
     "name": "設拉子",
@@ -87,7 +87,7 @@
     "lon": 52.5311,
     "country": "伊朗",
     "region": "亞洲",
-    "quote": "就跑去一個地方叫色拉子",
+    "quote": "南邊它玫瑰城吧以前種很多玫瑰啦 但是我去那邊主要就是要去看他們經典的一個大遺跡",
     "context": "前往波斯波利斯的據點，玫瑰之城",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Darvaze_Ghoran11.jpg/330px-Darvaze_Ghoran11.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -98,8 +98,39 @@
     "lon": 51.668,
     "country": "伊朗",
     "region": "亞洲",
-    "quote": "我就去了伊斯法漢然後那時候去做沙發衝浪",
+    "quote": "對我就去了伊斯法罕然後那時候去做沙發衝浪",
     "context": "沙發衝浪的不愉快經驗發生地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Naghshe_jahan_01.jpg/330px-Naghshe_jahan_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "大不里士",
+    "name_en": "Tabriz",
+    "lat": 38.08,
+    "lon": 46.2919,
+    "country": "伊朗",
+    "region": "亞洲",
+    "context": "絲路中繼站，居民講土耳其語、較突厥化",
+    "quote": "我覺得還蠻有趣的一個城市而且很多不同的文化 因為它跟伊朗經典路線的文化不太一樣 人不太一樣那邊人會講土耳其語",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Tabriz_Municipality_Sa%27at_Tower.jpg/330px-Tabriz_Municipality_Sa%27at_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "哈馬丹",
+    "name_en": "Hamadan",
+    "lat": 34.7983,
+    "lon": 48.5146,
+    "country": "伊朗",
+    "region": "亞洲",
+    "context": "想看峭壁國王石雕嫌車費貴作罷，城裡閒晃兩天",
+    "quote": "它原本要去那邊看是因為看到他們有一個景點是 它的那個大峭壁上有一個石雕 好像雕了以前國王的一些東西在上面"
+  },
+  {
+    "name": "亞茲德",
+    "name_en": "Yazd",
+    "lat": 31.8974,
+    "lon": 54.3675,
+    "country": "伊朗",
+    "region": "亞洲",
+    "context": "沙漠城市，保留祆教遺址，有沙漠行程",
+    "quote": "因為它就跟其他城市不太一樣 因為它就沙漠裡面的城市"
   }
 ]

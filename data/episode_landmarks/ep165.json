@@ -4,20 +4,20 @@
     "name_en": "Caowudao Plaza",
     "lat": 24.1408,
     "lon": 120.6637,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "在臺中市草悟道廣場 B 區為這些用心的創業青年舉辦頒獎典禮進行表揚",
+    "quote": "歡迎大家到台中市最綠意盎然的草悟道 共同支持在地優質的新創品牌",
     "context": "臺中青創品牌頒獎與市集舉辦地點"
   },
   {
     "name": "鳳凰山",
     "name_en": "Lantau Peak (Fung Wong Shan)",
-    "lat": 22.25,
-    "lon": 113.9333,
+    "lat": 22.2511,
+    "lon": 113.9201,
     "country": "香港",
     "region": "亞洲",
-    "quote": "香港的第二高峰叫做鳳凰山其實就在大嶼山",
-    "context": "講者首次爬山失敗的香港第二高峰"
+    "quote": "其實如果你在鳳凰山上出事的話 你是要直升機把你吊下來的",
+    "context": "講者首次爬山失敗的香港第二高峰，也是看日出名點"
   },
   {
     "name": "大嶼山",
@@ -26,18 +26,18 @@
     "lon": 113.95,
     "country": "香港",
     "region": "亞洲",
-    "quote": "大嶼山其實本身就是一個非常有名的爬山的地方",
+    "quote": "其實你知道嗎坐車到機場機場它的地點就在大嶼山 大嶼山其實本身就是一個非常有名的爬山的地方",
     "context": "機場所在，著名行山地點，路邊有放牧的牛",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Lantau_Island_-_Hong_Kong.svg/330px-Lantau_Island_-_Hong_Kong.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "大帽山",
     "name_en": "Tai Mo Shan",
-    "lat": 22.4083,
+    "lat": 22.4106,
     "lon": 114.1244,
     "country": "香港",
     "region": "亞洲",
-    "quote": "最簡單的就是那個大茂山就是香港第一高峰",
+    "quote": "然後像大帽山它其實公車根本已經開到半山了 就已經在半山腰了 所以你已經保送一半了",
     "context": "香港最高峰，公車可達半山，交通便利"
   },
   {
@@ -47,18 +47,18 @@
     "lon": 114.1455,
     "country": "香港",
     "region": "亞洲",
-    "quote": "入門的話當然最簡單的應該是太平山",
+    "quote": "然後呢太平山還有一個特色就是它可以看山下就是港島的景色 然後你就看著港島然後看到對面的九龍",
     "context": "入門行山首選，有纜車，可俯瞰港島九龍夜景"
   },
   {
     "name": "山頂廣場",
-    "name_en": "The Peak Tower / Peak Galleria",
-    "lat": 22.2706,
+    "name_en": "The Peak Galleria",
+    "lat": 22.2704,
     "lon": 114.1498,
     "country": "香港",
     "region": "亞洲",
-    "quote": "到了山頂廣場然後逛一逛然後你再找一個山徑的路線走下來",
-    "context": "太平山纜車終點，可由此步行下山"
+    "quote": "那你可以坐纜車上去 然後到了山頂廣場然後逛一逛 然後你再找一個山徑的路線",
+    "context": "搭纜車上山後可逛逛，再循山徑步行下山"
   },
   {
     "name": "山頂纜車",
@@ -67,7 +67,7 @@
     "lon": 114.1588,
     "country": "香港",
     "region": "亞洲",
-    "quote": "因為太平山有纜車然後它的纜車就是觀光客都會去的地方",
+    "quote": "因為纜車最近才剛更新 所以很漂亮然後是屋頂是玻璃窗 但是呢就是人很多因為它剛更新所以所有觀光客都會衝去",
     "context": "剛翻新的玻璃屋頂纜車，遊客眾多需排隊"
   },
   {
@@ -77,7 +77,7 @@
     "lon": 114.1371,
     "country": "香港",
     "region": "亞洲",
-    "quote": "從香港大學那邊就有山徑可以上去然後一路都有標誌",
+    "quote": "其實從香港大學那邊就有山徑可以上去 然後一路都有標誌所以不太會走錯",
     "context": "徒步上太平山的登山口之一"
   },
   {
@@ -87,7 +87,7 @@
     "lon": 114.2406,
     "country": "香港",
     "region": "亞洲",
-    "quote": "龍脊就是港島的最東邊它像一個龍的背一樣",
+    "quote": "它的特色就是 它看海看得非常清楚 因為它是在香港的最東邊",
     "context": "推薦進階行山路線，海景絕佳但無遮蔭"
   },
   {
@@ -97,7 +97,7 @@
     "lon": 114.1167,
     "country": "香港",
     "region": "亞洲",
-    "quote": "我會先推薦周潤發的故鄉南丫島",
+    "quote": "所以我就是想說那我來推薦南丫島因為它是那個大偶像中的故鄉",
     "context": "周潤發故鄉，有家樂徑、海鮮與豆花"
   },
   {
@@ -108,7 +108,7 @@
     "country": "香港",
     "region": "亞洲",
     "quote": "家樂徑就是名副其實就是 family trail 就是大人小孩都可以走",
-    "context": "南丫島連接兩個港口的親子友善步道"
+    "context": "南丫島大人小孩都能走的步道，走完吃海鮮"
   },
   {
     "name": "中環碼頭",
@@ -117,18 +117,18 @@
     "lon": 114.1582,
     "country": "香港",
     "region": "亞洲",
-    "quote": "你可以從譬如說從中環碼頭你就可以坐船到其中一個港口",
+    "quote": "所以你可以從譬如說從中環碼頭 你就可以坐船到其中一個港口",
     "context": "前往南丫島的搭船起點"
   },
   {
-    "name": "二刀（孖峰）",
-    "name_en": "Twin Peaks (Hong Kong Island)",
+    "name": "孖崗山",
+    "name_en": "The Twins",
     "lat": 22.253,
     "lon": 114.185,
     "country": "香港",
     "region": "亞洲",
-    "quote": "我爬過最難的一個山叫做 twin peak",
-    "context": "港島南北貫穿的鐵人訓練路線"
+    "quote": "我其實都是爬比較簡單的山 那我爬過最難的一個山叫做 twin peak",
+    "context": "兩座山頭、由港島北切到赤柱的鐵人訓練路線"
   },
   {
     "name": "赤柱",
@@ -137,7 +137,28 @@
     "lon": 114.212,
     "country": "香港",
     "region": "亞洲",
-    "quote": "當然最後的獎賞就是衝到赤柱去好好吃一頓這樣",
+    "quote": "當然最後的獎賞就是衝到赤柱去 然後好好吃一頓這樣",
     "context": "Twin Peak 路線終點，用餐慶功"
+  },
+  {
+    "name": "香港",
+    "name_en": "Hong Kong",
+    "lat": 22.3193,
+    "lon": 114.1694,
+    "country": "香港",
+    "region": "亞洲",
+    "context": "都市叢林外滿是山林，山都能一日來回",
+    "quote": "然後再加上香港最重要的是它其實很容易到達 就是它所有的山 基本上你都可以規劃就是當天攻頂的那種"
+  },
+  {
+    "name": "新加坡",
+    "name_en": "Singapore",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "country": "新加坡",
+    "region": "亞洲",
+    "context": "地勢平、綠化好，凡事規劃周全，組屋人人住得起",
+    "quote": "所以你住在新加坡的時候你會覺得什麼事情都是規劃過的",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/330px-Flag_of_Singapore.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

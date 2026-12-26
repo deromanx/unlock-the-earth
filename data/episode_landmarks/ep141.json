@@ -6,18 +6,18 @@
     "lon": 102.633,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "我覺得永真很棒 非常棒",
+    "quote": "而且他的我覺得永珍的氛圍整體就是讓人覺得步調很慢很輕鬆",
     "context": "寮國首都，氣氛悠閒、咖啡廳多，作者最想重返",
     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/330px-Vientiane_-_Patuxai_-_0003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "萬榮",
+    "name": "旺陽",
     "name_en": "Vang Vieng",
     "lat": 18.923,
     "lon": 102.448,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "旺陽真的是一個party city",
+    "quote": "因為旺陽真的是一個 party city 真的我一到旺陽真的是嚇壞了就是這個地方的遊客密集怎麼這麼高",
     "context": "派對小鎮，石灰岩地形、藍色潟湖與輪胎漂流",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/VientianeProvince_VangVieng9_tango7174.jpg/330px-VientianeProvince_VangVieng9_tango7174.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -28,7 +28,7 @@
     "lon": 103.218,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "封沙灣是一個小鎮",
+    "quote": "所以你誤打誤撞到豐沙灣其實 反而有看到大家看不到的東西 其實蠻沉重的一個城市",
     "context": "越戰集束炸彈遺留地，有排雷NGO與被炸毀佛像"
   },
   {
@@ -38,7 +38,7 @@
     "lon": 103.158,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "石缸平原的一個景點",
+    "quote": "它這地方的草皮有很多坑洞 那就是這個坑洞就是當時被炸開的坑洞",
     "context": "草坪滿布炸彈坑洞，見證戰爭遺痕"
   },
   {
@@ -48,18 +48,18 @@
     "lon": 102.135,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "龍坡邦是世界的化遺產嘛",
-    "context": "世界遺產古城，佈施文化與觀光化"
+    "quote": "因為它是世界文化遺產 所以說這個地方它的知名度跟觀光資源一定比較多",
+    "context": "世界文化遺產，布施文化與觀光化"
   },
   {
-    "name": "蒙羅伊",
+    "name": "孟威村",
     "name_en": "Muang Ngoi Neua",
-    "lat": 20.595,
-    "lon": 102.68,
+    "lat": 20.708,
+    "lon": 102.682,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "蒙羅伊這個村落是它其實不大",
-    "context": "需搭船抵達的原始小村，佈施更貼近日常"
+    "quote": "孟威的話這條很特別的是它也是要搭船去的一個地方 就是它沒有辦法直接開車或者是你用其他方式抵達一個村落",
+    "context": "需搭船抵達的原始小村，布施更貼近日常"
   },
   {
     "name": "農橋",
@@ -68,8 +68,8 @@
     "lon": 102.612,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "我在北上到了那個農橋",
-    "context": "前往蒙羅伊的小鎮，作為轉乘點"
+    "quote": "然後農橋就是要去孟威的一個小城鎮",
+    "context": "前往孟威的小鎮，作為轉乘點"
   },
   {
     "name": "會曬",
@@ -78,8 +78,8 @@
     "lon": 100.416,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "會賽就是在邊界上",
-    "context": "湄公河慢船終點，寮泰邊境口岸"
+    "quote": "應該說我是先從那個龍坡邦搭船 然後到會塞 會塞就是在邊界上",
+    "context": "從龍坡邦搭船兩天抵達，位於寮泰邊界"
   },
   {
     "name": "湄公河",
@@ -88,7 +88,7 @@
     "lon": 100.4,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "都是在美工河上",
+    "quote": "你可以看到你船開在中間嘛 你左邊是泰國 然後右邊是寮國",
     "context": "搭船兩天，左泰國右寮國的邊界景象",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mekong-River-Near-Luang-Prabang.jpg/330px-Mekong-River-Near-Luang-Prabang.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -99,7 +99,17 @@
     "lon": 106.2,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "P了一個叫做胡志明小徑",
+    "quote": "北越領導人他那時候就是在寮國這邊闢了一個叫做胡志明小徑 就是專門運送物資給南越前線的北越的那個軍人",
     "context": "越戰北越運補路線，遭美軍大量轟炸"
+  },
+  {
+    "name": "豐沙里",
+    "name_en": "Phongsaly",
+    "lat": 21.68,
+    "lon": 102.104,
+    "country": "寮國",
+    "region": "亞洲",
+    "context": "原想去看阿卡族村落，卻誤去豐沙灣",
+    "quote": "豐沙里它是一個看少數民族阿卡村的地方 然後我想要去那裡 結果我去到豐沙灣"
   }
 ]

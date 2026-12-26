@@ -6,7 +6,7 @@
     "lon": 35.2345,
     "country": "以色列",
     "region": "亞洲",
-    "quote": "他原本應該叫西牆，然後哭牆是他的外號",
+    "quote": "他們會拿一張紙 然後把你這一些什麼心願或是想對神說的話寫在紙上 然後把它摺一摺插到那個石頭縫裡面",
     "context": "猶太人祈禱與塞心願紙條的聖地，旅程首晚造訪",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Westernwall2.jpg/330px-Westernwall2.jpg"
   },
@@ -17,8 +17,8 @@
     "lon": 35.2297,
     "country": "以色列",
     "region": "亞洲",
-    "quote": "你就在那個老城區的正中心",
-    "context": "作者住宿所在，戰時空蕩蕩的觀光體驗",
+    "quote": "就是它的城區是好幾個門 有什麼大馬士革門獅子門 很多很有名的很有歷史性的城牆",
+    "context": "來賓換宿入住處，戰時街道空無一人",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2014-06_East_Jerusalem_090_%2814936890061%29.jpg/330px-2014-06_East_Jerusalem_090_%2814936890061%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -28,8 +28,8 @@
     "lon": 35.5389,
     "country": "巴勒斯坦",
     "region": "亞洲",
-    "quote": "我們從來來回回，我不知道為什麼我們可以走10個小時",
-    "context": "約旦與西岸間關口，朝聖者潮造成通關十小時"
+    "quote": "北部跟南部是比較國際正式的關口 但是中部的關口是比較一個臨時性的關口",
+    "context": "約旦與西岸間關口，朝聖潮使通關耗時十小時"
   },
   {
     "name": "橄欖山",
@@ -38,19 +38,19 @@
     "lon": 35.2456,
     "country": "以色列",
     "region": "亞洲",
-    "quote": "我們就走過去，大概二十幾分鐘，到橄欖山去俯瞰耶路撒冷",
-    "context": "俯瞰耶路撒冷並觀察依宗教劃分的墓園",
+    "quote": "聖殿山這邊是穆斯林的墳墓 然後山谷下是基督徒 然後再到橄欖山的山坡上是猶太人的墳墓",
+    "context": "俯瞰耶路撒冷，觀察依宗教劃分的墓園",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/2013-Aerial-Mount_of_Olives.jpg/330px-2013-Aerial-Mount_of_Olives.jpg"
   },
   {
-    "name": "聖殿山（haram al-Sharif）",
+    "name": "聖殿山",
     "name_en": "Temple Mount",
     "lat": 31.778,
     "lon": 35.2354,
     "country": "以色列",
     "region": "亞洲",
-    "quote": "耶路撒冷老城，他在聖殿山上面，他也是一座小山丘",
-    "context": "老城所在高地，附近清真寺使伊朗不敢攻擊",
+    "quote": "我覺得耶路撒冷老城它有點像它在聖殿山上面 它也是一座小山丘 然後經過一個小低谷後到橄欖山",
+    "context": "老城所在的小山丘，與橄欖山隔一小谷",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg/330px-Jerusalem-2013%282%29-Aerial-Temple_Mount-%28south_exposure%29.jpg"
   },
   {
@@ -60,8 +60,8 @@
     "lon": 35.2358,
     "country": "以色列",
     "region": "亞洲",
-    "quote": "我們在哭牆旁邊或是在清真寺旁邊，你過一個門不用一分鐘就到清真寺",
-    "context": "穆斯林聖地，因禮拜日封鎖，也成為安全依據"
+    "quote": "我們在哭牆旁邊或是在清真寺旁邊 真的只在旁邊就是你過一個門 不用一分鐘就到清真寺",
+    "context": "禮拜時段只限穆斯林進入，被視為不會遭攻擊的安全依據"
   },
   {
     "name": "特拉維夫",
@@ -70,8 +70,8 @@
     "lon": 34.7818,
     "country": "以色列",
     "region": "亞洲",
-    "quote": "特拉威夫市中心有被轟一顆在那個他們的大樓",
-    "context": "戰時遭轟炸，臺灣辦事處所在地"
+    "quote": "然後特拉維夫市中心有被轟一顆 在那個他們的大樓",
+    "context": "戰時市中心大樓遭轟炸，台灣駐處辦公室所在地"
   },
   {
     "name": "安曼",
@@ -80,7 +80,7 @@
     "lon": 35.9106,
     "country": "約旦",
     "region": "亞洲",
-    "quote": "從安曼就是首都，往中部是最方便的",
-    "context": "約旦首都，關口前後的交通起點與撤僑終點"
+    "quote": "因為從安曼首都往中部是最方便的 車程蠻近的大概 30 分鐘可以到關口",
+    "context": "約旦首都，前往關口的起點與撤僑終點"
   }
 ]

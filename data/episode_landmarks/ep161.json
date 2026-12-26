@@ -6,8 +6,8 @@
     "lon": 8.035,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "一開始落腳的地方叫Alba",
-    "context": "皮埃蒙特榛果節與白松露節所在小鎮，費列羅總部"
+    "quote": "Alba 中文好像叫阿爾巴吧 它是皮埃蒙特大區那邊一個還滿有名的觀光小鎮",
+    "context": "皮埃蒙特觀光小鎮，白松露節舉辦地、費列羅總部"
   },
   {
     "name": "朗格-蒙費拉托葡萄園景觀",
@@ -16,18 +16,18 @@
     "lon": 8.02,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "他們那邊有一個聯合國世界遺產",
-    "context": "釀酒區丘陵葡萄園，作者在此健行六小時"
+    "quote": "他們那邊有一個聯合國世界遺產 叫做 Langhe Monferrato 它特別地方是那邊是一個釀酒區",
+    "context": "世界遺產釀酒區丘陵葡萄園，作者健行六小時"
   },
   {
-    "name": "戈雷米里亞",
+    "name": "科爾泰米利亞",
     "name_en": "Cortemilia",
     "lat": 44.585,
     "lon": 8.19,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "他那個地方叫做Gordemiria",
-    "context": "榛果盛產山城，榛果節舉辦地"
+    "quote": "它那個地方叫做 Cortemilia 那也算是一個榛果的盛產的地方",
+    "context": "偏遠山谷的榛果產地，榛果節舉辦地，中古石屋林立"
   },
   {
     "name": "米蘭",
@@ -36,8 +36,8 @@
     "lon": 9.19,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "我離開Alba之後的第一站是去米蘭",
-    "context": "探訪甜點店，對傳統甜點感到失望",
+    "quote": "但是那時候在米蘭的甜點店看到的就是 那巧克力坨耶 欸真的他們就是一坨在那邊",
+    "context": "甜點外觀樸拙不精緻，作者初到時感到失望",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Milan_Cathedral_from_Piazza_del_Duomo.jpg/330px-Milan_Cathedral_from_Piazza_del_Duomo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -47,8 +47,8 @@
     "lon": 13.777,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "一個東北方叫做Trieste的地方",
-    "context": "奧匈影響的海港，吃到驚豔的蘋果酥捲",
+    "quote": "那在 Trieste 那個地方真的是 它海水的味道特別淡 然後有一點清甜的感覺",
+    "context": "受奧匈影響的度假海港，海水偏淡，吃到驚豔的蘋果酥捲",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Trieste_%2828766391880%29.jpg/330px-Trieste_%2828766391880%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -58,8 +58,8 @@
     "lon": 8.934,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "一個叫Genova的地方",
-    "context": "松露獵人需前往私人莊園申請採松露執照",
+    "quote": "他說因為他要去的地方是那個一個叫做 Genova 的地方 就熱內亞 就我們有聽到義大利的熱內亞他是在靠海邊的地方",
+    "context": "松露獵人到此地私人莊園申請採松露執照",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Piazza_de_Ferrari%2C_Genoa.jpg/330px-Piazza_de_Ferrari%2C_Genoa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -69,8 +69,8 @@
     "lon": 11.343,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "你如果去Bologna的話",
-    "context": "以公主長髮為靈感的麵條塔傳說",
+    "quote": "那他們的傳統他們就把它加在塔裡面 但是那是因為他們以前有個公主 她的頭髮很長很漂亮",
+    "context": "仿公主長髮、以乾燥麵條做的塔；也有米做的甜點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Torri_di_Bologna%2C_Bologna.jpg/330px-Torri_di_Bologna%2C_Bologna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -80,8 +80,8 @@
     "lon": 15.087,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "西西島東方有一個叫Catania的地方",
-    "context": "百年老店的粒雪冰配布里歐麵包",
+    "quote": "也是我覺得西西里島應該全島最好吃的 granita 在 Catania 那邊 也是那種百年老店",
+    "context": "西西里東部大城，百年老店的冰沙配布里歐麵包",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Catania_vista_dall%27alto_e_il_vulcano_Etna_a_sovrastarla.jpg/330px-Catania_vista_dall%27alto_e_il_vulcano_Etna_a_sovrastarla.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -91,19 +91,9 @@
     "lon": 15.554,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "一個叫Messina的地方",
-    "context": "作者在西西里實習的東岸地區",
+    "quote": "然後那時候我們在一個海岸邊 就是東部海岸 一個叫 Messina 的地方靠近 Messina 的城鎮",
+    "context": "作者實習的甜點店位於附近海岸小城，面向地中海",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Messina_2003.JPG/330px-Messina_2003.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
-  },
-  {
-    "name": "贊克萊",
-    "name_en": "Zancle (Messina area)",
-    "lat": 38.19,
-    "lon": 15.555,
-    "country": "義大利",
-    "region": "歐洲",
-    "quote": "我們在那個地方是一個小城叫做Zanglia",
-    "context": "作者實習甜點店所在小城，面向地中海"
   },
   {
     "name": "艾特納火山",
@@ -112,8 +102,8 @@
     "lon": 14.994,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "模仿那個東邊有一個艾特納火山",
-    "context": "東邊尖形炸飯團的形狀靈感來源"
+    "quote": "那它長得是有點像火山的形狀 那有意思說就是模仿那個東邊有一個艾特納火山",
+    "context": "西西里東邊尖形炸飯糰的形狀靈感"
   },
   {
     "name": "巴勒莫主教堂",
@@ -122,8 +112,8 @@
     "lon": 13.356,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "在巴勒摩的時候那邊有一個主教堂",
-    "context": "修女以杏仁膏做彩繪水果的由來"
+    "quote": "彩繪水果是很久很久以前在巴勒摩的時候 那邊有一個主教堂 當地蠻有名的",
+    "context": "相傳修女以杏仁膏做彩繪水果供奉主教"
   },
   {
     "name": "甘奇里湖",
@@ -132,7 +122,37 @@
     "lon": 15.627,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "我們一開始是去西西里的東北方一個湖",
-    "context": "養殖淡菜與海鮮餐廳聚集地，買菜辦派對"
+    "quote": "因為那個湖它叫做 Ganzirri 然後那個湖基本上附近很多海鮮餐廳",
+    "context": "養殖淡菜、海鮮餐廳聚集，作者在此買菜辦派對"
+  },
+  {
+    "name": "莫迪卡",
+    "name_en": "Modica",
+    "lat": 36.859,
+    "lon": 14.761,
+    "country": "義大利",
+    "region": "歐洲",
+    "context": "作者帶回的巧克力產地，製法與別處不同",
+    "quote": "但是因為特別地方是義大利的 modica 它做巧克力的方式跟其他地方不一樣"
+  },
+  {
+    "name": "布龍泰",
+    "name_en": "Bronte",
+    "lat": 37.789,
+    "lon": 14.833,
+    "country": "義大利",
+    "region": "歐洲",
+    "context": "西西里東部小村，九月底舉辦開心果節",
+    "quote": "然後所以開心果節在西西里島的 東邊一個叫做 Bronte 的一個小村"
+  },
+  {
+    "name": "Unforgettable 餐廳",
+    "name_en": "Unforgettable",
+    "lat": 45.07,
+    "lon": 7.686,
+    "country": "義大利",
+    "region": "歐洲",
+    "context": "杜林米其林一星餐廳，以精緻手法轉化傳統甜點",
+    "quote": "那它是米其林一星它也是我在義大利唯一吃的一家米其林餐廳"
   }
 ]

@@ -1,13 +1,13 @@
 [
   {
-    "name": "上師街",
-    "name_en": "Hastings Street (Downtown Eastside)",
+    "name": "喪屍街",
+    "name_en": "East Hastings Street (Downtown Eastside)",
     "lat": 49.281,
     "lon": -123.099,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "我們還特意去上師街參觀這樣",
-    "context": "溫哥華市中心街區，毒品與遊民問題觸目驚心"
+    "quote": "我們還特意去喪屍街參觀這樣 真的滿觸目驚心的",
+    "context": "溫哥華市中心特定街區，芬太尼使用者與遊民密集，觸目驚心"
   },
   {
     "name": "溫哥華列治文",
@@ -16,8 +16,8 @@
     "lon": -123.133,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "那時候我們不是還去那個Richmond，Richmond那個早期的華人區嗎",
-    "context": "華人密集區，無需英文即可生活"
+    "quote": "而且那時候我們不是還去那個 Richmond Richmond 那個早期的華人區嘛",
+    "context": "發展已久的華人區，完全不用講英文也能生活"
   },
   {
     "name": "溫哥華中國城",
@@ -26,7 +26,7 @@
     "lon": -123.103,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "那個市中心可能也是或是中國城的附近，也通常有可能是比較髒亂",
+    "quote": "然後那個市中心可能也是或是中國城那附近也通常也可能是比較髒亂 或者是遊民比較多的地方",
     "context": "市中心中國城一帶較髒亂、遊民多"
   },
   {
@@ -36,8 +36,8 @@
     "lon": -79.381,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "比較像是信義區，比較像是華人街的靠近湖邊那邊",
-    "context": "湖邊繁華精緻的社畜商業區"
+    "quote": "比較像是華爾街的金融區 那邊就是稍微比較繁華一些這樣子 但那邊我也是覺得社畜感比較重一點",
+    "context": "像信義區、華爾街般繁華，社畜感重、穿著最精緻"
   },
   {
     "name": "多倫多大學舊城區",
@@ -46,8 +46,8 @@
     "lon": -79.396,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "多倫多大學那附近的那個舊城區，就是他有一些古老的建築物",
-    "context": "古老建築與學術氣息，歐洲感較強"
+    "quote": "或是多倫多大學附近的舊城區 就是它有一些古老的建築物然後又有學術氣息加乘 就會覺得它比較有歷史底蘊的感覺",
+    "context": "古老建築加上學術氣息，歐洲感與歷史底蘊較強"
   },
   {
     "name": "布蘭普頓",
@@ -56,8 +56,8 @@
     "lon": -79.762,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "印度是有一個算他們的近郊城市，叫Brandon",
-    "context": "多倫多近郊的印度人聚居城市",
+    "quote": "印度是有一個算他們的近郊城市叫 Brampton 那邊就是像是 Richmond 在溫哥華一樣就是一個印度城",
+    "context": "多倫多近郊的印度城，類似溫哥華的列治文",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Peel_Art_Gallery%2C_Museum_and_Archives_Building_%28PAMA%29.jpg/330px-Peel_Art_Gallery%2C_Museum_and_Archives_Building_%28PAMA%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -67,8 +67,8 @@
     "lon": -135.055,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "白馬不是一個大地方，所以你要很粗淺的去認識這個地方其實是很快的",
-    "context": "育空首府，生活機能佳但人少冬季嚴寒"
+    "quote": "對我覺得白馬令人意外就是它生活機能真的很好 要什麼 它基本上都在你開車可能五分鐘內的距離",
+    "context": "育空地區的生活中心，機能佳、戶外活動多，但人少冬季嚴寒"
   },
   {
     "name": "蒙特婁市中心",
@@ -77,8 +77,8 @@
     "lon": -73.573,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "英語區其實就是比較市中心的那邊",
-    "context": "英法語各半、年輕活力、房租便宜"
+    "quote": "英語區其實就是真的是市中心 就是可能觀光客比較集中的地方 就真的走在路上的體感是",
+    "context": "蒙特婁英語區所在，觀光客集中，英法語各半；房租便宜"
   },
   {
     "name": "魁北克市",
@@ -87,8 +87,29 @@
     "lon": -71.208,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "魁北克市真的是非常一個sleeping city",
-    "context": "純法語、安靜封閉的小城",
+    "quote": "然後我那時候在魁北克市就真的也是覺得路上真的是沒什麼人 車也很少 就是一個很安靜很安靜的地方",
+    "context": "純法語、路上人車稀少，安靜封閉的小城",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Quebec_City_skyline_from_L%C3%A9vis.jpg/330px-Quebec_City_skyline_from_L%C3%A9vis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "溫哥華",
+    "name_en": "Vancouver",
+    "lat": 49.283,
+    "lon": -123.121,
+    "country": "加拿大",
+    "region": "美洲",
+    "context": "依山傍水、自然風光佳，加拿大唯一冬天不冷之地，華人比例極高",
+    "quote": "溫哥華真的自然風光真的是超級讚 然後它有一個非常大的優點是它是全加拿大唯一冬天不冷的地方"
+  },
+  {
+    "name": "多倫多",
+    "name_en": "Toronto",
+    "lat": 43.653,
+    "lon": -79.383,
+    "country": "加拿大",
+    "region": "美洲",
+    "context": "民族多元、小區域多，來賓心目中最宜居的首選，但地形平坦",
+    "quote": "所以我覺得多倫多的城市相對比較多元 然後就是其實真的蠻多區域可以去逛逛的",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg/330px-Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

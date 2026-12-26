@@ -7,7 +7,7 @@
     "country": "中國",
     "region": "亞洲",
     "quote": "有一次就是我在新疆的喀什那邊擺攤 然後我是擺了一整天 但是沒有任何一個人來",
-    "context": "在喀什廣場擺攤一整天無人光顧，推測與伊斯蘭禁偶像崇拜有關",
+    "context": "在喀什廣場擺攤一整天無人光顧，推測與穆斯林禁偶像崇拜有關",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/H%C3%ABytgah_Mosque%2C_Kashi_%2820230923100109%29.jpg/330px-H%C3%ABytgah_Mosque%2C_Kashi_%2820230923100109%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,40 +17,40 @@
     "lon": 28.978,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "我在土耳其卻是大賺了很多筆",
+    "quote": "畢竟在伊斯坦堡它民風本來就比較開放 因為那邊太多外國人了",
     "context": "民風開放、外國人多，畫肖像擺攤大賺",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "西安街頭",
+    "name": "西安",
     "name_en": "Xi'an",
     "lat": 34.265,
     "lon": 108.954,
     "country": "中國",
     "region": "亞洲",
-    "quote": "那時候西安的街上其實不能擺攤 所以我要常常跑警察",
-    "context": "擺攤被警察沒收，得知是臺灣人後歸還；也靠客人請客省飯錢",
+    "quote": "那時候西安的街上其實不能擺攤 所以我要常常跑警察 那有一次我在擺的時候警察是突然冒出來他就直接把我的東西收走",
+    "context": "擺攤被警察沒收，得知是台灣人後歸還；客人常請吃飯",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/City_wall_of_Xi%27an_51550-Xian_%2827959363326%29.jpg/330px-City_wall_of_Xi%27an_51550-Xian_%2827959363326%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "納達姆大會會場",
+    "name": "那達慕大會會場",
     "name_en": "Naadam Festival Venue (Ulaanbaatar)",
     "lat": 47.909,
     "lon": 106.92,
     "country": "蒙古",
     "region": "亞洲",
-    "quote": "我擺攤是在叫做納達木大會",
-    "context": "閉幕音樂會旁擺攤，人潮太多被請收攤"
+    "quote": "所以那時候剛好是納達木大會的閉幕 然後那時候他們政府就辦了一個很大型的音樂的 在廣場辦一個音樂會",
+    "context": "閉幕音樂會旁擺攤，人潮太多被警察請收攤"
   },
   {
     "name": "尚吉巴島",
-    "name_en": "Zanzibar",
+    "name_en": "Zanzibar Island",
     "lat": -6.165,
     "lon": 39.202,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "它是一個非常觀光的一個島",
-    "context": "向當地人打聽到私人家庭便當，省下餐費",
+    "quote": "它是一個非常觀光的一個島 所以那時候很多很多餐廳都是很貴的那種餐廳",
+    "context": "觀光島餐廳貴，經當地人帶路到私人家庭吃便宜便當",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Zanzibar.svg/330px-Flag_of_Zanzibar.svg.png"
   }
 ]

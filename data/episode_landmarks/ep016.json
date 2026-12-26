@@ -6,7 +6,7 @@
     "lon": 13.4435,
     "country": "德國",
     "region": "歐洲",
-    "quote": "那個地方就很像是一個工業風的廢墟",
+    "quote": "那個地方就很像是一個工業風的廢墟 它非常大的建築物 然後你也知道就是那種東歐時期的建築其實都很冷",
     "context": "柏林知名男同志夜店，詳述全裸之夜與場內自由氛圍"
   },
   {
@@ -16,7 +16,29 @@
     "lon": 110.37,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "你說印尼爪哇島的日熱",
+    "quote": "可是標錯價一晚只要 15 塊美金 15 塊美金的清淡率",
     "context": "在標錯價的度假飯店住宿，並認識當地人"
+  },
+  {
+    "name": "東京",
+    "name_en": "Tokyo",
+    "lat": 35.6762,
+    "lon": 139.6503,
+    "country": "日本",
+    "region": "亞洲",
+    "context": "轉機停留一晚，首次獨自去男同志三溫暖的啟蒙之旅",
+    "quote": "對我就覺得哇這個地方好特別因為它其實很大 它大概好像有五層樓",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/330px-Skyscrapers_of_Shinjuku_2009_January.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "柏林",
+    "name_en": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405,
+    "country": "德國",
+    "region": "歐洲",
+    "context": "城市氛圍自由多元，另去需通關密語、不限性傾向的派對",
+    "quote": "主要是柏林的整個城市的氛圍都是非常的自由和多元 你可以做任何你想做的事情",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Museumsinsel_Berlin_Juli_2021_1_%28cropped%29_b.jpg/330px-Museumsinsel_Berlin_Juli_2021_1_%28cropped%29_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

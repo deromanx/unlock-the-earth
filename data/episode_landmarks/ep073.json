@@ -6,7 +6,7 @@
     "lon": -16.629,
     "country": "西班牙",
     "region": "非洲",
-    "quote": "今天我們要去加拉利群島",
+    "quote": "它不是在西班牙本土也不在那個也不在地中海 那它是在北非外海 我後來看一下地圖它應該算是在北迴歸線上",
     "context": "本集主題，西班牙位於北非外海的海外領土"
   },
   {
@@ -16,8 +16,8 @@
     "lon": -15.589,
     "country": "西班牙",
     "region": "非洲",
-    "quote": "我花比較多的時間是在大加拉利島",
-    "context": "作者停留最久的島，有森林、沙漠與火山"
+    "quote": "那像大加納利島就有一個另外一個暱稱叫做微型大陸 那為什麼它叫微型大陸",
+    "context": "作者停留最久的島，暱稱微型大陸，有森林、沙漠與火山"
   },
   {
     "name": "特內里費島",
@@ -26,7 +26,7 @@
     "lon": -16.605,
     "country": "西班牙",
     "region": "非洲",
-    "quote": "旁邊有一個叫Denelife",
+    "quote": "就是那個 Tenerife 那個省的旗子省旗是跟蘇格蘭國旗一樣就是藍底然後白色叉叉",
     "context": "另一座主要島嶼，以嘉年華會與省旗聞名"
   },
   {
@@ -36,17 +36,17 @@
     "lon": -15.43,
     "country": "西班牙",
     "region": "非洲",
-    "quote": "那個大家立島的首都叫做las palmas",
-    "context": "大加那利島首府，黃色公車Guagua可達"
+    "quote": "就是那個大加納利島的首都叫做 Las Palmas 就是走你要留在市區玩的話你就是搭黃 guagua",
+    "context": "大加那利島首府，市區搭黃色公車Guagua"
   },
   {
-    "name": "德爾特（三毛故居小鎮）",
-    "name_en": "Teldé",
-    "lat": 28.007,
-    "lon": -15.416,
+    "name": "特爾德（三毛故居小鎮）",
+    "name_en": "Telde",
+    "lat": 27.993,
+    "lon": -15.419,
     "country": "西班牙",
     "region": "非洲",
-    "quote": "到了那個三毛的那個故居的地方叫做Delte",
+    "quote": "到了那個三毛的那個故居的地方叫做 Telde 然後我到那邊我就發現整個超安靜",
     "context": "三毛故居所在安靜小鎮，鄰居保留遺物"
   },
   {
@@ -56,17 +56,17 @@
     "lon": -15.4143,
     "country": "西班牙",
     "region": "非洲",
-    "quote": "最經典就是他們的哥倫布 那個 哥倫布之家",
-    "context": "典型加那利風格木雕陽臺建築與博物館"
+    "quote": "就是那個哥倫布博物館啦 它的它其實就是很典型的加納利風格的房子 所以它那個窗台就是最經典的那種款式這樣",
+    "context": "哥倫布博物館，典型加那利風格木雕窗台建築"
   },
   {
     "name": "上帝的手指",
     "name_en": "Dedo de Dios",
-    "lat": 28.1546,
-    "lon": -15.7096,
+    "lat": 28.1,
+    "lon": -15.711,
     "country": "西班牙",
     "region": "非洲",
-    "quote": "叫做上帝的手指",
+    "quote": "也是在大加納利島上面叫做上帝的手指 上帝的手指 就是它是一個石岩就是石頭很大的石頭它是直直的",
     "context": "大加那利島上形似手指的直立巨巖",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Dedo_de_Dios_am_30.09.2005.jpg/330px-Dedo_de_Dios_am_30.09.2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -77,18 +77,18 @@
     "lon": -15.5733,
     "country": "西班牙",
     "region": "非洲",
-    "quote": "甚至有一個海灘叫做英國人海灘",
-    "context": "因英國遊客眾多而得名的度假海灘",
+    "quote": "我們等一下會介紹可是我去的那個島它的甚至有一個海灘叫做英國人海灘 因為很多英國人在上面",
+    "context": "大加那利島海灘，據說因英國遊客多而得名",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Playa_des_ingles_shoppingbeach_A.jpg/330px-Playa_des_ingles_shoppingbeach_A.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "臺灣飯店",
+    "name": "台灣飯店",
     "name_en": "Restaurante Taiwan",
     "lat": 28.4636,
     "lon": -16.2518,
     "country": "西班牙",
     "region": "非洲",
-    "quote": "加拿大利群道有一個餐廳叫做臺灣飯店",
-    "context": "特內裡費島上招牌有鶴的中式餐廳"
+    "quote": "Restaurant de Chino就是中式餐廳 然後台灣它的名字叫台灣 叫台灣的中式餐廳叫台灣飯店",
+    "context": "加那利群島上招牌有鶴的中式餐廳，作者路過未入"
   }
 ]

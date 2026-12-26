@@ -2,12 +2,12 @@
   {
     "name": "蘇德街",
     "name_en": "Sudder Street",
-    "lat": 22.5626,
-    "lon": 88.351,
+    "lat": 22.5536,
+    "lon": 88.352,
     "country": "印度",
     "region": "亞洲",
-    "quote": "Suder Street附近有個穆斯林的社區這樣",
-    "context": "加爾各達背包客街，附近穆斯林社區夜晚被帶去吃喝",
+    "quote": "Sudder Street 附近有一個穆斯林的社區這樣 就大家帶我去吃超多東西亂吃啦",
+    "context": "加爾各答背包客區，附近穆斯林社區夜晚被帶去吃喝",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sudder_Street_%2814660873888%29.jpg/330px-Sudder_Street_%2814660873888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -17,19 +17,18 @@
     "lon": 88.3426,
     "country": "印度",
     "region": "亞洲",
-    "quote": "加爾克蘭火車站算是好一點",
-    "context": "第一次搭印度夜車，車站大廳席地而坐的人群"
+    "quote": "沒想到真的是印度的火車站就是這個樣子 我覺得後來想想就是加爾各答火車站算是好一點",
+    "context": "第一次搭印度夜車，被騙子帶上往北部的火車"
   },
   {
-    "name": "布達戈亞（疑為巴德瓦曼）",
-    "name_en": "Bardhaman",
-    "lat": 23.2324,
-    "lon": 87.8615,
+    "name": "菩提伽耶",
+    "name_en": "Bodh Gaya",
+    "lat": 24.6961,
+    "lon": 84.9869,
     "country": "印度",
     "region": "亞洲",
-    "quote": "結果我發現它叫布達戈亞",
-    "context": "被帶去刷卡領錢買摩托車的城市，發現方向不對",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Burdwan_Flyover.png/330px-Burdwan_Flyover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "quote": "結果發現它叫菩提伽耶 菩提伽耶其實是在加爾各答西邊比較偏西邊",
+    "context": "被載去刷卡領錢買摩托車的城市，發現方向不對"
   },
   {
     "name": "瓦迦邊境",
@@ -38,7 +37,7 @@
     "lon": 74.5729,
     "country": "印度",
     "region": "亞洲",
-    "quote": "因為他就是很多觀光客要去邊界",
+    "quote": "例如說我那時候在阿姆利則 然後有些人也是想要騙你去 因為他就是很多觀光客要去那個邊界",
     "context": "阿姆利則攬客喊Border，用搞笑方式應對"
   },
   {
@@ -48,7 +47,7 @@
     "lon": 70.9129,
     "country": "印度",
     "region": "亞洲",
-    "quote": "它是一個就是城堡的一端嘛",
+    "quote": "欸幹就很便宜還可以住到古堡這樣 可是裡面陳設其實基本上沒有很好啦",
     "context": "住在沙漠古堡內，喝大麻優格差點無法動彈",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Jaisalmer_forteresse.jpg/330px-Jaisalmer_forteresse.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

@@ -1,13 +1,13 @@
 [
   {
-    "name": "盧納（盧尼）",
+    "name": "盧尼",
     "name_en": "Luni",
     "lat": 44.067,
     "lon": 10.017,
     "country": "義大利",
     "region": "歐洲",
-    "quote": "然後它在打的是一個意大利的城市叫做Luna",
-    "context": "哈斯坦假裝病死受洗，混入教堂後攻陷此大理石城"
+    "quote": "然後進去到教堂的時候棺木一打開哈斯坦就在裡面直接復活 然後把整個教堂的人屠了一遍之後",
+    "context": "哈斯坦裝病裝死，藉葬禮混入教堂後攻陷這座大理石城"
   },
   {
     "name": "君士坦丁堡",
@@ -16,7 +16,7 @@
     "lon": 28.976,
     "country": "土耳其",
     "region": "歐洲",
-    "quote": "君士坦尼寶第一次知道的這種傢夥存在",
+    "quote": "他們就兩支然後就先搶了 然後差點打下差點 那個時候當下君士坦丁堡第一次知道有這種傢伙存在",
     "context": "羅斯人（東漂維京人）曾突襲拜占庭首都",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Byzantine_Constantinople-en.png/330px-Byzantine_Constantinople-en.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -27,7 +27,7 @@
     "lon": 2.347,
     "country": "法國",
     "region": "歐洲",
-    "quote": "那個時候巴黎只是一個中央的小島",
+    "quote": "可是那個時候巴黎跟現在巴黎差多了那個時候巴黎只是一個中央的那個小島 那時候還沒有發展起來",
     "context": "維京人圍攻早期巴黎，拆走城牆鐵柵欄當紀念品"
   }
 ]

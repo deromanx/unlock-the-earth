@@ -2,12 +2,12 @@
   {
     "name": "清洲城",
     "name_en": "Kiyosu Castle",
-    "lat": 35.2008,
-    "lon": 136.8481,
+    "lat": 35.2155,
+    "lon": 136.8425,
     "country": "日本",
     "region": "亞洲",
-    "quote": "信長的居城不在那古野城而是在近郊的青州城",
-    "context": "信長的居城，小而精緻、遊客稀少，信長迷必訪"
+    "quote": "然後清洲城當然是重建的 這就是以前信長的居城 可是現在它的規模可能只有名古屋城的十分之一",
+    "context": "信長的居城，重建後小而精緻、遊客稀少，信長迷必訪"
   },
   {
     "name": "名古屋城",
@@ -16,18 +16,19 @@
     "lon": 136.8993,
     "country": "日本",
     "region": "亞洲",
-    "quote": "大部分人去名古屋都會看名古屋城",
+    "quote": "名古屋的主城是那古野城 很大 你進去看的時候會發現哇它的園區很大",
     "context": "由德川家康重修的名古屋主城，遊客眾多"
   },
   {
-    "name": "桶狹間",
-    "name_en": "Okehazama",
+    "name": "桶狹間古戰場",
+    "name_en": "Okehazama Battlefield",
     "lat": 35.06,
     "lon": 136.98,
     "country": "日本",
     "region": "亞洲",
-    "quote": "桶霞間其實桶霞間現在也是有遺址",
-    "context": "信長奇襲今川義元的古戰場，位置不確定僅有紀念碑"
+    "quote": "但說實在的桶狹間到底具體在哪裡 大家也說不太清楚 它不是一個點這樣",
+    "context": "信長奇襲斬殺今川義元處，確切位置不明，僅有紀念碑",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Map_%28Okehazama-Midori_Ward-Nagoya-Aichi%29.png/330px-Map_%28Okehazama-Midori_Ward-Nagoya-Aichi%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "熱田神宮",
@@ -36,7 +37,7 @@
     "lon": 136.9071,
     "country": "日本",
     "region": "亞洲",
-    "quote": "叫熱田神宮 日本三大神宮之一",
+    "quote": "叫熱田神宮 日本三大神宮之一 信長去那邊跟神禱告",
     "context": "信長出陣桶狹間前禱告之處"
   },
   {
@@ -46,8 +47,8 @@
     "lon": 138.3834,
     "country": "日本",
     "region": "亞洲",
-    "quote": "他老家老巢就是在靜岡郡府城",
-    "context": "今川家根據地，後為德川家康居城，現為公園",
+    "quote": "所以現在現今的駿府城的格局比較像是德川家康奠定的 那你在裡面可以看到一堆什麼家康公的什麼雕像什麼",
+    "context": "今川家根據地，後為德川家康居城，現為公園並有考古區",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Sunpu-castle_tatsumi-yagura.JPG/330px-Sunpu-castle_tatsumi-yagura.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -57,18 +58,18 @@
     "lon": 138.4639,
     "country": "日本",
     "region": "亞洲",
-    "quote": "九能山上面有個神社叫東照宮",
-    "context": "德川家康埋葬處，可同時眺望靜岡市、富士山與大海"
+    "quote": "然後久能山上面有個神社叫東照宮 這個地方蠻值得看的因為這個就是德川家康下葬的地方",
+    "context": "德川家康下葬處，可眺望靜岡、富士山與大海，有纜車"
   },
   {
     "name": "武田神社（躑躅崎館遺址）",
     "name_en": "Takeda Shrine",
-    "lat": 35.6769,
-    "lon": 138.5687,
+    "lat": 35.6872,
+    "lon": 138.5776,
     "country": "日本",
     "region": "亞洲",
-    "quote": "現在被改建成原址被改建成叫武田神社的地方",
-    "context": "武田信玄居館遺址，民宅間有信玄墓"
+    "quote": "所以怎麼說它的主城叫做躑躅崎館現在已經化為平地 現在被改建成原址被改建成叫武田神社的地方 它是個神社祭拜一些武田家的名將跟信玄",
+    "context": "武田信玄居館躑躅崎館遺址，改建為祭祀信玄的神社"
   },
   {
     "name": "濱松城",
@@ -77,8 +78,8 @@
     "lon": 137.7197,
     "country": "日本",
     "region": "亞洲",
-    "quote": "在冰松城這個城堡旁邊有一棵松樹",
-    "context": "家康三方原敗逃後掛鎧甲的松樹所在"
+    "quote": "那所以在濱松城這個城堡旁邊有一棵松樹 然後他們有一個立一個小碑 它寫說家康公掛鎧松",
+    "context": "家康三方原敗逃後回城，有掛鎧甲的家康公掛鎧松"
   },
   {
     "name": "三方原古戰場",
@@ -87,8 +88,8 @@
     "lon": 137.69,
     "country": "日本",
     "region": "亞洲",
-    "quote": "三方元之戰過沒多久他就病死了",
-    "context": "武田信玄大破織田德川聯軍的戰場"
+    "quote": "因為三方原這一場是單方面的武田家狂虐織田跟德川聯軍 織田跟德川聯軍被打到屁滾尿流",
+    "context": "武田信玄大破織田德川聯軍的戰場，位於濱松市附近"
   },
   {
     "name": "小田原城",
@@ -97,8 +98,8 @@
     "lon": 139.1553,
     "country": "日本",
     "region": "亞洲",
-    "quote": "戰國名城從來沒有被攻陷過",
-    "context": "北條家居城，投降標誌戰國時代結束",
+    "quote": "不管是武田信玄上杉謙信 豐臣秀吉德川家康都包圍過小田原城 但是從來沒有真的把它攻陷",
+    "context": "北條家居城，從未被攻陷，1590年投降，戰國時代結束",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Odawara-jo.jpg/330px-Odawara-jo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -108,8 +109,8 @@
     "lon": 135.7683,
     "country": "日本",
     "region": "亞洲",
-    "quote": "這個時候就經過了京都附近的一個地方叫做本能寺",
-    "context": "明智光秀叛變、信長切腹之地"
+    "quote": "對他就是明智光秀突然間發動叛變 一萬多人包圍本能寺信長裡面就有一百多個人",
+    "context": "明智光秀叛變包圍，信長在此切腹"
   },
   {
     "name": "大阪城",
@@ -118,8 +119,8 @@
     "lon": 135.5262,
     "country": "日本",
     "region": "亞洲",
-    "quote": "蓋出一個史上最屌的城 大阪城 這是它蓋的",
-    "context": "豐臣秀吉所建的最宏偉城池",
+    "quote": "就是蓋小城 然後蓋蓋蓋蓋蓋到後來它可能就是聲揚大全 蓋出一個大阪城這樣",
+    "context": "豐臣秀吉所建，被稱為史上最屌的城",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Osaka_Castle_03bs3200.jpg/330px-Osaka_Castle_03bs3200.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -129,8 +130,8 @@
     "lon": 139.7036,
     "country": "日本",
     "region": "亞洲",
-    "quote": "新宿有很多這種什麼風俗店",
-    "context": "夜生活、牛郎店與酒醉景象的街區"
+    "quote": "因為新宿有很多這種什麼風俗店 風俗產業 你在街上你會看到很多在攬客的",
+    "context": "風俗店與牛郎街頭攬客的街區"
   },
   {
     "name": "澀谷",
@@ -139,8 +140,8 @@
     "lon": 139.7005,
     "country": "日本",
     "region": "亞洲",
-    "quote": "我們在故意在澀谷待了很晚",
-    "context": "等待醉客奇景卻撲空的地點",
+    "quote": "不是人超多首先人爆多 但是大家看起來都超正常 完全沒有這種喝醉的感覺",
+    "context": "半夜蹲點想看醉客奇景，十二點卻撲空",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Shibuya_skyline_from_Tokyu_Plaza_in_Omotesando%2C_Harajuku%2C_Tokyo%2C_2024_May.jpg/330px-Shibuya_skyline_from_Tokyu_Plaza_in_Omotesando%2C_Harajuku%2C_Tokyo%2C_2024_May.jpg"
   },
   {
@@ -150,7 +151,39 @@
     "lon": 139.7004,
     "country": "日本",
     "region": "亞洲",
-    "quote": "新宿附近就有一個很有名的大酒保公園",
-    "context": "街頭站立攬客的知名地點"
+    "quote": "就是像新宿附近就有一個很有名的大久保公園 它就那邊就很多站在路邊 年輕女子",
+    "context": "新宿附近，許多女子站在路邊等待招攬"
+  },
+  {
+    "name": "武田信玄公墓",
+    "name_en": "Takeda Shingen's Grave",
+    "lat": 35.683,
+    "lon": 138.579,
+    "country": "日本",
+    "region": "亞洲",
+    "context": "兩棟公寓間的小塊地，立著武田信玄的墓碑",
+    "quote": "真的是民宅中間 literally 民宅中間兩間公寓 中間有一塊小地 立個墓碑 他說這是武田信玄公"
+  },
+  {
+    "name": "甲府",
+    "name_en": "Kofu",
+    "lat": 35.6623,
+    "lon": 138.5683,
+    "country": "日本",
+    "region": "亞洲",
+    "context": "山中盆地，武田家根據地，有信玄愛泡的溫泉",
+    "quote": "甲府這邊這個盆地裡面很多溫泉 那信玄以前很喜歡泡溫泉 因為他覺得泡溫泉好像可以改善他的那個肺結核",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Kofu_montage.jpg/330px-Kofu_montage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "富士山",
+    "name_en": "Mount Fuji",
+    "lat": 35.3606,
+    "lon": 138.7274,
+    "country": "日本",
+    "region": "亞洲",
+    "context": "主持人第一次親眼看到，住宿可選山景房",
+    "quote": "By the way 富士山真的很讚 因為我是第一次看到富士山",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/330px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
   }
 ]

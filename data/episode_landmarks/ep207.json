@@ -1,13 +1,13 @@
 [
   {
-    "name": "曼德勒大皇宮",
+    "name": "曼德勒皇宮",
     "name_en": "Mandalay Palace",
-    "lat": 22.0047,
-    "lon": 96.0956,
+    "lat": 21.9925,
+    "lon": 96.0962,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "我的hustle其實距離那個曼德勒的大皇宮大概就三四個街口三四個block",
-    "context": "住宿位置參照點，並提及皇宮內不安全",
+    "quote": "然後他甚至跟我說曼德勒市區的那個大皇宮裡面都不安全什麼地方都不安全",
+    "context": "講者住處離皇宮三四個街口，旅館員工說皇宮內不安全",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Mandalay_Palace%2C_Myanmar.jpg/330px-Mandalay_Palace%2C_Myanmar.jpg"
   },
   {
@@ -17,29 +17,30 @@
     "lon": 94.8585,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "到了蒲幹平原之後你才會理解到什麼叫樹大便是美",
-    "context": "萬座佛塔的平原，講者看日出與遇賣畫人",
+    "quote": "那比較不一樣的是說就蒲甘它是就一望無際的平原上面有很多的大大小小的佛寺佛塔",
+    "context": "佛塔遍布平原，講者登塔看日出，遇到賣畫人的話術",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bagan%2C_Burma.jpg/330px-Bagan%2C_Burma.jpg"
   },
   {
     "name": "敏貢白塔",
-    "name_en": "Mingun Pahtodawgyi Area (Hsinbyume Pagoda)",
+    "name_en": "Hsinbyume Pagoda",
     "lat": 22.0508,
     "lon": 96.0153,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "過了伊洛瓦底江對面有一個叫敏貢的小城市他有一個有名的佛塔",
-    "context": "白色佛塔上有反抗軍士兵駐守"
+    "quote": "佛塔 網美系佛塔 然後它外觀全部都是白色的 然後它的底座是有點波浪狀的",
+    "context": "伊洛瓦底江對岸白色波浪狀佛塔，塔上有反抗軍駐守",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Mya_Thein_Tan_Pagoda%2C_Min_Kun.jpg/330px-Mya_Thein_Tan_Pagoda%2C_Min_Kun.jpg"
   },
   {
     "name": "因瓦古城",
     "name_en": "Inwa (Ava)",
-    "lat": 21.8667,
-    "lon": 95.9833,
+    "lat": 21.857,
+    "lon": 95.978,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "有一個叫英瓦古城",
-    "context": "曼德勒南郊景點，受局勢影響通行"
+    "quote": "曼德勒它的景點除了市區之外其實還有一些郊區的點比如說有一個叫因瓦古城 因為因瓦古城它其實在市區的南邊",
+    "context": "曼德勒南郊古城，與市區在同側，講者包嘟嘟車前往"
   },
   {
     "name": "伊洛瓦底江",
@@ -48,8 +49,8 @@
     "lon": 96.02,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "伊洛瓦底江上面有兩條跨江的大橋",
-    "context": "跨江大橋通行狀況每日變動",
+    "quote": "比如說伊洛瓦底江上面有兩條跨江的大橋 那每一天能不能過那個江 就每一天的情況都不一樣",
+    "context": "曼德勒段兩座跨江大橋設有崗哨，每天能否通行都不同",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Irrawaddy-River-Myanmar-Burma-2005.jpg/330px-Irrawaddy-River-Myanmar-Burma-2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -59,18 +60,51 @@
     "lon": 96.9,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "英來湖比較是自然風光",
-    "context": "以腳劃漁夫聞名，講者因故未前往",
+    "quote": "因為茵萊湖比較是自然風光 因為就是看到一些比較那種經典的緬甸的明信片會出現就是漁夫",
+    "context": "以腳踩捕魚籠的漁夫聞名，講者因班車太少與腹瀉沒有前往",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Inle_Lake_%28Myanmar%29.jpg/330px-Inle_Lake_%28Myanmar%29.jpg"
   },
   {
-    "name": "昂山市場",
+    "name": "翁山市場",
     "name_en": "Bogyoke Aung San Market",
     "lat": 16.7769,
     "lon": 96.156,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "他其實在那個翁山市市場他裡面就很多因為緬甸的產域嘛",
-    "context": "玉石與紀念品市場，黑市換匯所在"
+    "quote": "它其實在那個翁山市場它裡面就很多 因為緬甸產玉嘛 它就很多賣玉啊賣紀念品啊什麼的",
+    "context": "賣玉石與紀念品的市場，店內有黑市換匯，講者換到1美元兌6000緬幣"
+  },
+  {
+    "name": "仰光",
+    "name_en": "Yangon",
+    "lat": 16.795,
+    "lon": 96.16,
+    "country": "緬甸",
+    "region": "亞洲",
+    "context": "離衝突區最遠的第一大城，商場生活如常，是講者旅程的起點與終點",
+    "quote": "所以在仰光裡面就是大家好像過得如常的這種消費主義生活 對就是一個大城市吧這樣",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/ShwedagonPagoda.jpg/330px-ShwedagonPagoda.jpg"
+  },
+  {
+    "name": "曼德勒",
+    "name_en": "Mandalay",
+    "lat": 21.9588,
+    "lon": 96.0891,
+    "country": "緬甸",
+    "region": "亞洲",
+    "context": "棋盤狀街道的第二大城，夜間宵禁，講者遇上軍事檢查哨",
+    "quote": "然後因為曼德勒他整個城市的規劃其實真的是完完整整的棋盤方格 什麼第一街第二街然後真的是四四方方的",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Mandalay%2C_Myanmar.jpg/330px-Mandalay%2C_Myanmar.jpg"
+  },
+  {
+    "name": "仰光國際機場",
+    "name_en": "Yangon International Airport",
+    "lat": 16.9073,
+    "lon": 96.1332,
+    "country": "緬甸",
+    "region": "亞洲",
+    "context": "沒有大眾運輸往返市區，講者在航廈柱子後面跟機場警察換錢",
+    "quote": "因為它現在機場到市區沒有大眾運輸 你只能搭計程車或是 Grab 它有 Grab",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Yangon_International_Airport_MRD-2.jpg/330px-Yangon_International_Airport_MRD-2.jpg"
   }
 ]

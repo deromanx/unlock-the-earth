@@ -6,7 +6,7 @@
     "lon": 115.263,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "那烏布他也是巴黎島非常受遊客歡迎的一個區域",
+    "quote": "但是我覺得它跟 Kuta 相比的話 我覺得它是商業化跟在地文化拿捏最平衡的地方",
     "context": "商業化與在地文化最平衡，可見居民日常與宗教生活"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 115.172,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "庫塔算是巴黎島南端就是很熱鬧的",
+    "quote": "Kuta 算是峇里島南端 就是很熱鬧的一個城鎮還是城市",
     "context": "高度商業化的海灘鬧區，也是爆炸案發生地"
   },
   {
@@ -26,18 +26,18 @@
     "lon": 115.1685,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "會到庫塔一座紀念碑去為過去就是不幸罹難的亡生者為他們舉行那個欺負儀式",
-    "context": "2002年恐攻舊址，每年10月12日舉行紀念儀式"
+    "quote": "就是這一天很多人去這個紀念碑它的前身就是被恐攻的一間夜總會",
+    "context": "2002年恐攻夜總會舊址，每年10月12日舉行祈福儀式"
   },
   {
-    "name": "巴釐島梯田",
+    "name": "峇里島梯田",
     "name_en": "Bali Rice Terraces",
     "lat": -8.4312,
     "lon": 115.279,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "巴黎島他們的比如說宣傳照片跟影片一定會有一個東西叫做梯田",
-    "context": "金黃梯田景觀與蘇巴克水利系統，列世界文化遺產"
+    "quote": "那個陽光照在梯田上 它會呈現那個金黃色的稻田 然後反射出來這樣子",
+    "context": "日出時呈金黃色，蘇巴克水利系統列世界文化遺產"
   },
   {
     "name": "布拉坦水神廟",
@@ -46,8 +46,8 @@
     "lon": 115.1668,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "像很多人會去的那個什麼布拉坦水神廟就很多人會去打卡的地方",
-    "context": "祭拜水神的湖上神廟，火山形成的天然水庫"
+    "quote": "然後像那個很多人會去的那個什麼布拉坦水神廟 就很多人會去打卡的地方其實也是在祭拜水神",
+    "context": "祭拜水神的熱門打卡點，火山爆發形成天然水庫"
   },
   {
     "name": "金巴蘭",
@@ -56,18 +56,29 @@
     "lon": 115.165,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "因為爆炸案當天這對夫婦的先生他要去京巴蘭就是另外一個海灘",
-    "context": "司機父親當天帶客前往的海灘，因而躲過爆炸",
+    "quote": "如果當天不是因為要陪這位夫婦的先生去金巴蘭的話 他今天也不知道他爸爸還會不會在這世界上",
+    "context": "司機父親當天陪客人前往的海灘，因而躲過爆炸",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Jimbaran200507-1.jpg/330px-Jimbaran200507-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "宜珍火山",
+    "name": "伊真火山",
     "name_en": "Ijen Crater",
     "lat": -8.058,
     "lon": 114.242,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "我東爪哇第一個要確定是宜珍火山",
-    "context": "東爪哇行程起點，從峇裡島乘船即可抵達東爪哇"
+    "quote": "然後它其實離峇里島沒有太遠 就是說從峇里島坐船到伊真火山 30 分鐘就到了",
+    "context": "東爪哇行程首站，從峇里島搭船約30分鐘可到"
+  },
+  {
+    "name": "沙灣拿吉",
+    "name_en": "Savannakhet",
+    "lat": 16.557,
+    "lon": 104.752,
+    "country": "寮國",
+    "region": "亞洲",
+    "context": "Yoyo重返寮國當數位遊牧，咖啡廳多、步調悠閒",
+    "quote": "因為那邊咖啡廳很多啦 所以沙灣拿吉現在也是一個數位遊牧的重鎮嗎",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Savannakhet1.JPG/330px-Savannakhet1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

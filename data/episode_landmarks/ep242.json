@@ -1,12 +1,12 @@
 [
   {
-    "name": "凱旋門（勝利門）",
+    "name": "永珍凱旋門",
     "name_en": "Patuxai",
     "lat": 17.9704,
     "lon": 102.6194,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "我覺得Pattusai遠勝巴黎的凱旋門",
+    "quote": "比如說你也去過他們的那個凱旋門它叫 Patuxai 凱旋門早就建好了是寮國人自己建的",
     "context": "寮國人自建的凱旋門，旁有中國援建噴水池引發議論",
     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/330px-Vientiane_-_Patuxai_-_0003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,27 +17,27 @@
     "lon": 102.58,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "有一個地方叫做三江",
+    "quote": "對靠近機場那邊一區它就是整個是中國城 所有的東西都是你可以看到招牌全部都是中文",
     "context": "永珍近機場的中國城，招牌全是中文"
   },
   {
     "name": "泰寮友誼大橋",
     "name_en": "Thai–Lao Friendship Bridge",
-    "lat": 17.8977,
-    "lon": 102.738,
+    "lat": 17.8811,
+    "lon": 102.7136,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "徒步走那個太遼有一大橋",
-    "context": "主持人當年從泰國徒步過境進入永珍"
+    "quote": "因為那時候我去永珍的時候是徒步走那個太寮友誼大橋 從廊開那邊走到邊境過境之後",
+    "context": "主持人當年從廊開徒步過境進入永珍"
   },
   {
-    "name": "中央廣場購物中心（烏東他尼）",
-    "name_en": "Central Plaza Udon Thani",
-    "lat": 17.387,
-    "lon": 102.798,
+    "name": "中央廣場購物中心（烏隆他尼）",
+    "name_en": "CentralPlaza Udon Thani",
+    "lat": 17.4055,
+    "lon": 102.8003,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "Central Plaza 很大的 mall",
+    "quote": "但基本上我們自己去的話我們就是去 Udon Thani 去那個 mall 那個 central plaza",
     "context": "永珍外派圈採買、吃麥當勞、看電影的首選"
   },
   {
@@ -47,7 +47,7 @@
     "lon": 102.742,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "弄開那邊有好多百貨公司",
+    "quote": "因為我記得沒錯 Nong Khai 那邊有好多百貨公司 好像專門就是讓寮國人可以跨進去那邊瘋狂 shopping 的地方",
     "context": "泰寮邊境城市，寮國人常去購物",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nong_Khai_Old_City_Hall.jpg/330px-Nong_Khai_Old_City_Hall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -58,7 +58,7 @@
     "lon": 102.448,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "從永珍到旺陽開車可以一個半小時",
+    "quote": "從永珍到旺陽 開車可以一個半小時 非常的順暢 很筆直的高速公路",
     "context": "中國援建高速公路讓永珍到旺陽縮短為一個半小時",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/VientianeProvince_VangVieng9_tango7174.jpg/330px-VientianeProvince_VangVieng9_tango7174.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -69,17 +69,28 @@
     "lon": 102.1348,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "還在建到龍坡邦的",
-    "context": "高速公路、中寮鐵路延伸目的地，也有巴西儀式體驗"
+    "quote": "我知道龍坡邦在那個 有一些旅行社他們會讓觀光客去體驗這個 Baci ceremony",
+    "context": "中老鐵路可達，旅行社提供觀光客 Baci 儀式體驗"
   },
   {
-    "name": "ITEC 週六市集",
+    "name": "ITECC 週六市集",
     "name_en": "ITECC Vientiane",
     "lat": 17.939,
     "lon": 102.596,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "每一個星期六在ITEC",
+    "quote": "然後你去那裡它有一大片 前面一大片是賣那個蔬果就是農作物 但是在後面賣很多野味",
     "context": "週六有機農場與野味市集，推薦觀光客造訪"
+  },
+  {
+    "name": "永珍",
+    "name_en": "Vientiane",
+    "lat": 17.9757,
+    "lon": 102.6331,
+    "country": "寮國",
+    "region": "亞洲",
+    "context": "本集主角城市，外派生活鬆弛、八年間建設大變",
+    "quote": "所以我很多同事都我們很多朋友都會說永珍是一個東南亞的珍寶",
+    "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/330px-Vientiane_-_Patuxai_-_0003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

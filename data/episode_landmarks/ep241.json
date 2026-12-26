@@ -6,19 +6,19 @@
     "lon": 37.3556,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "吉利馬雜祿山它是一棵的這樣就是它不是一個山脈",
-    "context": "獨立聳立的雪頂高山，討論是否爬山，蜜月選擇避開攀登",
+    "quote": "而且我沒記錯的話吉力馬札羅山它是一顆的這樣 就是它不是一個山脈 它是一座這樣有點像富士山那種感覺",
+    "context": "獨立聳立的雪頂高山，從飛機上眺望，蜜月避開七天攀登",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/330px-Kilimanjaro_from_Amboseli.jpg"
   },
   {
-    "name": "阿魯夏",
+    "name": "阿魯沙",
     "name_en": "Arusha",
     "lat": -3.3869,
     "lon": 36.683,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "然後你們就從阿魯莎開始展開你們的旅程",
-    "context": "蜜月旅程在坦尚尼亞本土的起點",
+    "quote": "也不能說小鎮就是有一個城鎮叫阿魯莎 它其實就是坦尚尼亞的算是旅遊中心嘛",
+    "context": "坦尚尼亞旅遊中心，蜜月旅程在本土的起點",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Arusha_City_view.jpg/330px-Arusha_City_view.jpg"
   },
   {
@@ -28,29 +28,29 @@
     "lon": 36.0,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "我們去的第一個叫做塔蘭吉雷",
+    "quote": "對 Tarangire 國家公園它就是大象很多",
     "context": "第一個造訪的國家公園，以大象眾多著稱",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Tarangine_%2862%29.jpg/330px-Tarangine_%2862%29.jpg"
   },
   {
-    "name": "恩戈羅恩戈羅自然保護區",
+    "name": "恩戈羅恩戈羅保護區",
     "name_en": "Ngorongoro Conservation Area",
     "lat": -3.2,
     "lon": 35.5,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "他是一個自然保留局叫做Grongoro",
-    "context": "第二站，以黑犀牛聞名的自然保護區",
+    "quote": "然後第一個就是 Ngorongoro 它其實是一個火山的生態系 所以裡面有黑犀牛算它的特色產品",
+    "context": "第二站，火山生態系保護區，以黑犀牛聞名",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ngorongoro-1001-2.jpg/330px-Ngorongoro-1001-2.jpg"
   },
   {
-    "name": "塞倫蓋蒂國家公園",
+    "name": "塞倫蓋提國家公園",
     "name_en": "Serengeti National Park",
     "lat": -2.3333,
     "lon": 34.8333,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "Serengeti就是看大前行的地方",
+    "quote": "然後再來就是 Serengeti Serengeti 就是大遷徙 它就是看動物跑到哪一個地方 那我們人就到哪個地方去看",
     "context": "動物大遷徙之地，入口處有中國援助標示",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Serengeti-Landscape-2012.JPG/330px-Serengeti-Landscape-2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -61,7 +61,7 @@
     "lon": 39.2026,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "到了桑吉巴島,就感覺怎麼樣",
+    "quote": "然後甚至阿曼王朝的那個國王還把那個根據地直接 王都直接遷到桑吉巴",
     "context": "旅程後半的海島，阿曼影響深、觀光化重"
   },
   {
@@ -71,18 +71,38 @@
     "lon": 39.1921,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "我們剛到那個桑極巴首府叫石頭城",
-    "context": "尚吉巴首府古城，世界遺產，奴隸與香料貿易舊址",
+    "quote": "對啊然後所以就是因為珊瑚礁所以造起來白白的 所以叫石頭城",
+    "context": "尚吉巴首府古城，世界遺產，珊瑚石建築，奴隸與香料貿易舊址",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Zanzibar_sultan_palace.jpg/330px-Zanzibar_sultan_palace.jpg"
   },
   {
     "name": "尚吉巴香料市場",
-    "name_en": "Zanzibar Spice Market (Darajani Market)",
+    "name_en": "Darajani Market",
     "lat": -6.1637,
     "lon": 39.193,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "我們在香料市場買東西",
+    "quote": "那邊香草莢價格大概是 就是香料市場大概差不多可能五分之一喔",
     "context": "購買香草莢遭坑價，與鄉下價差五倍"
+  },
+  {
+    "name": "石頭城奴隸市場遺址",
+    "name_en": "Old Slave Market",
+    "lat": -6.165,
+    "lon": 39.1916,
+    "country": "坦尚尼亞",
+    "region": "非洲",
+    "context": "昔日奴隸交易市場古蹟，解說奴隸生活環境",
+    "quote": "然後它就是有一些以前奴隸交易市場的古蹟 你可以去參觀然後它也會去解釋說當時奴隸的生活環境有多麼的糟"
+  },
+  {
+    "name": "佛萊迪・墨裘瑞博物館",
+    "name_en": "Freddie Mercury Museum",
+    "lat": -6.1609,
+    "lon": 39.1891,
+    "country": "坦尚尼亞",
+    "region": "非洲",
+    "context": "皇后合唱團主唱出生地博物館，多為歐美遊客造訪",
+    "quote": "然後那邊還有弄一個博物館 就是讓世界各地的人去參觀 然後大部分都是歐美的遊客去參觀"
   }
 ]

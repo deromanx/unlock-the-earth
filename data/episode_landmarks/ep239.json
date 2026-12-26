@@ -6,8 +6,8 @@
     "lon": 24.934,
     "country": "立陶宛",
     "region": "歐洲",
-    "quote": "我們去了一個地方叫水上城堡它叫特拉卡伊",
-    "context": "湖中島上的十四世紀城堡，大公國繁盛象徵，可劃鴨子船",
+    "quote": "反正它是立陶宛一個很特別的景點是因為它是一個湖中島 然後那個島上蓋了一座城堡",
+    "context": "湖中島上的十四世紀城堡，大公國繁盛象徵，可划鴨子船",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Trakai_castle_2016.jpg/330px-Trakai_castle_2016.jpg"
   },
   {
@@ -17,19 +17,18 @@
     "lon": 23.8761,
     "country": "立陶宛",
     "region": "歐洲",
-    "quote": "在考納斯一個比較有名的經典叫做第九要塞",
+    "quote": "第九要塞本來是一個要塞 但後來在二戰期間就變成了一個關押猶太人的地方 所以它現在轉型做成一個人權園區",
     "context": "二戰關押猶太人，現為人權紀念園區"
   },
   {
-    "name": "考納斯市政廳",
-    "name_en": "Kaunas Town Hall",
-    "lat": 54.899,
-    "lon": 23.8855,
+    "name": "卡蘭塔自焚紀念地",
+    "name_en": "Romas Kalanta memorial",
+    "lat": 54.8972,
+    "lon": 23.9092,
     "country": "立陶宛",
     "region": "歐洲",
-    "quote": "在考納斯老街的一個市政廳前面公園的地板有放幾塊石頭",
-    "context": "青年自焚抗議蘇聯，地板刻名紀念",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Kaunas_Town_Hall_1%2C_Kaunas%2C_Lithuania_-_Diliff.jpg/330px-Kaunas_Town_Hall_1%2C_Kaunas%2C_Lithuania_-_Diliff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "quote": "還有一個地板上有用大理石刻了一個人的名字 然後那個人是一個年輕人他在蘇聯統治時期的時候 他在市政廳門口自焚",
+    "context": "青年自焚抗議蘇聯之處，地板刻名、石頭鋪蓋燒痕"
   },
   {
     "name": "考納斯老城",
@@ -38,28 +37,28 @@
     "lon": 23.8858,
     "country": "立陶宛",
     "region": "歐洲",
-    "quote": "在考納斯老街的一個市政廳前面",
-    "context": "市政廳所在的歷史街區"
+    "quote": "在考納斯老街的一個市政廳前面 公園的地板有放幾塊石頭",
+    "context": "受訪者口中的考納斯老街"
   },
   {
-    "name": "考納斯日本領事館（杉原千畝紀念館）",
-    "name_en": "Sugihara House, Kaunas",
+    "name": "杉原千畝紀念館（前日本領事館）",
+    "name_en": "Sugihara House",
     "lat": 54.9099,
     "lon": 23.9276,
     "country": "立陶宛",
     "region": "歐洲",
-    "quote": "我再跑靠近一點然後發現那是一個以前的外交領事館",
-    "context": "日本外交官二戰發放猶太人逃難簽證之處"
+    "quote": "就是一個日本外交官 然後他在二戰時期的時候他在立陶宛的考納斯當外交官員 然後他就是專門做簽證核發的",
+    "context": "日本外交官二戰時發放猶太人逃難簽證之處"
   },
   {
     "name": "考納斯綠林體育館",
-    "name_en": "Zalgiris Arena",
+    "name_en": "Žalgiris Arena",
     "lat": 54.8908,
     "lon": 23.9064,
     "country": "立陶宛",
     "region": "歐洲",
-    "quote": "整個立陶宛最大的籃球體育館就在考納斯",
-    "context": "立陶宛籃球聖殿，球迷爆滿"
+    "quote": "所以整個立陶宛最大的籃球體育館就在考納斯就在我學校附近",
+    "context": "立陶宛最大籃球館、籃球聖殿，比賽日球迷爆滿"
   },
   {
     "name": "立陶宛體育大學",
@@ -68,7 +67,17 @@
     "lon": 23.9546,
     "country": "立陶宛",
     "region": "歐洲",
-    "quote": "我們學校跟立陶宛體育大學新籤的合約",
-    "context": "主角交換學生就讀的學校"
+    "quote": "我們學校跟立陶宛體育大學新簽的合約然後我是第一個去的",
+    "context": "受訪者以第一位交換生身分就讀的學校"
+  },
+  {
+    "name": "考納斯",
+    "name_en": "Kaunas",
+    "lat": 54.8985,
+    "lon": 23.9036,
+    "country": "立陶宛",
+    "region": "歐洲",
+    "context": "立陶宛第二大城、大公國時期前首都，受訪者交換所在地",
+    "quote": "但我住的那個城市是立陶宛的第二大城叫考納斯 那考納斯以前是立陶宛大公國的據點的首都"
   }
 ]

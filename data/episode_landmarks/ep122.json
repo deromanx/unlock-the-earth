@@ -6,7 +6,7 @@
     "lon": 28.985,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "你一定一定會去的區域叫做 Taksim",
+    "quote": "你一定一定會去的區域叫做 Taksim Taksim 對 Taksim 就有點像西門町啦這樣",
     "context": "伊斯坦堡的遊行熱區與領事館聚集地，有如西門町"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 28.977,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "一直長期擺在 Taksim 的廣場跟往那個獨立大道上面的地方走的一些小區域",
+    "quote": "然後它會一直長期擺在 Taksim 的廣場跟往那個獨立大道上面的地方走的一些小區域",
     "context": "塔克西姆延伸的步行大街，常駐警方柵欄",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Istiklal_Avenue_in_Istanbul_-_Turkey.jpg/330px-Istiklal_Avenue_in_Istanbul_-_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -27,7 +27,7 @@
     "lon": 28.977,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "你不可能住在藍色清真寺旁邊每天吧",
+    "quote": "藍色清真寺旁邊你住在那裡應該一天到晚被那個觀光客煩死了嘛對不對",
     "context": "老城區著名觀光景點，以觀光客眾多為例"
   },
   {
@@ -37,7 +37,7 @@
     "lon": 28.939,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "其實老城區那一區我們叫 Fatih Fatih 很大",
+    "quote": "那有一點是說因為其實老城區那一區我們叫 Fatih Fatih 很大它不是只有藍色清真寺跟聖索菲亞大教堂",
     "context": "老城區，治安較差，扒手搶劫與換錢尾隨較多"
   },
   {
@@ -47,7 +47,7 @@
     "lon": 29.055,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "去逛波斯布魯斯海峽那是一個噱頭啦",
+    "quote": "你如果看到有人賣你 100 塊去遊博斯普魯斯海峽你就拒絕他 騙錢 好大家記得筆記下來 15 塊公道價",
     "context": "遊船行程，票價約15里拉，並遇到排外辱罵",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Turkish_Strait_disambig.svg/330px-Turkish_Strait_disambig.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -58,17 +58,17 @@
     "lon": 29.051,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "他直接指派了一個海峽大學在伊斯坦堡",
+    "quote": "他直接指派了一個他的親信 他的陣營的人去當那個海峽大學的校長",
     "context": "空降校長事件引發師生抗議"
   },
   {
-    "name": "卡拉廓伊",
+    "name": "卡拉柯伊",
     "name_en": "Karaköy",
     "lat": 41.023,
     "lon": 28.977,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "特別在卡拉QE那個地區跟 Taksim 有一些些",
+    "quote": "可是你就會發現特別在卡拉柯伊那個地區跟 Taksim 有一些些",
     "context": "阿拉伯人整形後逛街的區域，鄰近塔克西姆"
   },
   {
@@ -78,7 +78,7 @@
     "lon": 27.341,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "他們有一個很有名很有名的叫 Ephesus",
+    "quote": "羅馬古城是一個古羅馬的古城 是一個當時在那個古羅馬時代非常非常大的城市",
     "context": "伊茲密爾附近的古羅馬大城，推薦前往"
   },
   {
@@ -88,8 +88,8 @@
     "lon": 27.333,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "聽說聖母瑪利亞在臨終之前是住在那個小屋裡面的",
-    "context": "以弗所附近的朝聖小屋",
+    "quote": "聽說聖母瑪利亞在臨終之前是住在那個小屋裡面的 喔你在以弗所嗎 對在以弗所的附近",
+    "context": "以弗所附近，傳說聖母臨終前居住的小屋",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/House_of_the_Virgin_Mary_%2813951299641%29_%28cropped%29.jpg/330px-House_of_the_Virgin_Mary_%2813951299641%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -99,7 +99,7 @@
     "lon": 27.143,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "Izmir 是一個很風氣很自由開放的城市",
+    "quote": "那像 Izmir 的話它是土耳其的第三大城 Izmir 是一個很風氣很自由開放的城市",
     "context": "土耳其第三大城，愛琴海畔，風氣自由",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Cumhuriyet_Square.jpg/330px-Cumhuriyet_Square.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -110,7 +110,7 @@
     "lon": 30.713,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "Antalya 也是一個很 cool 的地方他們可以出海",
+    "quote": "然後 Antalya 也是一個很 cool 的地方他們可以出海 你就可以搭海盜船出海",
     "context": "地中海城市，海盜船出海行程，夏季酷熱",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Falezlerden_Antalya_Konyaalt%C4%B1_Plaj%C4%B1na_do%C4%9Fru_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg/330px-Falezlerden_Antalya_Konyaalt%C4%B1_Plaj%C4%B1na_do%C4%9Fru_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -121,7 +121,7 @@
     "lon": 35.321,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "他們 adana 跟 gaziantep 的烤肉真的就是從他們那邊來的",
+    "quote": "然後甚至有一款烤肉它的名字就叫做 Adana Kebab 這樣子 就是 Adana 這個城市的名字很有趣",
     "context": "烤肉發源地，Adana Kebab 命名由來",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Adana_Roman_Bridge_%28Ta%C5%9Fk%C3%B6pr%C3%BC%29%2C_Turkey_%2836694356272%29.jpg/330px-Adana_Roman_Bridge_%28Ta%C5%9Fk%C3%B6pr%C3%BC%29%2C_Turkey_%2836694356272%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -132,7 +132,7 @@
     "lon": 37.383,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "你就可以到 Adana 或是 Agaziantep 這些城市",
+    "quote": "所以很多烤肉店都會叫自己 Gaziantep 或是幹嘛幹嘛就是 像永和豆漿這樣的概念",
     "context": "靠近敘利亞邊界的烤肉與甜點之城",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/AntepKale2_%28cropped%29.jpg/330px-AntepKale2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -143,7 +143,7 @@
     "lon": 32.864,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "你要到一個山丘上面看那個城堡",
+    "quote": "然後像安卡拉它可能大概的景點就是只有什麼兩三個吧例如有一個很經典的就是你要到一個山丘上面看那個城堡",
     "context": "安卡拉少數經典景點之一",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ankara_Castle.jpg/330px-Ankara_Castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -154,7 +154,7 @@
     "lon": 32.837,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "凱默爾的國父陵寢也是在安卡拉嘛",
+    "quote": "然後我跟他講說他有去國父陵寢就是你知道凱默爾的國父陵寢也是在安卡拉嘛",
     "context": "土耳其國父凱末爾陵寢，安卡拉景點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ataturk%27s_Mausoleum_%286225341313%29.jpg/330px-Ataturk%27s_Mausoleum_%286225341313%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -165,7 +165,7 @@
     "lon": 32.859,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "安卡拉算是比較中上那安卡拉是首都吧",
+    "quote": "它算是個政治首都所以其實很多人都說安卡拉很無聊 然後我在那邊念書的同學也跟我說不要去安卡拉",
     "context": "政治首都，乾燥內陸，被評為無聊",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Ankara_from_bus_station.jpg/330px-Ankara_from_bus_station.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -176,7 +176,7 @@
     "lon": 32.485,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "孔雅是也是一個古首都",
+    "quote": "對因為你怎麼看都看不到盡頭 你看不到海看不到山 你就是看到一片土地",
     "context": "古首都，一望無際平原，鄰近新石器遺跡",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Konyaaltincarsi.jpg/330px-Konyaaltincarsi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -187,7 +187,7 @@
     "lon": 32.828,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "在巨石鎮的附近有另外一個是新石器時代還是舊石器時代的人類聚落",
+    "quote": "是新石器時代還是舊石器時代的人類聚落 那邊的那個聚落我就有去然後真的非常可愛",
     "context": "孔亞附近的新石器時代聚落遺址",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_08.jpg/330px-%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_08.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -198,7 +198,7 @@
     "lon": 40.522,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "Rize 是一個非常有名的種茶的地方",
+    "quote": "Rize 是一個非常有名的種茶的地方 所以土耳其紅茶有一個還蠻多人喜歡的產地就會是 Rize",
     "context": "土耳其紅茶著名產地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Georgian_Laz_people_monument_in_Rize_%28Modern_Day_Turkey%29.jpg/330px-Georgian_Laz_people_monument_in_Rize_%28Modern_Day_Turkey%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -209,8 +209,19 @@
     "lon": 43.38,
     "country": "土耳其",
     "region": "亞洲",
-    "quote": "Van 那邊有一個很有名的除了 Van 湖之外還有 Van 貓",
+    "quote": "然後 Van 那邊有一個很有名的除了 Van 湖之外還有 Van 貓 就牠們的眼睛是一藍一綠",
     "context": "以凡湖與一藍一綠眼凡貓聞名，設貓咪培育中心",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2018_Ford_Transit_Custom_300_Base_2.0_facelift.jpg/330px-2018_Ford_Transit_Custom_300_Base_2.0_facelift.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "伊斯坦堡",
+    "name_en": "Istanbul",
+    "lat": 41.008,
+    "lon": 28.978,
+    "country": "土耳其",
+    "region": "亞洲",
+    "context": "本集主角，第一大城，阿拉伯人整形重鎮，街貓多",
+    "quote": "所以伊斯坦堡其實是首爾的概念還有一點很酷是很多阿拉伯人會來伊斯坦堡動整形手術",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

@@ -6,18 +6,18 @@
     "lon": 138.784,
     "country": "日本",
     "region": "亞洲",
-    "quote": "它辦在滑雪場裡頭",
+    "quote": "第一它是三天的活動 它辦在滑雪場裡頭 因為滑雪場反正夏天不能滑雪嘛",
     "context": "富士搖滾的舉辦地，動線、餐飲、廁所與親子設施皆為典範"
   },
   {
-    "name": "天堂原野舞臺",
+    "name": "天堂原野舞台",
     "name_en": "Field of Heaven",
     "lat": 36.8585,
     "lon": 138.7765,
     "country": "日本",
     "region": "亞洲",
-    "quote": "就是在最山上 叫Field of Heaven",
-    "context": "富士搖滾最高處的舞臺，從第一個舞臺要走近一小時"
+    "quote": "但因為它從第一個舞台跑到最後一個舞台就是在最山上叫 field of heaven 如果你用走的應該可以走到快要一個小時吧",
+    "context": "富士搖滾最高處的舞台，從第一個舞台走要近一小時"
   },
   {
     "name": "苗場王子飯店",
@@ -26,38 +26,38 @@
     "lon": 138.7868,
     "country": "日本",
     "region": "亞洲",
-    "quote": "他旁邊有一棟王子飯店",
-    "context": "藝人住宿處，粉絲會在門口堵人"
+    "quote": "它旁邊有一棟王子飯店 王子飯店基本上是訂不到的 因為它全部包下來給藝人住",
+    "context": "整棟包給藝人住，粉絲會在門口堵人"
   },
   {
-    "name": "雅加達國際會展中心（爪哇爵士音樂節會場）",
-    "name_en": "Jakarta Convention Center (Java Jazz Festival)",
-    "lat": -6.2128,
-    "lon": 106.8035,
+    "name": "雅加達國際展覽中心（爪哇爵士音樂節會場）",
+    "name_en": "Jakarta International Expo, Kemayoran (Java Jazz Festival)",
+    "lat": -6.1466,
+    "lon": 106.8456,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "它平常應該是辦商展的",
-    "context": "爪哇爵士音樂節的室內展場，口字型動線，觀眾素質高"
+    "quote": "它是一個它平常應該是辦商展的 有點像是世貿一館二館三館四 加起來然後再大一點",
+    "context": "爪哇爵士音樂節的室內展場，M字形動線，觀眾素質高"
   },
   {
-    "name": "巴塞隆納海港區（Primavera Sound 會場）",
+    "name": "論壇公園（Primavera Sound 會場）",
     "name_en": "Parc del Fòrum, Barcelona (Primavera Sound)",
     "lat": 41.4108,
     "lon": 2.2272,
     "country": "西班牙",
     "region": "歐洲",
-    "quote": "它就是整個海港邊",
+    "quote": "它是有遊園公車的喔 從第一個舞台到最後一個舞台 它有 shuttle bus 在旁邊繞",
     "context": "場地極大需接駁車，可看海景但食物貴"
   },
   {
     "name": "利物浦老街區（Sound City 會場）",
-    "name_en": "Liverpool Old Streets (Sound City)",
+    "name_en": "Liverpool Sound City",
     "lat": 53.4084,
     "lon": -2.9916,
     "country": "英國",
     "region": "歐洲",
-    "quote": "他們選的是 Liverpool的老街",
-    "context": "以閒置空間作舞臺，讓老街區重新活絡的城市音樂節"
+    "quote": "那我去的那一次呢他們選的是 利物浦的老街幾條老街裡頭他們把閒置空間比方說停車場",
+    "context": "以老街閒置空間作舞台、讓街區重新活絡的業內展演音樂節"
   },
   {
     "name": "香港科學園（Sónar 香港會場）",
@@ -66,7 +66,7 @@
     "lon": 114.2108,
     "country": "香港",
     "region": "亞洲",
-    "quote": "辦的地方叫科學園",
+    "quote": "因為辦公大樓這些科技園區 禮拜一到禮拜五上班禮拜五下班之後那個地方就是死城",
     "context": "週末空蕩的園區，利用廣場與會議室辦電子音樂節"
   },
   {
@@ -74,29 +74,29 @@
     "name_en": "Neihu Science Park",
     "lat": 25.0807,
     "lon": 121.574,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "應該要在內湖科學園區來一次的",
-    "context": "提議仿效香港做法，週末辦音樂節"
+    "quote": "內湖科學園區裡頭的便利商店 不管哪一家 便利商店是會打烊的",
+    "context": "週末如死城，提議仿效香港做法辦音樂節"
   },
   {
     "name": "剝皮寮歷史街區",
     "name_en": "Bopiliao Historic Block",
     "lat": 25.0366,
     "lon": 121.5006,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "好適合在臺北的剝皮寮來一次",
+    "quote": "哇好適合在台北的剝皮寮來一次喔 對就是西區或是以前比較舊的區域這樣",
     "context": "提議以城市音樂節復興老街區"
   },
   {
     "name": "雷丁音樂節會場",
-    "name_en": "Reading Festival site",
+    "name_en": "Little John's Farm (Reading Festival)",
     "lat": 51.459,
     "lon": -0.984,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我去Reading Festival 我第一個見識到的就是",
+    "quote": "真的是第一天下午那個廁所裡打開 我分不清楚是那個地上是泥巴還是屎",
     "context": "廁所髒亂、滿地炸魚薯條的文化震撼"
   },
   {
@@ -104,40 +104,40 @@
     "name_en": "Wulai Old Street",
     "lat": 24.8636,
     "lon": 121.5502,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "在幾條老街之間搭了一個舞臺",
-    "context": "在烏來舉辦音樂節，看完團可泡湯"
+    "quote": "對是辦在烏來 然後在幾條老街之間搭了一個舞台 就是你看完團可以順便去泡湯的那種音樂節",
+    "context": "秋虎記在老街間搭舞台，看完團可泡湯"
   },
   {
-    "name": "大江（大佳）河濱公園",
+    "name": "大佳河濱公園",
     "name_en": "Dajia Riverside Park",
     "lat": 25.0735,
     "lon": 121.534,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "之前在臺北大江河濱公園辦過 就是國際級的Ultra",
-    "context": "臺北舉辦Ultra電子音樂節的場地"
+    "quote": "因為像之前在台北大佳河濱公園辦過 就是國際級的 Ultra",
+    "context": "臺北舉辦 Ultra 電子音樂節的場地"
   },
   {
-    "name": "海貨市集（花蓮海岸）",
-    "name_en": "Haihuo Market, Hualien",
+    "name": "海或市集（花蓮海岸）",
+    "name_en": "",
     "lat": 23.97,
     "lon": 121.62,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "他叫做海貨 他是一個市集",
-    "context": "花蓮海邊口耳相傳的嬉皮風市集與音樂演出"
+    "quote": "我去的時候就覺得哇這個地方好酷 因為它就在一個海岸邊 然後現場有很多手作的攤位",
+    "context": "花蓮海岸邊口耳相傳的嬉皮風市集，有手作攤位與演出"
   },
   {
     "name": "大港開唱會場（高雄駁二）",
-    "name_en": "Megaport Festival, Kaohsiung",
+    "name_en": "The Pier-2 Art Center (Megaport Festival)",
     "lat": 22.62,
     "lon": 120.281,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "大港在去年年底 腐敗的時候",
-    "context": "高雄大型音樂節，場地與陣容盛大"
+    "quote": "我覺得大港在去年年底復辦的時候 那個氣勢已經完全不同以往我覺得非常非常酷",
+    "context": "高雄大型音樂節，去年底復辦後場地與陣容盛大"
   },
   {
     "name": "胡士托音樂節舊址",
@@ -146,7 +146,7 @@
     "lon": -74.8802,
     "country": "美國",
     "region": "美洲",
-    "quote": "那個基本上就是現在世界各地的 不管是兩天或三天",
-    "context": "現代音樂節的原型"
+    "quote": "那個基本上就是現在世界各地的 不管是兩天或三天 然後幾個舞台就是用音樂祭的原型",
+    "context": "60年代末舉辦，現代音樂節的原型"
   }
 ]

@@ -4,9 +4,9 @@
     "name_en": "Northeast Coast (Northeast and Yilan Coast)",
     "lat": 25.031,
     "lon": 121.923,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "為什麼要搬到東北角",
+    "quote": "我在東北角認識一位前輩 他十幾年來 潛水只下一個地方",
     "context": "來賓開設潛水店並定居的海岸，每日通勤往返"
   },
   {
@@ -14,9 +14,9 @@
     "name_en": "Xiaoliuqiu",
     "lat": 22.341,
     "lon": 120.369,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "那一次就是在小琉球，然後背起瓶到海底看海龜",
+    "quote": "所以那次就是在小琉球然後背著氣瓶到海底看海龜大概是這樣子",
     "context": "主持人體驗潛水看海龜的地點"
   },
   {
@@ -26,17 +26,17 @@
     "lon": 130.5,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "在這個印尼的我們叫做四王群島",
+    "quote": "光珊瑚就佔了全世界超過 65% 的品種在裡面 你說一個四王群島這個區域就佔了 65% 全球的珊瑚種類",
     "context": "來賓最愛潛點，珊瑚與魚種極豐富，被稱世界盡頭"
   },
   {
-    "name": "凱特小溪",
+    "name": "克里角",
     "name_en": "Cape Kri",
     "lat": -0.56,
     "lon": 130.691,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "那個地方叫做Cat Creek",
+    "quote": "大概 374 種 50 分鐘看到 374 種 它就是世界紀錄那個地方叫做 Cape Kri",
     "context": "單支氣瓶50分鐘看到374種魚的世界紀錄潛點"
   },
   {
@@ -46,17 +46,17 @@
     "lon": 131.255,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "到那邊的一個最大的城市，叫索隆",
+    "quote": "現在大概就是台北先飛雅加達 然後雅加達再由直飛的班機到那邊的一個最大的城市 叫索龍",
     "context": "前往四王群島的轉機門戶城市"
   },
   {
-    "name": "達爾文港",
+    "name": "達爾文",
     "name_en": "Darwin",
     "lat": -12.463,
     "lon": 130.845,
     "country": "澳洲",
     "region": "大洋洲",
-    "quote": "最近的呢是要送到澳洲的達爾文港",
+    "quote": "最近的距離送到加壓艙 那最近的呢是要送到澳洲的達爾文港 他送到澳洲",
     "context": "早年潛水病患需送往的加壓艙所在地"
   },
   {
@@ -66,17 +66,17 @@
     "lon": 118.628,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "馬來西亞有個地方叫西巴丹島",
+    "quote": "後來發生了一件很有名的事情就是阿布薩耶夫的強盜集團上島去 綁走了 21 個觀光客",
     "context": "世界級潛點，曾發生綁架事件，現由軍方管制"
   },
   {
     "name": "卡帕萊",
     "name_en": "Kapalai",
-    "lat": 4.199,
-    "lon": 118.636,
+    "lat": 4.222,
+    "lon": 118.673,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "有一個我們比較常愛去住的叫卡帕拉",
+    "quote": "那附近的 resort 有一個我們比較常愛去住的叫 Kapalai 那它是一島一飯店",
     "context": "西巴丹附近的一島一飯店度假村，設有駐軍"
   },
   {
@@ -86,7 +86,7 @@
     "lon": 118.611,
     "country": "馬來西亞",
     "region": "亞洲",
-    "quote": "然後雅匹再轉到叫仙本納，在仙本納的地方，然後再坐船就可以了",
+    "quote": "台北飛亞庇 然後亞庇再轉到叫仙本那 仙本那的地方然後再坐船就可以了",
     "context": "前往西巴丹島的出發港口",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Semporna_Waterfront%2C_Sabah%2C_Malaysia.jpg/330px-Semporna_Waterfront%2C_Sabah%2C_Malaysia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -97,7 +97,17 @@
     "lon": 73.2207,
     "country": "馬爾地夫",
     "region": "亞洲",
-    "quote": "目前最遠的，以直線距離來講，是馬爾地夫",
+    "quote": "沒錯沒錯那馬爾地夫大概有分我們講叫做四方線 你就把它當作是中部的各個環礁它繞一個口字型",
     "context": "來賓剛搭船宿潛水歸來，有蝠魟、鯊魚與珊瑚白化"
+  },
+  {
+    "name": "鑽油平台潛水度假村",
+    "name_en": "Seaventures Dive Rig",
+    "lat": 4.243,
+    "lon": 118.627,
+    "country": "馬來西亞",
+    "region": "亞洲",
+    "context": "廢棄鑽油平台改建的度假村，搭電梯直接下水潛水",
+    "quote": "它是應該是目前全世界唯一一個用鑽油平台 改成的 resort"
   }
 ]

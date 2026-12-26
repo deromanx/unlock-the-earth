@@ -6,8 +6,8 @@
     "lon": 55.274,
     "country": "阿拉伯聯合大公國",
     "region": "亞洲",
-    "quote": "我要去哈里巴塔巡店或什麼的",
-    "context": "工作巡店時見到富裕家庭購物下午茶的場景",
+    "quote": "比如說我工作上面需要我要去哈利法塔巡點或什麼的 就會看到很多媽媽帶著小朋友那些小朋友反正是青少女們",
+    "context": "工作巡點時見到全身名牌的母女喝下午茶",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/330px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg"
   },
   {
@@ -17,7 +17,7 @@
     "lon": 31.224,
     "country": "埃及",
     "region": "非洲",
-    "quote": "看著尼羅河抽水煙",
+    "quote": "就真的要喝咖啡的這樣子 看著尼羅河抽水煙然後旁邊會有小販在唱歌的那種生活感",
     "context": "埃及路邊咖啡廳的生活感，對比杜拜摩登咖啡廳"
   },
   {
@@ -27,8 +27,8 @@
     "lon": 31.23,
     "country": "埃及",
     "region": "非洲",
-    "quote": "埃及開羅 舊開羅 就有點像是大稻車",
-    "context": "以舊城區比喻開羅的老舊與生活感"
+    "quote": "埃及開羅舊開羅舊有點像是大稻埕 就是比較舊然後底蘊比較深的地方",
+    "context": "以大稻埕比喻舊開羅的老舊與文化底蘊"
   },
   {
     "name": "杜拜老城區",
@@ -37,18 +37,40 @@
     "lon": 55.308,
     "country": "阿拉伯聯合大公國",
     "region": "亞洲",
-    "quote": "我當初住的地方是杜拜的老城區",
+    "quote": "所以我當初住的地方是杜拜的老城區 就是有點像是台北的新發展區跟舊發展區嘛",
     "context": "初到杜拜居住的舊區，生活機能與想像落差大"
   },
   {
     "name": "麥加",
     "name_en": "Mecca",
-    "lat": 21.389,
-    "lon": 39.858,
+    "lat": 21.4225,
+    "lon": 39.8233,
     "country": "沙烏地阿拉伯",
     "region": "亞洲",
-    "quote": "麥加聖地 也是在沙烏地阿拉伯",
+    "quote": "所以它其實不管是在政治上啊宗教上面 麥加聖地也是在沙烏地阿拉伯 所以它在宗教上面它的話語權是非常大的",
     "context": "伊斯蘭聖地，使沙烏地在宗教上話語權大",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Great_Mosque_of_Mecca1.jpg/330px-Great_Mosque_of_Mecca1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "杜拜",
+    "name_en": "Dubai",
+    "lat": 25.2048,
+    "lon": 55.2708,
+    "country": "阿拉伯聯合大公國",
+    "region": "亞洲",
+    "context": "來賓居住據點，八成人口為外來人口，貧富階級懸殊",
+    "quote": "對但是在杜拜 杜拜 UAE 是一個很特別的地方它大概有 80％ 的人口都是外來人口",
+    "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c7/Burj_Khalifa_2021.jpg/330px-Burj_Khalifa_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "利雅德",
+    "name_en": "Riyadh",
+    "lat": 24.7136,
+    "lon": 46.6753,
+    "country": "沙烏地阿拉伯",
+    "region": "亞洲",
+    "context": "沙烏地首都、出差地，社會風氣相對逐漸開放",
+    "quote": "因為我在利雅德 就是首都利雅德他們相對而言已經算逐漸正在更開放",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/330px-Riyadh_Skyline.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

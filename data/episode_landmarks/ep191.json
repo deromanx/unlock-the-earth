@@ -1,43 +1,43 @@
 [
   {
-    "name": "茵來湖",
+    "name": "茵萊湖",
     "name_en": "Inle Lake",
     "lat": 20.54,
     "lon": 96.9,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "最後就是也是陽光出入境啊然後去了英來湖",
+    "quote": "所以連其他觀光客都看不到 我在茵萊湖看得到的觀光客不超過 5 個",
     "context": "本次旅程核心，遊湖、徒步，遊客稀少",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Inle_Lake_%28Myanmar%29.jpg/330px-Inle_Lake_%28Myanmar%29.jpg"
   },
   {
-    "name": "賓烏倫",
+    "name": "彬烏倫",
     "name_en": "Pyin Oo Lwin",
     "lat": 22.035,
     "lon": 96.459,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "那是以前英國人統治時代的時候英國人的避暑聖地",
+    "quote": "所以它比較涼爽 那是以前英國人統治時代的時候 英國人的避暑勝地",
     "context": "英國殖民時代避暑勝地，離曼德勒一小時"
   },
   {
-    "name": "大金石（吉蒂約佛塔）",
+    "name": "大金石",
     "name_en": "Kyaiktiyo Pagoda (Golden Rock)",
     "lat": 17.483,
     "lon": 97.098,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "我大概快到快中午才到大金石那個地方",
+    "quote": "因為大金石是在山上 應該是不能搭車直接上去對不對 然後到山腳下要搭當地的小貨車",
     "context": "夜巴士前往，人潮擁擠，遠觀後折返"
   },
   {
     "name": "仰光",
     "name_en": "Yangon",
-    "lat": 16.866,
-    "lon": 96.195,
+    "lat": 16.78,
+    "lon": 96.16,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "我在仰光市區我是感覺不到緊張的氣勢",
+    "quote": "不過在仰光市說我是感覺不到緊張的情緒 就大家就跟你 2015 年一樣正常的運作 餐廳也都是正常營業",
     "context": "出入境城市，政變後生活如常",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/ShwedagonPagoda.jpg/330px-ShwedagonPagoda.jpg"
   },
@@ -48,7 +48,7 @@
     "lon": 96.162,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "比如說去緬甸中心那個又叫翁山市場的地方",
+    "quote": "比如說去緬甸中心那個叫翁山市場的地方 那邊可以找到黑市匯率 那個地方看起來很不黑市",
     "context": "可換黑市匯率的地方"
   },
   {
@@ -58,7 +58,7 @@
     "lon": 94.86,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "然後還有去普甘就是有很多古代佛塔的那個古城",
+    "quote": "然後還有去蒲甘就是有很多古代佛塔的那個古城",
     "context": "2015年首訪路線，古佛塔城",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bagan%2C_Burma.jpg/330px-Bagan%2C_Burma.jpg"
   },
@@ -69,18 +69,18 @@
     "lon": 96.083,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "然後曼德勒就是俗稱的瓦城",
+    "quote": "然後在曼德勒前就體驗過各式各樣的比如說針灸 你在曼德勒針灸 因為那個民宿的老闆娘她會針灸",
     "context": "2015年喝路邊水而腹瀉的地方",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Mandalay%2C_Myanmar.jpg/330px-Mandalay%2C_Myanmar.jpg"
   },
   {
     "name": "華新街",
     "name_en": "Huaxin Street",
-    "lat": 24.998,
-    "lon": 121.509,
-    "country": "臺灣",
+    "lat": 24.987,
+    "lon": 121.507,
+    "country": "台灣",
     "region": "台灣",
-    "quote": "中和華星街這個我很熟",
+    "quote": "那邊有很多緬甸裔的居民 然後你去的那條街就 都是緬甸餐廳",
     "context": "新北中和緬甸裔聚居的緬甸街"
   },
   {
@@ -88,9 +88,9 @@
     "name_en": "National Taiwan University",
     "lat": 25.017,
     "lon": 121.54,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "他們在臺大也有舉辦一個示威",
+    "quote": "它的出發點就是大家在圖書館那邊集合 然後圖書館到正門有一條很長的道路 遊行示威就是大家從圖書館出發",
     "context": "聲援緬甸反政變的示威地點",
     "image": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7e/National_Taiwan_University_seal.svg/330px-National_Taiwan_University_seal.svg.png"
   },
@@ -101,7 +101,7 @@
     "lon": 8.708,
     "country": "德國",
     "region": "歐洲",
-    "quote": "然後到市政廳前面的廣場在那邊最後解散這樣",
+    "quote": "然後在街上就是可能沿路喊一些口號 然後到市政廳前面的廣場 在那邊最後解散這樣",
     "context": "德國海德堡反政變遊行終點"
   },
   {
@@ -111,8 +111,8 @@
     "lon": 96.792,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "最接著叫一個黑河機場",
-    "context": "前往茵來湖的國內線機場",
+    "quote": "然後飛到茵萊湖最近的叫一個黑河機場 然後到了那邊 到茵萊湖還要再坐車",
+    "context": "前往茵萊湖的國內線機場",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Airport%2C_Heho%2C_Myanmar.jpg/330px-Airport%2C_Heho%2C_Myanmar.jpg"
   },
   {
@@ -122,7 +122,7 @@
     "lon": 93.199,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "去西部若開邦的一個叫做廟屋的地方",
+    "quote": "然後去西部若開邦的一個叫做妙烏的地方 那邊有很多佛塔有點像蒲甘",
     "context": "原定行程，因衝突不開放",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/MysticalMraukU.jpg/330px-MysticalMraukU.jpg"
   },
@@ -133,18 +133,28 @@
     "lon": 96.133,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "我在陽光機場待個四個小時換錢",
+    "quote": "我在仰光機場待個 4 個小時換錢 然後買電話卡",
     "context": "換錢、買電話卡、安檢趨嚴",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Yangon_International_Airport_MRD-2.jpg/330px-Yangon_International_Airport_MRD-2.jpg"
   },
   {
-    "name": "貢東高架橋",
+    "name": "谷特高架橋",
     "name_en": "Gokteik Viaduct",
-    "lat": 22.382,
-    "lon": 97.003,
+    "lat": 22.343,
+    "lon": 96.873,
     "country": "緬甸",
     "region": "亞洲",
-    "quote": "中間會經過一個叫做國際高架橋特高架橋的地方",
-    "context": "賓烏倫至臘戌鐵路壯觀高架橋，停駛"
+    "quote": "Gokteik 高架橋的地方 那個高架橋就是很壯觀啊 那個也算是觀光客有名的景點",
+    "context": "彬烏倫至錫袍鐵路的壯觀高架橋，因衝突停駛"
+  },
+  {
+    "name": "卡古佛塔群",
+    "name_en": "Kakku Pagodas",
+    "lat": 20.422,
+    "lon": 97.007,
+    "country": "緬甸",
+    "region": "亞洲",
+    "context": "原想造訪，因武裝衝突不能去，難民逃往茵萊湖",
+    "quote": "本來想要去一個叫做 Kakku 佛塔的地方 就是它有很多很多的佛塔然後大概離茵萊湖車程一個小時左右"
   }
 ]

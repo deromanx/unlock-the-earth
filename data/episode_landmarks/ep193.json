@@ -1,42 +1,42 @@
 [
   {
-    "name": "福克斯冰河小鎮",
+    "name": "法蘭茲約瑟夫冰河",
     "name_en": "Franz Josef Glacier",
-    "lat": -43.389,
-    "lon": 170.183,
+    "lat": -43.4669,
+    "lon": 170.1917,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "就是在這個France Joseph小鎮就可以玩",
+    "quote": "但它的意思如果翻譯過來的話就有點像是 Hine Hukatere 的眼淚 Hine Hukatere 呢它是個毛利的神話",
     "context": "主講人擔任冰河嚮導的小鎮與冰河，含命名由來與毛利傳說"
   },
   {
     "name": "福克斯冰河",
     "name_en": "Fox Glacier",
-    "lat": -43.465,
-    "lon": 170.017,
+    "lat": -43.502,
+    "lon": 170.081,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "Fox跟France Joseph",
-    "context": "紐西蘭可健行的三大冰河之一，傳說中圖阿衛墜落處"
+    "quote": "Tawe 腳滑了 他就一路摔到 Fox 冰河那邊死掉了",
+    "context": "可健行的三大冰河之一、第三大，傳說中 Tawe 墜落處"
   },
   {
     "name": "塔斯曼冰河",
     "name_en": "Tasman Glacier",
-    "lat": -43.723,
-    "lon": 170.318,
+    "lat": -43.6167,
+    "lon": 170.2,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "Tasman冰河",
-    "context": "紐西蘭最大的冰河"
+    "quote": "對沒錯可以這樣說因為紐西蘭有三個你可以做冰河健行的冰河 那最大就包括最大的是 Tasman Tasman 冰河",
+    "context": "紐西蘭可健行的三大冰河中最大的"
   },
   {
     "name": "米佛峽灣",
     "name_en": "Milford Sound",
-    "lat": -44.671,
-    "lon": 167.926,
+    "lat": -44.6481,
+    "lon": 167.9056,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "然後他說最可怕的其實是Milford Sound的附近",
+    "quote": "因為那地方如果地震發生的話 大概可能五分鐘以內就會有一個海嘯進來",
     "context": "地震後五分鐘內可能遭海嘯襲擊的熱門遊船景點"
   },
   {
@@ -46,7 +46,7 @@
     "lon": 174.08,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "他們在北島一個叫Waytangi的地方",
+    "quote": "因為他們在 1840 年的時候簽了 Waitangi 條約 那個條約等於他們在北島有一個叫 Waitangi 的地方",
     "context": "1840年毛利酋長與英國簽署條約之地"
   },
   {
@@ -56,7 +56,7 @@
     "lon": 172.636,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "最大的城市基督城就在等於它的東北的一個就是靠海的地方",
+    "quote": "大部分人就直接搭飛機要不到基督城要不就到南邊的皇后鎮 這兩個點大概是大家進出南島最主要搭飛機的話",
     "context": "南島最大城市，南島主要進出機場之一，曾遭大地震"
   },
   {
@@ -66,7 +66,7 @@
     "lon": 168.663,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "尤其更往南去到皇后鎮的話他其實就很像把它打造成一個極限運動之城",
+    "quote": "尤其往往你更往南去到皇后鎮的話 它其實就有點像把它打造成一個極限運動之城那種感覺",
     "context": "南島極限運動之城，另一主要進出機場"
   },
   {
@@ -76,8 +76,8 @@
     "lon": 171.564,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "可能看你先從北邊走Arthurs Pass過來到西邊",
-    "context": "自駕環南島時從東岸前往西岸的路線"
+    "quote": "可能看你先從北邊走 Arthur's Pass 過來到西邊 然後繞一圈這樣子",
+    "context": "自駕環南島時從北邊前往西岸的路線"
   },
   {
     "name": "南阿爾卑斯山",
@@ -86,7 +86,7 @@
     "lon": 170.142,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "正好就撞到南阿爾北斯山嘛",
+    "quote": "正好就撞到南阿爾卑斯山 然後就跑 然後就地形因為地形有抬升",
     "context": "攔截西風濕氣造成西岸豐沛降雨與冰河",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/South_Island.jpg/330px-South_Island.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -95,9 +95,20 @@
     "name_en": "Jiaming Lake",
     "lat": 23.286,
     "lon": 121.032,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "冰斗就像嘉明湖",
-    "context": "以臺灣冰斗遺跡為例說明冰斗"
+    "quote": "然後就形成今天看到的嘉明湖 所以嘉明湖以前其實也是個冰斗",
+    "context": "以臺灣冰斗遺跡為例說明冰斗，也可能是隕石坑"
+  },
+  {
+    "name": "阿爾卑斯斷層",
+    "name_en": "Alpine Fault",
+    "lat": -43.386,
+    "lon": 170.18,
+    "country": "紐西蘭",
+    "region": "大洋洲",
+    "context": "板塊交界斷層，約300年一次規模8以上大地震",
+    "quote": "這個交界帶叫 alpine fault 它非常的長 所以基本上你可以在衛星的照片上就看得出來這條線在哪裡",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Zealandia-Continent_map_en.svg/330px-Zealandia-Continent_map_en.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

@@ -4,9 +4,9 @@
     "name_en": "Taipei Main Station Hall",
     "lat": 25.0478,
     "lon": 121.517,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "臺北車站大廳不是有一堆黑白格子嗎",
+    "quote": "車站的大時鐘 因為大家都知道就是台北車站大廳是東南亞移工朋友們假日一起同樂聚會的地方",
     "context": "移工假日聚會地點，攝影作品聚焦其大時鐘"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 23.4167,
     "country": "立陶宛",
     "region": "歐洲",
-    "quote": "它其實就是一個小山丘，然後上面會插了非常多的十字架",
+    "quote": "所以他們就會回到這個十字架山的地方來插上很多十字架 然後表達說我對這個國家的忠貞還有認同感",
     "context": "立陶宛最著名景點，象徵抵抗蘇聯與國族認同"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 23.3137,
     "country": "立陶宛",
     "region": "歐洲",
-    "quote": "然後這個西澳利澳，其實是立陶宛的第4個大城",
+    "quote": "然後這個西奧利奧其實是立陶宛的第四個大城 但他說大城其實 也很小這樣",
     "context": "前往十字架山的中繼城市，作者過夜處",
     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/bc/%C5%A0iauliai_State_College_and_%C5%A0iauliai_Cathedral_in_2022.jpg/330px-%C5%A0iauliai_State_College_and_%C5%A0iauliai_Cathedral_in_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -37,7 +37,18 @@
     "lon": 21.0686,
     "country": "立陶宛",
     "region": "歐洲",
-    "quote": "他們是一個海濱的小鎮，我自己是把它取作叫做立陶宛的墾丁大街",
+    "quote": "他們是一個海濱的小鎮 我自己是把它取做叫做立陶宛的墾丁大街",
     "context": "波羅的海海濱度假小鎮，似墾丁大街"
+  },
+  {
+    "name": "日式庭園",
+    "name_en": "",
+    "lat": 55.88,
+    "lon": 21.3,
+    "country": "立陶宛",
+    "region": "歐洲",
+    "context": "醫生夫妻打造的日式庭園，作者打工澆花拔草處",
+    "quote": "而且他們是一對夫妻檔然後男生本來是醫生 然後有一天他被這個雜誌打動所以決定要蓋一個日式庭園",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Adachi_Museum_of_Art02st3200.jpg/330px-Adachi_Museum_of_Art02st3200.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

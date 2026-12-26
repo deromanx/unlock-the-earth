@@ -6,8 +6,8 @@
     "lon": 0.1356,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我們今天介紹的這個Crossing Pumping Station就是當時的汙水處理場",
-    "context": "維多利亞時期華麗的汙水處理場，現為景點"
+    "quote": "那我們今天介紹的這個 Crossness Pumping Station 就是當時的污水處理廠 然後你要是進去它整個像宮殿一樣",
+    "context": "19世紀華麗如宮殿的污水處理廠，停用後成為景點"
   },
   {
     "name": "沃平",
@@ -16,7 +16,7 @@
     "lon": -0.056,
     "country": "英國",
     "region": "歐洲",
-    "quote": "Warpin這邊是一個河港的港口",
+    "quote": "所以以前在這邊這一帶就是東倫敦 Wapping 這一帶 是很多這些海盜們他們行刑的地方",
     "context": "泰晤士河港區，狄更斯筆下貧童與海盜行刑之地"
   },
   {
@@ -26,7 +26,7 @@
     "lon": -0.0597,
     "country": "英國",
     "region": "歐洲",
-    "quote": "一個叫The Town of Ramsgate",
+    "quote": "因為當年有一個非常邪惡的法官 他試圖從這個酒館外面逃生搭上一艘船想要逃到外國去",
     "context": "傑佛瑞法官試圖從此逃亡被認出的酒館"
   },
   {
@@ -36,7 +36,7 @@
     "lon": -0.0376,
     "country": "英國",
     "region": "歐洲",
-    "quote": "這個小酒館叫 The Grapes",
+    "quote": "這個小酒館叫 The Grapes 葡萄 它是一個 500 多年的酒吧",
     "context": "伊恩·麥克連買下拯救的五百年老酒吧"
   },
   {
@@ -46,7 +46,7 @@
     "lon": -0.0535,
     "country": "英國",
     "region": "歐洲",
-    "quote": "叫做 Prospect of Whitby",
+    "quote": "但是在這個酒吧外面有一個讓人上吊的上吊台",
     "context": "酒吧外有懸吊海盜的絞刑臺"
   },
   {
@@ -56,7 +56,7 @@
     "lon": -0.0597,
     "country": "英國",
     "region": "歐洲",
-    "quote": "叫做White Chapel Hospital",
+    "quote": "它裡面有一區有一個骨頭 一個人的全身骨頭 那這個就是很有名的象人 Elephant Man",
     "context": "收藏象人梅里克骨骸與醫療史博物館"
   },
   {
@@ -66,19 +66,18 @@
     "lon": -0.058,
     "country": "英國",
     "region": "歐洲",
-    "quote": "它叫做Cable Street Mural",
+    "quote": "在纜線街上面有一道牆 然後上面有一個非常非常巨型的塗鴉 那它這個塗鴉就是一堆人在打群架",
     "context": "紀念1936年反法西斯遊行的巨型壁畫"
   },
   {
-    "name": "肖迪奇",
-    "name_en": "Shoreditch",
-    "lat": 51.5246,
-    "lon": -0.078,
+    "name": "達斯頓",
+    "name_en": "Dalston",
+    "lat": 51.5465,
+    "lon": -0.0753,
     "country": "英國",
     "region": "歐洲",
-    "quote": "簡單說就是文青區啦",
-    "context": "流行街頭食物與文創小店聚集的文青區",
-    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/View_from_Curtain_Road%2C_Shoreditch.jpg/330px-View_from_Curtain_Road%2C_Shoreditch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+    "quote": "Dalston 這裡就是非常的 cool 就是有很多那種流行的街頭食物啊世界料理啊 很酷的文具店啊簡單說就是文青區啦",
+    "context": "街頭食物、世界料理與文具店聚集的文青區"
   },
   {
     "name": "三一教堂（小丑教堂）",
@@ -87,7 +86,7 @@
     "lon": -0.075,
     "country": "英國",
     "region": "歐洲",
-    "quote": "這個小教堂裡面有一個小丑博物館",
+    "quote": "叫做 Trinity Church, Dalston 那這個小教堂裡面有一個小丑博物館",
     "context": "小丑公會祈禱處，陳列小丑蛋畫"
   },
   {
@@ -97,18 +96,8 @@
     "lon": -0.0756,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我建議大家去一個地方叫Boundary Estate",
-    "context": "倫敦最早的國宅，取代老尼可貧民窟"
-  },
-  {
-    "name": "老尼可貧民窟",
-    "name_en": "Old Nichol",
-    "lat": 51.5262,
-    "lon": -0.0768,
-    "country": "英國",
-    "region": "歐洲",
-    "quote": "叫Old Nickel",
-    "context": "維多利亞時期倫敦最窮的貧民窟"
+    "quote": "然後就蓋了我們今天看到的 Boundary Estate 它是幾棟幾棟非常大的 還蠻漂亮的紅磚建築大概有到五層樓",
+    "context": "倫敦最早的國宅，原址為最窮的老尼可貧民窟"
   },
   {
     "name": "倫敦塔",
@@ -117,7 +106,7 @@
     "lon": -0.0759,
     "country": "英國",
     "region": "歐洲",
-    "quote": "有一個重要的景點叫做倫敦塔",
+    "quote": "然後就變成今天的倫敦動物園了 所以倫敦動物園的前身是倫敦塔",
     "context": "關政治犯的王室要塞，曾有動物園",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Tower_of_London_from_the_Shard_%288515883950%29.jpg/330px-Tower_of_London_from_the_Shard_%288515883950%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -128,7 +117,7 @@
     "lon": -0.0768,
     "country": "英國",
     "region": "歐洲",
-    "quote": "叫鐘塔",
+    "quote": "他們在晚上 9 點敲這個鐘的意思 就是在倫敦塔裡面散步的時間結束",
     "context": "內有宵禁鐘，晚九點敲響"
   },
   {
@@ -138,7 +127,7 @@
     "lon": -0.0824,
     "country": "英國",
     "region": "歐洲",
-    "quote": "這個地方叫做 St. Dunstan in the East",
+    "quote": "因為它就是個教堂整個是周遭都是裂開的牆 然後你還是有很漂亮的窗戶 可是它沒有屋頂",
     "context": "二戰被炸毀後成為花園的打卡景點"
   },
   {
@@ -148,18 +137,29 @@
     "lon": -0.0877,
     "country": "英國",
     "region": "歐洲",
-    "quote": "倫敦橋從一世紀的時候就有了",
+    "quote": "因為以前倫敦橋那裡就是大家把政治犯的頭 掛在那邊的地方",
     "context": "古橋，曾掛政治犯人頭，19世紀橋賣到美國",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/London_Bridge_from_St_Olaf_Stairs.jpg/330px-London_Bridge_from_St_Olaf_Stairs.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "赫爾街",
+    "name": "紅教堂街",
     "name_en": "Redchurch Street",
     "lat": 51.5252,
     "lon": -0.0766,
     "country": "英國",
     "region": "歐洲",
-    "quote": "被很多很多的週刊評論為現在倫敦最時髦的一條街",
+    "quote": "那現在這個離他塗鴉不遠這個 Redchurch Street 被很多很多的周刊評論為現在倫敦 最時髦的一條街",
     "context": "咖啡店與共享辦公室聚集的時髦街道"
+  },
+  {
+    "name": "哈瓦蘇湖城倫敦橋",
+    "name_en": "London Bridge (Lake Havasu City)",
+    "lat": 34.4717,
+    "lon": -114.3473,
+    "country": "美國",
+    "region": "美洲",
+    "context": "19世紀倫敦橋被拆下運到美國重組",
+    "quote": "沒錯所以你如果想看到 19 世紀的倫敦橋 你要到美國鹽城這一區去看一看",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/20251127_LondonBridge.jpg/330px-20251127_LondonBridge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

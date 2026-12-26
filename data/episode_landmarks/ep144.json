@@ -1,12 +1,12 @@
 [
   {
-    "name": "吉薩金字塔群",
-    "name_en": "Giza Pyramid Complex",
+    "name": "吉薩金字塔",
+    "name_en": "Giza Pyramids",
     "lat": 29.979,
     "lon": 31.134,
     "country": "埃及",
     "region": "非洲",
-    "quote": "我覺得真的很震撼 就是它比你想像中還要大",
+    "quote": "我覺得真的很震撼就是它比你想像中還要大 然後它又有三個連在一起",
     "context": "三座金字塔的規模、內部無壁畫與外星人說法",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/330px-Pyramids_of_the_Giza_Necropolis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": 31.216,
     "country": "埃及",
     "region": "非洲",
-    "quote": "有個地方叫做薩卡拉",
+    "quote": "對那薩卡拉這個地方其實是非常多的金字塔跟不同的陵墓 都是看得到壁畫的那種",
     "context": "階梯金字塔所在，有壁畫，與吉薩對比"
   },
   {
@@ -27,7 +27,7 @@
     "lon": 31.216,
     "country": "埃及",
     "region": "非洲",
-    "quote": "那第一個金字塔在這邊就叫階梯金字塔",
+    "quote": "對然後其實像我剛剛說那個階梯金字塔第一個 它的陵墓是在地下的 它是在金字塔的下面",
     "context": "印和闐建造的第一座金字塔，陵墓在地下"
   },
   {
@@ -37,7 +37,7 @@
     "lon": 31.275,
     "country": "埃及",
     "region": "非洲",
-    "quote": "有一個地方叫做死者之城",
+    "quote": "那其實這個公墓有趣的是 它現在裡面住了大概 50 萬個活人",
     "context": "開羅巨大公墓，約五十萬活人居住其中",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Wiki_city_of_the_dead_DSCF0114_Edit.jpg/330px-Wiki_city_of_the_dead_DSCF0114_Edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -48,7 +48,7 @@
     "lon": 31.286,
     "country": "埃及",
     "region": "非洲",
-    "quote": "他有一個更廣為人知的名字叫做垃圾城",
+    "quote": "那它有一個更廣為人知的名字叫做垃圾城 其實是因為現在全開羅的拾荒者都住在這個山丘上",
     "context": "開羅拾荒者聚居的山丘，分類回收垃圾"
   },
   {
@@ -58,7 +58,7 @@
     "lon": 31.2889,
     "country": "埃及",
     "region": "非洲",
-    "quote": "這個教堂是完全鑲嵌在一個洞穴裡面的",
+    "quote": "但我原本要去的其實是這山丘上面有一個很大的教堂 然後這個教堂是完全鑲嵌在一個洞穴裡面的",
     "context": "位於垃圾城山頂的洞穴教堂，臭味濃重"
   },
   {
@@ -68,7 +68,7 @@
     "lon": 31.626,
     "country": "埃及",
     "region": "非洲",
-    "quote": "亞斯文的南邊有一個非常非常有名的神殿 叫做阿布辛貝神廟",
+    "quote": "阿布辛貝神殿它第一很有名就是因為它很龐大 然後他前面就立了四個很巨大的拉美西斯的神像",
     "context": "拉美西斯二世神殿，曾因築壩整體遷移，日光奇景"
   },
   {
@@ -78,7 +78,7 @@
     "lon": 32.602,
     "country": "埃及",
     "region": "非洲",
-    "quote": "圖坦卡門是葬在埃及的帝王谷嘛",
+    "quote": "帝王谷其實就是在底比斯的西岸那邊 就是尼羅河的西岸有一個很大的區塊 葬的全部都是以前歷代的法老王",
     "context": "新王國法老陵墓群，壁畫仍有顏色",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Luxor%2C_Tal_der_K%C3%B6nige_%281995%2C_860x605%29.jpg/330px-Luxor%2C_Tal_der_K%C3%B6nige_%281995%2C_860x605%29.jpg"
   },
@@ -89,7 +89,7 @@
     "lon": 30.896,
     "country": "埃及",
     "region": "非洲",
-    "quote": "遷都到一個叫做阿瑪那的地方",
+    "quote": "然後他除了建了這個教他還遷都 遷都到一個叫做阿瑪納的地方就是在底比斯的北邊",
     "context": "阿肯納頓為一神教所遷之新都"
   },
   {
@@ -99,7 +99,7 @@
     "lon": 28.85,
     "country": "埃及",
     "region": "非洲",
-    "quote": "黑沙漠它其實就是很多個山丘 然後它全部都是黑色的",
+    "quote": "那黑沙漠它其實就是很多個山丘然後它全部都是黑色的 就突然就只有那個山丘是黑色的",
     "context": "撒哈拉中的黑色山丘景觀"
   },
   {
@@ -109,8 +109,8 @@
     "lon": 28.15,
     "country": "埃及",
     "region": "非洲",
-    "quote": "白沙漠 它其實就是很多白色的小沙丘",
-    "context": "白色巖層狀似海浪，奇形怪石"
+    "quote": "然後像有一區它就是白沙漠它其實就是很多白色的小沙丘看起來很像海浪在沙子地表上這樣子",
+    "context": "白色小沙丘狀似沙地上的海浪"
   },
   {
     "name": "亞斯文",
@@ -119,8 +119,8 @@
     "lon": 32.899,
     "country": "埃及",
     "region": "非洲",
-    "quote": "我是到最南 我就直接先到亞斯文",
-    "context": "夜鋪火車終點，尼羅河郵輪起點，產花崗巖",
+    "quote": "但你知道花崗岩在整個埃及就只有南方就只有亞斯文有",
+    "context": "臥鋪火車終點，尼羅河郵輪起點，產花崗岩",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Panoramic_view_of_Aswan%2C_Egypt.jpg/330px-Panoramic_view_of_Aswan%2C_Egypt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -130,7 +130,7 @@
     "lon": 32.64,
     "country": "埃及",
     "region": "非洲",
-    "quote": "後來又去了盧克索",
+    "quote": "盧克索如果要用它的古字來說叫做底比斯 喔底比斯久仰久仰",
     "context": "古底比斯，郵輪終點",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/LuxorHotelsIbnWalidSt.jpg/330px-LuxorHotelsIbnWalidSt.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -141,7 +141,38 @@
     "lon": 28.5,
     "country": "埃及",
     "region": "非洲",
-    "quote": "薩哈拉沙漠的野營 是妳最愛的",
+    "quote": "它是非常非常安靜你知道你方圓 500 里以內可能都沒有任何一個活人",
     "context": "三天兩夜野營，星空與寂靜"
+  },
+  {
+    "name": "開羅",
+    "name_en": "Cairo",
+    "lat": 30.044,
+    "lon": 31.236,
+    "country": "埃及",
+    "region": "非洲",
+    "context": "旅程第一站，尼羅河東岸，與西岸吉薩被視為同城",
+    "quote": "那開羅其實是尼羅河的東岸這一區叫做開羅 那尼羅河的西岸叫做吉薩",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg/330px-Cairo_Opera_House%2C_Al_Hurriyah_Park_and_the_Nile_river_%2814797782354%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "尼羅河",
+    "name_en": "Nile River",
+    "lat": 26.5,
+    "lon": 31.7,
+    "country": "埃及",
+    "region": "非洲",
+    "context": "沙漠中唯一綠帶，埃及是尼羅河的贈禮",
+    "quote": "然後突然有一條河就開始有綠綠的地方 再來又是荒蕪 然後你就會覺得埃及是尼羅河的贈禮這句話寫得真好"
+  },
+  {
+    "name": "水晶山",
+    "name_en": "Crystal Mountain",
+    "lat": 27.66,
+    "lon": 28.43,
+    "country": "埃及",
+    "region": "非洲",
+    "context": "撒哈拉中放眼皆是水晶的山",
+    "quote": "就是你放眼望去地上踩的腳下看到的 眼前看到的全部都是水晶"
   }
 ]

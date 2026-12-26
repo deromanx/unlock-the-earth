@@ -5,9 +5,9 @@
     "lat": 41.0108,
     "lon": 28.968,
     "country": "土耳其",
-    "region": "亞洲",
-    "quote": "我還有同學在圓頂大市集裡面遇到變態",
-    "context": "伊斯坦堡著名市集，觀光區騷擾經驗"
+    "region": "歐洲",
+    "quote": "反正我還有同學在圓頂大市集裡面遇到變態",
+    "context": "伊斯坦堡最大的市集，同學曾在此遇到變態"
   },
   {
     "name": "博斯普魯斯海峽",
@@ -15,9 +15,20 @@
     "lat": 41.119,
     "lon": 29.077,
     "country": "土耳其",
-    "region": "亞洲",
-    "quote": "你就真的很適合在海峽旁邊大散步",
-    "context": "分隔歐亞兩洲的海峽，適合沿岸散步",
+    "region": "歐洲",
+    "quote": "真的極端氣候可是他們不下雨的時候你就真的很適合在海峽旁邊大散步",
+    "context": "分隔歐亞兩洲的海峽，天晴時適合沿岸散步",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Turkish_Strait_disambig.svg/330px-Turkish_Strait_disambig.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "伊斯坦堡",
+    "name_en": "Istanbul",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "country": "土耳其",
+    "region": "歐洲",
+    "context": "Carol 住了三年半的城市，跨歐亞、區域落差大",
+    "quote": "除了它早上跟晚上給你的感覺完全不一樣之外 它只要跨了一個區你就好像去到另外一個城市",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Historical_peninsula_and_modern_skyline_of_Istanbul.jpg/330px-Historical_peninsula_and_modern_skyline_of_Istanbul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

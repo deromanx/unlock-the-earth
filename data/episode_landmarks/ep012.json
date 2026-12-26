@@ -6,17 +6,17 @@
     "lon": 123.885,
     "country": "菲律賓",
     "region": "亞洲",
-    "quote": "其實我主要是在宿物啦",
-    "context": "主持來賓留學與旅行的主要據點"
+    "quote": "好啊那其實我主要是在宿霧啦 對那它就是在菲律賓的中部 那我大概就是待了將近前前後後加起來大概有四個月左右的時間",
+    "context": "來賓留學與旅行的主要據點，前後待約四個月"
   },
   {
     "name": "資生堂島",
-    "name_en": "Shiseido Island (Nalusuan area)",
-    "lat": 10.215,
-    "lon": 123.99,
+    "name_en": "Caohagan Island",
+    "lat": 10.203,
+    "lon": 124.019,
     "country": "菲律賓",
     "region": "亞洲",
-    "quote": "我那時候去了一個很特別的島 就是資深堂島",
+    "quote": "甚至有一些小島像我那時候去了一個很特別的島就是資生堂島 它是被日本人買下來的",
     "context": "被日本出版社老闆買下的小島，設有學校"
   },
   {
@@ -26,8 +26,28 @@
     "lon": 123.902,
     "country": "菲律賓",
     "region": "亞洲",
-    "quote": "所以是許有一個聖陰大教堂 就是以這個命名",
+    "quote": "那那個嬰兒版的耶穌叫做 Santo Niño 所以是有一個聖嬰大教堂就是以這個命名",
     "context": "供奉嬰兒耶穌像，聖嬰節的核心"
+  },
+  {
+    "name": "麥哲倫十字架",
+    "name_en": "Magellan's Cross",
+    "lat": 10.2935,
+    "lon": 123.9019,
+    "country": "菲律賓",
+    "region": "亞洲",
+    "context": "宿霧市區紀念麥哲倫到訪的十字架",
+    "quote": "教堂那邊有一個麥哲倫的十字架 主要在講這一段歷史故事這樣"
+  },
+  {
+    "name": "天使城",
+    "name_en": "Angeles City",
+    "lat": 15.145,
+    "lon": 120.589,
+    "country": "菲律賓",
+    "region": "亞洲",
+    "context": "美軍基地所在，混血兒多卻常受霸凌",
+    "quote": "就是有一個叫天使 天使城的就是這美軍基地就在那邊 有很多的混血兒"
   },
   {
     "name": "馬拉帕斯瓜島",
@@ -36,17 +56,17 @@
     "lon": 124.113,
     "country": "菲律賓",
     "region": "亞洲",
-    "quote": "那個北冰有個島 叫做 馬拉帕斯瓜",
+    "quote": "對 Malapascua 它是你一定要有深潛的證照你才可以下去 看長尾鯊",
     "context": "潛水看長尾鯊的島嶼"
   },
   {
-    "name": "奧斯陸（鯨鯊共遊）",
+    "name": "歐斯陸（鯨鯊共遊）",
     "name_en": "Oslob",
     "lat": 9.46,
     "lon": 123.383,
     "country": "菲律賓",
     "region": "亞洲",
-    "quote": "他們一定會去奧斯路",
+    "quote": "然後還有其實很多那種跟團他們一定會去歐斯陸 Oslob 他們就是跟鯨鯊一起游泳",
     "context": "跟團必去的鯨鯊共遊景點"
   },
   {
@@ -56,28 +76,28 @@
     "lon": 124.1435,
     "country": "菲律賓",
     "region": "亞洲",
-    "quote": "它旁邊有一個叫做薄荷島的",
+    "quote": "那上面就是各種生態啊 跟一些比較 可以走山的行程也有走海的行程",
     "context": "生態與山海行程豐富的大島",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chocolate_Hills_Bohol_Philippines.jpg/330px-Chocolate_Hills_Bohol_Philippines.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
-    "name": "班塔巖島",
+    "name": "班塔延島",
     "name_en": "Bantayan Island",
     "lat": 11.168,
     "lon": 123.722,
     "country": "菲律賓",
     "region": "亞洲",
-    "quote": "叫做班塔巖島",
+    "quote": "我個人很喜歡那個地方因為人不多 然後物價我覺得還 OK 然後又是一個沙灘什麼都很美",
     "context": "人少景美、可玩極限運動的推薦小島"
   },
   {
-    "name": "莫阿爾博阿",
+    "name": "墨寶",
     "name_en": "Moalboal",
     "lat": 9.949,
     "lon": 123.397,
     "country": "菲律賓",
     "region": "亞洲",
-    "quote": "大家一定會去莫保 去看沙丁魚",
+    "quote": "就是大家一定會去墨寶去看沙丁魚 就是因為那種沙丁魚風暴你知道嗎",
     "context": "沙丁魚風暴潛水勝地"
   },
   {
@@ -87,7 +107,7 @@
     "lon": 123.377,
     "country": "菲律賓",
     "region": "亞洲",
-    "quote": "附近有一個叫做 Kawasan 的這個瀑布",
+    "quote": "就是山上已經不能再開車上去的地方我們再爬了大概半個小時左右的山到深山裡面開始跳瀑布",
     "context": "六小時跳瀑布溯溪行程"
   },
   {
@@ -97,7 +117,7 @@
     "lon": 123.515,
     "country": "菲律賓",
     "region": "亞洲",
-    "quote": "那我要推薦一個很特別的地方 它叫做西基島",
+    "quote": "然後它那個島它其實有很多傳說 它就是一個女巫島 女巫島",
     "context": "女巫島，賣愛情靈藥，騎摩托環島"
   },
   {
@@ -107,7 +127,7 @@
     "lon": 123.3054,
     "country": "菲律賓",
     "region": "亞洲",
-    "quote": "然後搭船到杜馬蓋地",
+    "quote": "杜馬蓋地有兩個碼頭 所以你要從舊碼頭到新碼頭然後再轉搭船到那邊",
     "context": "前往錫基霍爾島的轉乘港口城市"
   }
 ]

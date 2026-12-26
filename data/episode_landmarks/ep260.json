@@ -6,8 +6,8 @@
     "lon": 36.927,
     "country": "肯亞",
     "region": "非洲",
-    "quote": "所以是飛到奈若比國際機場這樣子",
-    "context": "首次赴非洲的入境地，機場簡陋、拿紙本簽證"
+    "quote": "一下飛機然後這機場蠻小跟破當時 所以它是你要走那個樓梯下來然後走停機坪",
+    "context": "首次赴非洲入境地，機場小又舊、走停機坪、拿紙本簽證"
   },
   {
     "name": "東非大裂谷",
@@ -16,18 +16,18 @@
     "lon": 36.4,
     "country": "肯亞",
     "region": "非洲",
-    "quote": "哦是大獵谷,哦對東非大獵谷",
-    "context": "前往學校途中停車，初次看見地理課本中的景觀"
+    "quote": "那裂谷就是像一個平原一樣 因為它裂很久就是已經變成一個大平原 但是就是很興奮就覺得哇我好像在看地科課本",
+    "context": "前往學校途中停車拍照，像在看地科課本"
   },
   {
     "name": "桃園國際機場",
     "name_en": "Taoyuan International Airport",
     "lat": 25.08,
     "lon": 121.232,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "然後我們就在桃圓機場見面",
-    "context": "六位團員首次集合、扛十二個行李箱出發",
+    "quote": "然後第一次見面在桃園機場 第一次見面 對我們就扛了十二個行李箱因為人家有兩咖",
+    "context": "六位團員首次見面、扛十二個行李箱出發",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Taoyuan_International_Airport.jpg/330px-Taoyuan_International_Airport.jpg"
   },
   {
@@ -35,30 +35,30 @@
     "name_en": "Kampala",
     "lat": 0.348,
     "lon": 32.582,
-    "country": "烏幹達",
+    "country": "烏干達",
     "region": "非洲",
-    "quote": "首都叫坎帕拉,又有千秋之城的那種",
-    "context": "烏幹達首都，坡多塞車，講者在此開車生活"
+    "quote": "烏干達首都叫 Kampala 又有千丘之城的那種這個意思 所以你看到就是上上下下有時候開手排車我就很累",
+    "context": "烏干達首都，千丘之城，坡多常塞車，講者在此開車"
   },
   {
     "name": "維多利亞湖",
     "name_en": "Lake Victoria",
     "lat": -1.0,
     "lon": 33.0,
-    "country": "烏幹達",
+    "country": "烏干達",
     "region": "非洲",
-    "quote": "叫維多利亞湖,對,它是臺灣的兩倍大的湖",
-    "context": "烏幹達南部巨大湖泊，孕育河馬等生態"
+    "quote": "因為在南邊有一個超大的湖叫維多利亞湖 它是台灣的兩倍大的湖",
+    "context": "烏干達南邊的超大湖泊，約台灣兩倍大，孕育河馬等生態"
   },
   {
     "name": "尼羅河源頭",
-    "name_en": "Source of the Nile (Jinja)",
+    "name_en": "Source of the Nile",
     "lat": 0.427,
     "lon": 33.205,
-    "country": "烏幹達",
+    "country": "烏干達",
     "region": "非洲",
-    "quote": "因為它是尼洛河的源頭",
-    "context": "烏幹達水量豐沛、為非洲糧倉之一"
+    "quote": "然後之後流到南蘇丹再到蘇丹然後再往下然後到埃及 所以烏干達的源頭代表它的水量豐沛",
+    "context": "烏干達為尼羅河源頭，水量豐沛，是非洲糧倉之一"
   },
   {
     "name": "馬賽馬拉國家保護區",
@@ -67,8 +67,8 @@
     "lon": 35.144,
     "country": "肯亞",
     "region": "非洲",
-    "quote": "就是肯亞的馬賽馬啦,跟坦桑尼亞的賽倫蓋提",
-    "context": "以動物大遷徙聞名的肯亞觀光公園",
+    "quote": "肯亞的馬賽馬拉跟坦尚尼亞的賽倫蓋提 那這兩個很有名就是因為跨過去就是所謂的大遷徙",
+    "context": "以動物大遷徙聞名的肯亞看動物公園",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Masai_Mara_at_Sunset.jpg/330px-Masai_Mara_at_Sunset.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -78,7 +78,7 @@
     "lon": 34.833,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "就是肯亞的馬賽馬啦,跟坦桑尼亞的賽倫蓋提",
+    "quote": "肯亞的馬賽馬拉跟坦尚尼亞的賽倫蓋提 那這兩個很有名就是因為跨過去就是所謂的大遷徙",
     "context": "與馬賽馬拉並稱的大遷徙著名公園",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Serengeti-Landscape-2012.JPG/330px-Serengeti-Landscape-2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

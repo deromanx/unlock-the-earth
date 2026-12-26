@@ -6,7 +6,7 @@
     "lon": -114.372,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "我們就先在溫哥華玩兩三天然後再去黃刀鎮然後再去回到溫哥華",
+    "quote": "但是事實上好像它算是西北領地的一個大城市 其實蠻大的耶就是它那個坐車都要坐很久才到下一個點",
     "context": "追極光、冰湖浴、狗拉雪橇的主要旅遊地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Northwest_Territories_Legislative_Building.jpg/330px-Northwest_Territories_Legislative_Building.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -17,7 +17,7 @@
     "lon": -114.0,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "沉到大奴湖裡面去",
+    "quote": "那邊有一個湖叫大奴湖 然後那個湖就比台灣大了 大奴湖比台灣大",
     "context": "冰湖浴地點，求婚戒指掉落之處",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Canada.A2002160.1920.721.250m.jpg/330px-Canada.A2002160.1920.721.250m.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -28,17 +28,27 @@
     "lon": -123.121,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "我們是去那個香港轉機然後去溫哥華",
+    "quote": "回到溫哥華就是因為它住宅區跟商業區其實蠻分離的 超級分離耶",
     "context": "旅程起訖點，華裔移民眾多，Airbnb多為華人房東"
   },
   {
-    "name": "育空白馬市",
+    "name": "白馬市",
     "name_en": "Whitehorse",
     "lat": 60.721,
     "lon": -135.055,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "在那個玉空白馬那邊住然後他就力勸大家說快來找我玩啊",
+    "quote": "那時候因為我有一個朋友在那個育空白馬那邊住 然後他就力勸大家說快來找我玩啊",
     "context": "主持人朋友居住地，與黃刀鎮氣氛比較"
+  },
+  {
+    "name": "英國人海灣",
+    "name_en": "English Bay",
+    "lat": 49.286,
+    "lon": -123.143,
+    "country": "加拿大",
+    "region": "美洲",
+    "context": "溫哥華海灘，海岸線長，平日白天也有許多人躺著放鬆",
+    "quote": "後來我去走它那個不是有一個英國人海灘嗎 然後那個整個海灘線海岸線超級長"
   }
 ]

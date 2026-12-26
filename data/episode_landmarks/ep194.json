@@ -6,48 +6,48 @@
     "lon": 16.608,
     "country": "捷克",
     "region": "歐洲",
-    "quote": "就是一個大學城 他叫 Berno",
-    "context": "捷克大學城，藝文活動多，未前往",
+    "quote": "對我那時候好像就是有在考慮要去 Brno 因為那邊主要就大學城嘛然後比較整個風氣很年輕很多大學生啊然後藝文活動啊",
+    "context": "捷克大學城，風氣年輕、藝文活動多，未前往",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Brno_Montage_IV.png/330px-Brno_Montage_IV.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "捷克東部山區實驗小學",
-    "name_en": "Experimental School in the Czech-Slovak Borderlands",
+    "name_en": "",
     "lat": 49.1,
     "lon": 17.9,
     "country": "捷克",
     "region": "歐洲",
-    "quote": "在深山裡的實驗小學",
-    "context": "由媽媽們創辦，主持人志工三週的學校"
+    "quote": "在深山裡的實驗小學聽起來像什麼森林學校之類的 而且它真的是實驗小學",
+    "context": "一群媽媽創辦、無政府介入的山區學校，來賓志工三週"
   },
   {
     "name": "荒廢水力磨坊",
-    "name_en": "Abandoned Watermill",
+    "name_en": "",
     "lat": 49.12,
     "lon": 17.95,
     "country": "捷克",
     "region": "歐洲",
-    "quote": "深山裡面有小麥工廠",
-    "context": "探險營闖入的荒廢水力小麥磨坊"
+    "quote": "它水可以直接穿過那個建築 然後裡面有風車去運用那個水力這樣",
+    "context": "探險營破門闖入的荒廢水力小麥磨坊"
   },
   {
     "name": "風箏平原觀景臺",
-    "name_en": "Open Plain Viewpoint",
+    "name_en": "",
     "lat": 49.11,
     "lon": 17.93,
     "country": "捷克",
     "region": "歐洲",
-    "quote": "那就是一片廣闊的平原這樣 然後又有一個觀景臺",
-    "context": "探險營途中放風箏的開闊平原"
+    "quote": "然後那就是一片廣闊的平原這樣 然後也有一個觀景台",
+    "context": "探險營走兩小時抵達、放風箏的開闊平原"
   },
   {
-    "name": "斯洛伐克邊境",
+    "name": "捷克斯洛伐克邊境",
     "name_en": "Czech–Slovak Border",
     "lat": 48.85,
     "lon": 17.6,
     "country": "捷克",
     "region": "歐洲",
-    "quote": "他其實坐個火車大概二十幾分鍾就可以過了",
-    "context": "學校位於捷克與斯洛伐克交界附近"
+    "quote": "它其實坐個火車大概 20 幾分鐘就可以過了 就可以到斯洛伐克了 肉眼可以看到對面的那種感覺",
+    "context": "學校位於捷克東部與斯洛伐克交界，搭火車約二十分鐘可越境"
   }
 ]

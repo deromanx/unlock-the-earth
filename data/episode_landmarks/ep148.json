@@ -6,7 +6,7 @@
     "lon": 44.206,
     "country": "喬治亞",
     "region": "亞洲",
-    "quote": "我們就有去個地方叫做烏普利斯克巖城",
+    "quote": "然後全部都是石頭在山洞裡面挖成的 所以有房間啊有通道啊 有古代的劇院遺址也都在那邊教堂地窖都有",
     "context": "鐵器時代起的洞穴石城，有通道、劇院遺址與教堂"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 44.11,
     "country": "喬治亞",
     "region": "亞洲",
-    "quote": "他是在喬治亞一個小鎮叫Gori出生的",
+    "quote": "最重要一點是因為史達林他是在喬治亞一個小鎮叫做 Gori 出生的",
     "context": "史達林出生地，設有史達林博物館與紀念物"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 44.109,
     "country": "喬治亞",
     "region": "亞洲",
-    "quote": "他博物館裡面就是有他之前用過的東西",
+    "quote": "對我有去他的博物館他博物館裡面就是有他之前用過的東西 然後他有跟他毛澤東一起合照的照片啊還有畫像",
     "context": "保存史達林遺物、出生故居與防彈車"
   },
   {
@@ -36,17 +36,18 @@
     "lon": 44.112,
     "country": "喬治亞",
     "region": "亞洲",
-    "quote": "也可以去看七世紀建造的Fortress",
-    "context": "哥里小鎮中世紀重要的古城堡"
+    "quote": "以前它大概七世紀的時候呢 它那邊就有蓋了一個很大的城堡",
+    "context": "哥里小鎮七世紀建造的大城堡，史達林之外的另一古蹟"
   },
   {
-    "name": "提比里斯舊城",
-    "name_en": "Old Tbilisi",
+    "name": "提比里斯",
+    "name_en": "Tbilisi",
     "lat": 41.692,
     "lon": 44.809,
     "country": "喬治亞",
     "region": "亞洲",
-    "quote": "所以它的首都提比利斯就是主要我們去的地方",
-    "context": "首都，溫泉、地鐵硫磺味與俄羅斯帝國風貌"
+    "quote": "提比里斯最特殊的地方是它的地鐵 一進去就可以聞到硫磺的味道",
+    "context": "首都，溫泉、地鐵硫磺味與俄羅斯帝國風貌",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg/330px-View_of_Tbilisi_from_Tabori_Church_2023-10-08-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

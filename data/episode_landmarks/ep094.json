@@ -6,19 +6,30 @@
     "lon": 58.2844,
     "country": "阿曼",
     "region": "亞洲",
-    "quote": "很奢華的機場",
-    "context": "來賓從印度飛抵，對金碧輝煌的機場印象深刻",
+    "quote": "然後他後來有跟我說就是阿曼的機場那個地磚什麼都是挑特別的石頭啊什麼之類的",
+    "context": "來賓從印度飛抵，覺得機場像皇宮、金碧輝煌",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Aerial_view_of_Muscat_International_Airport_%28Ank_Kunar%2C_Infosys_Limited%29_02.jpg/330px-Aerial_view_of_Muscat_International_Airport_%28Ank_Kunar%2C_Infosys_Limited%29_02.jpg"
   },
   {
-    "name": "桑吉巴島",
-    "name_en": "Zanzibar",
+    "name": "尚吉巴島",
+    "name_en": "Zanzibar Island",
     "lat": -6.165,
     "lon": 39.202,
     "country": "坦尚尼亞",
     "region": "非洲",
-    "quote": "旁邊有個小島叫做Nenzi Bar他們直接把首都牽到小島",
-    "context": "阿曼帝國蘇丹曾將首都遷至此島，種植香料",
+    "quote": "但他們就說因為他們太愛坦尚尼亞旁邊有個小島叫做 Zanzibar 他們直接把首都 Muscat 遷到小島",
+    "context": "阿曼帝國蘇丹將首都從馬斯喀特遷至此島，種植丁香",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Zanzibar.svg/330px-Flag_of_Zanzibar.svg.png"
+  },
+  {
+    "name": "馬斯喀特",
+    "name_en": "Muscat",
+    "lat": 23.588,
+    "lon": 58.3829,
+    "country": "阿曼",
+    "region": "亞洲",
+    "context": "阿曼首都，來賓在此住了一個月，曾在這裡搭便車",
+    "quote": "而且其實我在馬斯喀特就是搭過便車 喔搭便車 對我就直接來",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Al_Alam_Palace.jpg/330px-Al_Alam_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

@@ -1,23 +1,23 @@
 [
   {
-    "name": "墨西哥城歷史街區",
+    "name": "墨西哥城歷史城區",
     "name_en": "Historic Centre of Mexico City",
     "lat": 19.433,
     "lon": -99.133,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "墨西哥它有一個歷史街區",
+    "quote": "然後墨西哥它有一個歷史街區 然後歷史街區就是由西班牙殖民時代留下的建築 然後在另外一邊就是高樓大廈",
     "context": "西班牙殖民建築與現代高樓並存，新舊交融"
   },
   {
-    "name": "墨西哥城大教堂",
+    "name": "墨西哥城主教座堂",
     "name_en": "Mexico City Metropolitan Cathedral",
     "lat": 19.434,
     "lon": -99.133,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "然後有一些那個類似金字塔那種磚塊在下面",
-    "context": "玻璃地板下可見阿茲特克特諾奇提特蘭遺址地基"
+    "quote": "但是墨西哥的那個教堂裡面它有看到下面的地基是阿茲特克遺留的那個建築物的",
+    "context": "透過透明玻璃可見阿茲特克特諾奇提特蘭遺址地基"
   },
   {
     "name": "特奧蒂瓦坎",
@@ -26,18 +26,18 @@
     "lon": -98.844,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "非常壯觀的一個遺跡",
-    "context": "墨西哥城郊金字塔遺址，太陽神殿頂有人曬太陽吸靈氣"
+    "quote": "它算是墨西哥市郊的一個地方 對 算非常壯觀的一個遺跡",
+    "context": "墨西哥城郊壯觀遺跡，城市突然被廢棄，有太陽殿與月亮殿"
   },
   {
-    "name": "瓜達盧佩聖母大殿",
+    "name": "瓜達露佩聖母聖殿",
     "name_en": "Basilica of Our Lady of Guadalupe",
     "lat": 19.484,
     "lon": -99.117,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "這個大教堂的有趣的地方是他有一件神奇的斗篷",
-    "context": "聖母顯靈斗篷傳說，原住民前來朝聖"
+    "quote": "瓜達露佩聖母大教堂 這個大教堂的有趣的地方是它有一件神奇的斗篷",
+    "context": "聖母顯靈斗篷傳說，復活節前各地原住民來朝聖"
   },
   {
     "name": "墨西哥城郵政總局",
@@ -46,18 +46,18 @@
     "lon": -99.1405,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "墨西哥市他有一個墨西哥算是郵政總局非常的金碧輝煌",
+    "quote": "就是墨西哥市它有一個墨西哥算是郵政總局 非常的金碧輝煌",
     "context": "金碧輝煌的郵局，寄給自己的明信片一年後才收到"
   },
   {
-    "name": "弗里達博物館",
+    "name": "芙烈達・卡蘿博物館",
     "name_en": "Frida Kahlo Museum (Casa Azul)",
     "lat": 19.355,
     "lon": -99.162,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "最後我還非常推薦一個就是弗裡達的博物館",
-    "context": "弗裡達故居，戴耳機導覽，最後一幅畫為西瓜"
+    "quote": "然後這個博物館基本上它 你就帶著耳機可以聽到整個 Frida 的故事 搭配她放在那邊的畫",
+    "context": "芙烈達故居，戴耳機導覽，最後一幅畫為西瓜"
   },
   {
     "name": "墨西哥國立自治大學",
@@ -66,8 +66,8 @@
     "lon": -99.187,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "你可以去武難大學學西班牙文",
-    "context": "推薦以語言學校方式在墨西哥市學西文、Gap Year"
+    "quote": "你如果真的想去墨西哥市待久一點的話 你可以去 UNAM 大學學西班牙文",
+    "context": "推薦在此語言學校學西文，當作Gap Year"
   },
   {
     "name": "查普爾特佩克城堡",
@@ -76,7 +76,7 @@
     "lon": -99.182,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "那邊有個叫喬不太貝的城堡下面有個動物園",
+    "quote": "就是那邊有個叫 Chapultepec 的城堡它下面有個動物園",
     "context": "城堡下動物園，遇到當地人要求合照"
   },
   {
@@ -86,8 +86,39 @@
     "lon": -98.843,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "太陽電的頂端有一個就有一堆阿伯就脫衣服",
-    "context": "頂端有人裸上身吸收靈氣",
+    "quote": "太陽殿的頂端有一個 就有一堆阿伯啊就脫衣服坐在那裡 也就是說裸上身這樣",
+    "context": "頂端有阿伯裸上身吸收太陽金字塔精華",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2020-02-11_Teotihuacan_la_Avenida_de_los_Muertos_y_la_Pir%C3%A1mide_del_Sol.jpg/330px-2020-02-11_Teotihuacan_la_Avenida_de_los_Muertos_y_la_Pir%C3%A1mide_del_Sol.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "墨西哥城",
+    "name_en": "Mexico City",
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "country": "墨西哥",
+    "region": "美洲",
+    "context": "推薦的中美洲旅遊入門城市，交通便利相對安全",
+    "quote": "但是墨西哥市其實是非常先進的城市 甚至比台北市還先進我覺得",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/330px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "國家宮",
+    "name_en": "Palacio Nacional",
+    "lat": 19.4326,
+    "lon": -99.1314,
+    "country": "墨西哥",
+    "region": "美洲",
+    "context": "內有迪亞哥所畫、描繪整個墨西哥歷史的壁畫",
+    "quote": "之前馬雅人有提過 他那個國家宮裡面的壁畫就是他畫的 就畫整個墨西哥的歷史"
+  },
+  {
+    "name": "梅里達",
+    "name_en": "Mérida",
+    "lat": 20.967,
+    "lon": -89.624,
+    "country": "墨西哥",
+    "region": "美洲",
+    "context": "墨西哥市往中美洲路線中繼站，可看馬雅文化",
+    "quote": "就是如果你要從墨西哥市到往中美洲玩的話 你中間一定可以停那個 Merida 猶加敦半島"
   }
 ]

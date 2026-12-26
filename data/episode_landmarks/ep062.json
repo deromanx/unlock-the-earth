@@ -4,10 +4,10 @@
     "name_en": "Lungshan Temple",
     "lat": 25.037,
     "lon": 121.499,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "我帶他去到龍山市龍山市是他第一個見到的亞洲的那種廟",
-    "context": "墨西哥友人首次見到亞洲廟宇，拍攝五小時"
+    "quote": "我帶他就到龍山寺 龍山寺是他第一個見到的亞洲的那種廟宇 他拍了五個小時",
+    "context": "墨西哥友人第一次見到亞洲廟宇，拍了五小時"
   },
   {
     "name": "提華納",
@@ -16,8 +16,8 @@
     "lon": -117.038,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "你可以步行進到那個提灣娜這個城市",
-    "context": "美墨邊境城市，美國人眼中的安全選擇卻是兇殺率高的城市"
+    "quote": "你找一個那個謀殺率最高的城市 全世界第一名就是 Tijuana",
+    "context": "美國人以為鄰近美國較安全，實為謀殺率全球最高城市"
   },
   {
     "name": "墨西哥城",
@@ -26,8 +26,8 @@
     "lon": -99.133,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "墨西哥城非常非常大",
-    "context": "作者在此生活，走路回家三小時的經歷",
+    "quote": "因為墨西哥城非常非常大 然後所以我就走了三個小時回家",
+    "context": "來賓夜間步行三小時回家，沿途貧富氛圍變化大",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg/330px-Sobrevuelos_CDMX_HJ2A4913_%2825514321687%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -37,8 +37,8 @@
     "lon": -96.727,
     "country": "墨西哥",
     "region": "美洲",
-    "quote": "他有一個州叫瓦哈卡他很喜歡去那邊",
-    "context": "合夥人常去的原住民部落地區，談及種族自卑",
+    "quote": "那他有一個州叫 Oaxaca 他很喜歡去那邊因為它就是一個很接近大自然的地方",
+    "context": "合夥人 Leo 常去的親近自然之地，部落耆老談種族自卑",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Oaxaqa_%2841%29.jpg/330px-Oaxaqa_%2841%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

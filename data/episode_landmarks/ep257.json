@@ -4,9 +4,9 @@
     "name_en": "Yonghe",
     "lat": 25.008,
     "lon": 121.516,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "其實我感覺起來我自己體感是",
+    "quote": "對其實我不得不說就是這個以下的這個種種 就是最常發生的高密度發生在永和",
     "context": "來賓住處，道路與人行道不連貫的典型案例"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 5.122,
     "country": "荷蘭",
     "region": "歐洲",
-    "quote": "荷蘭有個城市叫烏特勒芝",
+    "quote": "可是烏特勒支有一半的道路是自行車道跟大眾運輸 都公車",
     "context": "與新竹對比，自行車與大眾運輸減少塞車"
   },
   {
@@ -24,9 +24,9 @@
     "name_en": "Hsinchu City",
     "lat": 24.813,
     "lon": 120.967,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "新竹市塞到包",
+    "quote": "然後有一個最大的差異就是新竹市大部分是幾乎沒有人行道 也沒有大眾運輸的車道",
     "context": "缺乏人行道與公運，人人開車而塞車"
   },
   {
@@ -34,9 +34,9 @@
     "name_en": "Minsheng Community",
     "lat": 25.06,
     "lon": 121.563,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "可以去看看民生社區",
+    "quote": "它真的就是每條路都有人行道喔 再怎麼窄都有喔 再來另外一個就是它的巷子沒辦法從頭衝到尾",
     "context": "巷弄錯位設計，阻止過境車流的佳例"
   },
   {
@@ -44,9 +44,9 @@
     "name_en": "Fuzhong MRT Station",
     "lat": 25.008,
     "lon": 121.459,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "他在捷運府中站那邊他有一條路",
+    "quote": "它在捷運府中站那邊 它有一條路原本是車道後來全部變成徒步區",
     "context": "新北車道改徒步區，提升路口效率的案例"
   },
   {
@@ -54,9 +54,9 @@
     "name_en": "Penghu Tianhou Temple",
     "lat": 23.567,
     "lon": 119.565,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "或是澎湖天后宮那邊有一條路非常的沾",
+    "quote": "石板路它的設計理念像是一條條狀的公園 旁邊很多樹然後石板很像公園步道",
     "context": "石板鋪面道路讓駕駛自然減速"
   },
   {
@@ -66,7 +66,28 @@
     "lon": 141.347,
     "country": "日本",
     "region": "亞洲",
-    "quote": "我去一個就下雪的北海道",
+    "quote": "黑跟白交錯出來的樣子就像是路上被割出一塊我們想的槽化線或者是分隔道",
     "context": "積雪顯示車輪軌跡，示範以車道推導設計"
+  },
+  {
+    "name": "海德堡",
+    "name_en": "Heidelberg",
+    "lat": 49.398,
+    "lon": 8.672,
+    "country": "德國",
+    "region": "歐洲",
+    "context": "主持人在當地感受騎腳踏車比開車省時",
+    "quote": "當然我在海德堡也沒開車只是你用想像那個路線 你會覺得騎腳踏車可以節省很多時間",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/K%C3%B6nigstuhl%2C_Heidelberg%2C_U-17.jpg/330px-K%C3%B6nigstuhl%2C_Heidelberg%2C_U-17.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "河堤社區",
+    "name_en": "",
+    "lat": 22.668,
+    "lon": 120.305,
+    "country": "台灣",
+    "region": "台灣",
+    "context": "故意把直行車道打歪，阻絕過境車流",
+    "quote": "就是那個直行車道是歪的 它是故意左邊種一個樹右邊種一個草"
   }
 ]

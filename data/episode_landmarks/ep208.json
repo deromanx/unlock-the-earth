@@ -6,7 +6,7 @@
     "lon": 168.663,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "這個地方就是叫 Queen's Town",
+    "quote": "Queenstown 也被譽為說它是世界上最美的跳傘景點其中之一",
     "context": "極限運動天堂，高空彈跳發源地"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 170.5,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "它是世界上最大的 international dark sky reserve",
+    "quote": "它是世界上最大的 international dark sky reserve 就是我們所謂的暗黑天空的保護區",
     "context": "全球最大暗空保護區，鮭魚養殖"
   },
   {
@@ -26,8 +26,8 @@
     "lon": 170.477,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "它這個地方就是從 Lake Ticapo 一直到 Mount Cook",
-    "context": "暗空保護區起點，觀星勝地"
+    "quote": "它一路就是從 Lake Tekapo 一直到 Mount Cook 這整個大片的區域",
+    "context": "暗空保護區範圍的起點"
   },
   {
     "name": "庫克山",
@@ -36,18 +36,18 @@
     "lon": 170.142,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "庫克山的話就是說是紐西蘭最高峰",
+    "quote": "那庫克山的話就是說是紐西蘭最高峰 那庫克山的毛利語叫 Aoraki 它這個意思毛利文的意思叫雲之巔",
     "context": "紐西蘭最高峰，毛利語意為雲之巔"
   },
   {
     "name": "塔斯曼冰河",
     "name_en": "Tasman Glacier",
-    "lat": -43.7,
-    "lon": 170.25,
+    "lat": -43.617,
+    "lon": 170.283,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "有一條那個塔斯曼冰河是這個紐西蘭最大的冰河",
-    "context": "紐西蘭最大冰河，長30公里"
+    "quote": "那這邊有一條那個塔斯曼冰河 是這個紐西蘭最大的冰河 它長有 30 公里",
+    "context": "紐西蘭最大冰河，長30公里，可搭快艇近看斷面"
   },
   {
     "name": "胡克谷步道",
@@ -56,8 +56,8 @@
     "lon": 170.093,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "上面的話還有一條非常著名的一個叫做胡克谷的一個步道",
-    "context": "經吊橋通往冰河湖的三小時步道"
+    "quote": "上面的話還有一條非常著名的一個叫做胡克谷的一個步道 那這個步道呢它就是會經過三段的吊橋",
+    "context": "經三段吊橋通往冰河湖的三小時步道"
   },
   {
     "name": "瓦納卡",
@@ -66,18 +66,18 @@
     "lon": 169.132,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "再往下走的話就是到一個也是很有名的地方叫 Wanaka",
+    "quote": "如果再往下走的話就是到一個也是很有名的地方叫 Wanaka 那這個 Wanaka 呢有一個 superstar",
     "context": "湖畔小鎮，孤樹與登山步道所在"
   },
   {
     "name": "瓦納卡樹",
-    "name_en": "Wanaka Tree",
-    "lat": -44.696,
-    "lon": 169.121,
+    "name_en": "That Wanaka Tree",
+    "lat": -44.697,
+    "lon": 169.135,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "被譽為世界上最孤獨的樹",
-    "context": "長在湖中的孤樹，打卡名景點",
+    "quote": "所以它漲潮的時候它就會變成在湖中央 孤零零的一棵樹 對它就是在孤零零然後它背景就是雪山",
+    "context": "湖中孤樹，被譽為世界最孤獨的樹",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/ThatWanakaTree_at_Sunrise.jpg/330px-ThatWanakaTree_at_Sunrise.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -87,18 +87,18 @@
     "lon": 169.057,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "可以去一個地方叫 Roy's Peak",
-    "context": "登頂可環視湖與雪山的挑戰步道"
+    "quote": "可以去一個地方叫 Roy's Peak 它會比較有挑戰性一點 它大概單程的時間大概是 4 到 5 個小時",
+    "context": "單程4到5小時，登頂可環視湖與雪山"
   },
   {
     "name": "卡德羅納胸罩圍籬",
     "name_en": "Cardrona Bra Fence",
-    "lat": -44.87,
-    "lon": 168.95,
+    "lat": -44.858,
+    "lon": 169.012,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "它叫 kadrona bra fence",
-    "context": "掛滿胸罩的獵奇圍籬，募款防治乳癌",
+    "quote": "這滑雪場的旁邊有一個圍籬 它叫 Cardrona Bra Fence 對它就是一個女生的胸罩圍籬",
+    "context": "掛滿胸罩的獵奇圍籬，曾為乳癌防治募款",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Cardrona_bra_fence.jpg/330px-Cardrona_bra_fence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -108,27 +108,27 @@
     "lon": 172.636,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "我覺得我們就是從基督城開始講",
-    "context": "南島起點，2011年地震後重建"
+    "quote": "所以他當時有一年被那個 lonely planet 評為就是世界街頭藝術首都",
+    "context": "南島起點，2011年震後以街頭藝術重生"
   },
   {
     "name": "185張白色椅子紀念裝置",
-    "name_en": "185 Empty Chairs Memorial",
+    "name_en": "185 Empty Chairs",
     "lat": -43.53,
     "lon": 172.64,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "這個藝術裝置就叫做 185 張白色的椅子",
-    "context": "紀念地震罹難者的藝術裝置"
+    "quote": "因為有很多椅子 它是嬰兒椅 然後也有很多椅子它是輪椅",
+    "context": "紀念地震罹難者的椅子藝術裝置"
   },
   {
     "name": "米佛峽灣",
     "name_en": "Milford Sound",
-    "lat": -44.671,
-    "lon": 167.926,
+    "lat": -44.6481,
+    "lon": 167.9056,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "這個地方是世界上最潮濕的地方",
+    "quote": "然後它只要有雨的時候 它會有上百條的瀑布 從這個山上傾瀉而下",
     "context": "冰河峽灣，雨天有上百條瀑布"
   },
   {
@@ -138,8 +138,8 @@
     "lon": 173.68,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "第一個地方就叫 kaikura",
-    "context": "賞鯨、海豹，鯨骨粉紅屋",
+    "quote": "有時候是海豹停在那個停車格裡面 海豹才知道格子 它在那邊曬太陽",
+    "context": "可看鯨豚與海豹，海豹會躺在停車格",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Kaik%C5%8Dura_seen_from_Kaik%C5%8Dura_Peninsula.jpg/330px-Kaik%C5%8Dura_seen_from_Kaik%C5%8Dura_Peninsula.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -149,8 +149,8 @@
     "lon": 170.971,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "它是一個非常古色古香的一個古城",
-    "context": "維多利亞古城，可看藍企鵝歸巢",
+    "quote": "Oamaru 這個地方它是一個非常古色古香的一個古城 它是那種有點像歐洲 跟歐洲很像 它的路是那種磚頭路這樣子",
+    "context": "磚頭路古城，有手工修書技藝與臉孔禮品店",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Oamaru_Victoria_style_buildings_%28cropped%29.jpg/330px-Oamaru_Victoria_style_buildings_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -160,19 +160,19 @@
     "lon": 168.354,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "基本上就是一個南島非常南端最南端幾乎上是最南端的一個城市",
-    "context": "南島最南城市，拆屋村莊所在地",
+    "quote": "有一個叫 Invercargill 的地方 Invercargill 是基本上就是一個南島 非常南端最南端幾乎上是最南端的一個城市",
+    "context": "南島最南端城市，拆屋村莊所在地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Spring_in_Esk_Street_-_Invercargill.jpg/330px-Spring_in_Esk_Street_-_Invercargill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "拆除村莊",
-    "name_en": "Demolition World Village",
+    "name_en": "Demolition World",
     "lat": -46.41,
     "lon": 168.35,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "他在他家後院蓋了一個村莊",
-    "context": "用拆房廢料打造、擺滿人偶的詭異村落"
+    "quote": "這老闆他把所有房屋拆除的東西在他家後院蓋了一個村莊",
+    "context": "拆屋公司老闆用廢料蓋的詭異人偶村"
   },
   {
     "name": "克利爾沃特湖與桑迪山",
@@ -181,17 +181,17 @@
     "lon": 171.05,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "這個地方就是魔界",
+    "quote": "然後第二集雙城奇謀裡面不是有一個洛汗國嗎 基本上這個洛汗國所有的拍攝區域就是在這個地方",
     "context": "魔戒洛汗國取景地，無訊號免費營地"
   },
   {
-    "name": "聖巴斯贊",
+    "name": "聖巴森斯",
     "name_en": "St Bathans",
-    "lat": -44.903,
-    "lon": 169.82,
+    "lat": -44.871,
+    "lon": 169.811,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "這個地方叫 Saint-Bastion",
+    "quote": "淘金鎮的一個湖 所以它那個步道上面有散落了非常多那種廢棄的淘金的設備 廢到現在還放在那裡",
     "context": "淘金古鎮，鬧鬼旅館與湖畔步道"
   },
   {
@@ -201,8 +201,8 @@
     "lon": 168.659,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "你一定不能不提這個 Fur Burger",
-    "context": "皇后鎮名店，被評為世界第一漢堡"
+    "quote": "這個 Fergburger 呢它是 2001 年成立的 然後他被 CNN 評為他是世界第一的漢堡",
+    "context": "皇后鎮名店，被CNN評為世界第一漢堡"
   },
   {
     "name": "TSS 恩斯勞號蒸汽船",
@@ -211,18 +211,18 @@
     "lon": 168.658,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "這個船它是一個古董的蒸汽船",
+    "quote": "這個船它是一個古董的蒸汽船 然後這個船是跟鐵達尼號同一年服役的",
     "context": "與鐵達尼號同年服役的古董蒸汽船"
   },
   {
     "name": "卡瓦勞橋",
-    "name_en": "Kawarau Bridge",
-    "lat": -45.011,
-    "lon": 168.916,
+    "name_en": "Kawarau Gorge Suspension Bridge",
+    "lat": -45.01,
+    "lon": 168.917,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "它那邊有一個橋它是古蹟的一個橋",
-    "context": "全球第一個商業高空彈跳地"
+    "quote": "對所以它那邊有一個橋 它是古蹟的一個橋 然後它同時也是全世界第一個做高空彈跳的地方",
+    "context": "古蹟橋，全球第一個高空彈跳地"
   },
   {
     "name": "奧克蘭",
@@ -231,18 +231,48 @@
     "lon": 174.763,
     "country": "紐西蘭",
     "region": "大洋洲",
-    "quote": "我住在奧克蘭",
+    "quote": "我住在奧克蘭 就是紐西蘭的最大城 它的經濟算是經濟首府就是最大的都市",
     "context": "講者居住地，紐西蘭最大城",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Auckland_skyline_-_May_2024_%282%29.jpg/330px-Auckland_skyline_-_May_2024_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "安平古堡",
-    "name_en": "Fort Zeelandia (Anping)",
+    "name_en": "Fort Zeelandia",
     "lat": 23.001,
     "lon": 120.16,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "臺南的安平古堡現在叫什麼",
-    "context": "荷蘭澤蘭省命名，與New Zealand同源"
+    "quote": "它現在叫做熱蘭遮城 它的英文就叫 Fort Zealandia",
+    "context": "熱蘭遮城，與紐西蘭同源自荷蘭澤蘭省"
+  },
+  {
+    "name": "凱庫拉鯨骨屋",
+    "name_en": "Fyffe House",
+    "lat": -42.4196,
+    "lon": 173.701,
+    "country": "紐西蘭",
+    "region": "大洋洲",
+    "context": "粉紅色古蹟屋，結構用鯨魚骨建成",
+    "quote": "它就是一個鯨魚屋 它是一個粉紅色的 但是它那個房子的結構是用鯨魚骨做的"
+  },
+  {
+    "name": "奧馬魯企鵝歸巢地",
+    "name_en": "Oamaru Blue Penguin Colony",
+    "lat": -45.1097,
+    "lon": 170.981,
+    "country": "紐西蘭",
+    "region": "大洋洲",
+    "context": "傍晚可看上百隻世界最小企鵝歸巢",
+    "quote": "然後他就是晚上企鵝傍晚的時候回來的時候 可以看到上百隻企鵝歸巢的一個壯觀的樣子"
+  },
+  {
+    "name": "荷馬隧道",
+    "name_en": "Homer Tunnel",
+    "lat": -44.7643,
+    "lon": 167.9896,
+    "country": "紐西蘭",
+    "region": "大洋洲",
+    "context": "進米佛峽灣的單向隧道，啄羊鸚鵡在此攔車",
+    "quote": "它不知道去哪裡拖來一個那個維修的那個三角錐 那個交通的三角錐 放在那個隧道的入口"
   }
 ]

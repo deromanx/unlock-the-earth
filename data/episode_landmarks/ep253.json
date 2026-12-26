@@ -1,12 +1,12 @@
 [
   {
-    "name": "白馬鎮",
+    "name": "白馬市",
     "name_en": "Whitehorse",
     "lat": 60.721,
     "lon": -135.055,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "我有個朋友在育空的白馬鎮這邊",
+    "quote": "所以它有 70% 的人口是集中在白馬鎮 白馬鎮的 Whitehorse 它其實是在育空的最南端",
     "context": "育空首府，作者旅居生活的主要據點"
   },
   {
@@ -16,7 +16,7 @@
     "lon": -135.314,
     "country": "美國",
     "region": "美洲",
-    "quote": "離白馬最近的阿拉斯加的點就叫Skateway",
+    "quote": "那 Skagway 它是一個阿拉斯加來說很南部的一個地方 它是一個冰河峽灣地形",
     "context": "阿拉斯加冰河峽灣小鎮，直升機冰川健行與極光"
   },
   {
@@ -26,8 +26,8 @@
     "lon": -139.432,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "道森這邊形成了一個就是像淘金小鎮之類的一個地方",
-    "context": "淘金熱小鎮，房屋因凍土歪斜",
+    "quote": "他的土質很軟 所以他的房子又很老嘛對不對 他房子每個都是歪的",
+    "context": "淘金熱小鎮，土質軟使老房子歪斜",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Dawson_Yukon_June_07.jpg/330px-Dawson_Yukon_June_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -37,7 +37,7 @@
     "lon": -135.05,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "玉空河其實跟我講的不太一樣",
+    "quote": "至少在白馬那一段超級湍急 而且你仔細看它那邊超多漩渦的耶小小的漩渦",
     "context": "白馬段水流湍急，與文章中的想像不同"
   },
   {
@@ -47,17 +47,17 @@
     "lon": -139.4,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "有個叫Klondike River的一個地方",
+    "quote": "後來有人發現育空這邊有個叫 Klondike River 的一個地方 有一條河 那個河在交會的地方似乎有金礦",
     "context": "淘金熱的發源地"
   },
   {
     "name": "克朗代克公路",
     "name_en": "Klondike Highway",
-    "lat": 62.2,
-    "lon": -136.0,
+    "lat": 62.1,
+    "lon": -136.3,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "其中一條就是cloneback highway",
+    "quote": "其中一條就是 Klondike Highway 它就可以串聯白馬然後一路到 Dawson 那邊去",
     "context": "串聯白馬與道森的公路"
   },
   {
@@ -67,7 +67,7 @@
     "lon": -134.5,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "阿拉斯加highway是玉空通往阿拉斯加的一條路",
+    "quote": "兩邊都是那種針葉林 再往兩邊是山往上長出來 然後你眼前就一路一條直直的",
     "context": "兩側森林與群山的經典公路景象"
   },
   {
@@ -77,7 +77,7 @@
     "lon": -135.02,
     "country": "加拿大",
     "region": "美洲",
-    "quote": "我們就走到一個超遠的地方Long Lake",
+    "quote": "我們就走到一個超遠的地方 叫 Long Lake 就可能繞湖一圈什麼之類的",
     "context": "白馬鎮附近隨興健行抵達的湖"
   }
 ]

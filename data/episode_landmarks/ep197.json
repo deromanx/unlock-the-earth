@@ -6,7 +6,7 @@
     "lon": 49.867,
     "country": "亞塞拜然",
     "region": "亞洲",
-    "quote": "它的首都其實就是巴庫",
+    "quote": "我覺得巴庫比較偏向更像歐洲化一點的 因為它的蠻多建築因為它以前被俄羅斯統治過",
     "context": "亞塞拜然首都，作者入境與停留的主要城市"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 49.837,
     "country": "亞塞拜然",
     "region": "亞洲",
-    "quote": "其實巴庫本身就是一個世界文化遺產",
+    "quote": "其實巴庫本身就是一個世界文化遺產 它有一個皇宮跟一個少女塔",
     "context": "世界遺產老城，內有皇宮與少女塔"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 49.837,
     "country": "亞塞拜然",
     "region": "亞洲",
-    "quote": "它有一個皇宮跟一個少女塔",
+    "quote": "少女塔 它就是很像那種中古世紀的城堡有沒有",
     "context": "巴庫老城中古世紀城堡般的塔樓"
   },
   {
@@ -36,7 +36,7 @@
     "lon": 49.826,
     "country": "亞塞拜然",
     "region": "亞洲",
-    "quote": "它最有名的其實就是火焰塔",
+    "quote": "我不知道你有沒有看過就是它很有名的地標是有三個高樓 然後是長得也很像火焰的形狀就對了",
     "context": "巴庫著名三棟火焰造型高樓，內為商辦"
   },
   {
@@ -46,7 +46,7 @@
     "lon": 49.381,
     "country": "亞塞拜然",
     "region": "亞洲",
-    "quote": "叫做那個哥布斯岩石歷史園區",
+    "quote": "它就是會有畫當時的人比如說他們去狩獵 或他們去什麼祭拜",
     "context": "石器時代壁畫的世界遺產，作者主要目的地"
   },
   {
@@ -56,28 +56,28 @@
     "lon": 49.425,
     "country": "亞塞拜然",
     "region": "亞洲",
-    "quote": "在歷史遠遠區旁邊還有一個泥火山",
-    "context": "泥漿不斷噴發的奇特景觀"
+    "quote": "然後在泥火山上面真的就是一個泥 泥巴池一直在噴一直在噴",
+    "context": "岩畫區附近車程20幾分鐘，泥漿不斷噴發"
   },
   {
     "name": "燃燒山",
     "name_en": "Yanar Dag",
-    "lat": 40.595,
-    "lon": 49.962,
+    "lat": 40.502,
+    "lon": 49.891,
     "country": "亞塞拜然",
     "region": "亞洲",
-    "quote": "它叫 yana gada 就是它就是一團火",
-    "context": "巴庫近郊持續燃燒的火山，被比喻為迷你地獄之門"
+    "quote": "它叫 Yanar Dag 就是它就是一團火 也是一直不斷的在燒不斷的",
+    "context": "巴庫近郊持續燃燒的火，被比喻為試玩版地獄之門"
   },
   {
-    "name": "第比利斯機場",
+    "name": "第比利斯國際機場",
     "name_en": "Tbilisi International Airport",
     "lat": 41.669,
     "lon": 44.955,
     "country": "喬治亞",
     "region": "亞洲",
-    "quote": "我就到了提比里斯",
-    "context": "作者在此被拒絕入境並遭遣返"
+    "quote": "因為你沒有符合持有我們的正式文件 我們現在要將你正式遣返出境這樣子",
+    "context": "作者在此被拒絕入境並遭原機遣返"
   },
   {
     "name": "巴庫喬治亞大使館",
@@ -86,7 +86,18 @@
     "lon": 49.848,
     "country": "亞塞拜然",
     "region": "亞洲",
-    "quote": "你去那個巴庫的喬治亞大使館",
+    "quote": "不問還好一問啊 他就說 no problem 你就是拿這個直接進去就好了啊",
     "context": "遣返後作者前往詢問入境可行性"
+  },
+  {
+    "name": "裏海",
+    "name_en": "Caspian Sea",
+    "lat": 40.35,
+    "lon": 50.0,
+    "country": "亞塞拜然",
+    "region": "亞洲",
+    "context": "巴庫望出去一望無際的內陸海，沿岸多探勘石油",
+    "quote": "它就看到裏海了其實還蠻漂亮的 其實我一直對裏海很好奇就是它是一個內陸海",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Caspian_Sea_from_orbit.jpg/330px-Caspian_Sea_from_orbit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

@@ -6,8 +6,8 @@
     "lon": 98.985,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "我準備要搬去青麥",
-    "context": "來賓將搬往清邁定居，並談其生活與音樂活動",
+    "quote": "而且其實跟台東比起來清邁很多活動 就是音樂的活動啊",
+    "context": "來賓8月將搬往清邁定居，喜歡當地生活步調與音樂活動",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg/330px-0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
@@ -15,10 +15,10 @@
     "name_en": "Dulan, Taitung",
     "lat": 22.884,
     "lon": 121.234,
-    "country": "臺灣",
+    "country": "台灣",
     "region": "台灣",
-    "quote": "那個時候我們住在臺東的都蘭",
-    "context": "來賓婚後定居臺東都蘭，喜歡衝浪"
+    "quote": "為什麼會選擇台東因為一方面是他喜歡衝浪那個時候我們住在台東的都蘭",
+    "context": "來賓婚後與先生定居都蘭，因先生喜歡衝浪"
   },
   {
     "name": "烏代浦",
@@ -27,7 +27,7 @@
     "lon": 73.712,
     "country": "印度",
     "region": "亞洲",
-    "quote": "我們其實去烏代譜",
+    "quote": "之後我們其實去烏代浦 不知道大家有沒有知道這個小城市 反正很漂亮",
     "context": "印度旅行中住古蹟旅店，遭遇房間火災"
   },
   {
@@ -37,7 +37,7 @@
     "lon": 77.215,
     "country": "印度",
     "region": "亞洲",
-    "quote": "誤打誤撞住到心得裡的南區",
+    "quote": "就誤打誤撞住到新德里的南區 然後新德里的南區就其實是很多大使館的地方 然後那邊就好乾淨喔",
     "context": "住在大使館區，環境乾淨超出預期",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Delhi_districts.png/330px-Delhi_districts.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -48,7 +48,7 @@
     "lon": 8.672,
     "country": "德國",
     "region": "歐洲",
-    "quote": "到海德堡走海德堡這個真的是一個小鎮",
+    "quote": "然後後來我到德國到海德堡之後海德堡這個真的是一個小鎮喔",
     "context": "主持人旅居的德國小鎮，從嫌小到欣賞",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/K%C3%B6nigstuhl%2C_Heidelberg%2C_U-17.jpg/330px-K%C3%B6nigstuhl%2C_Heidelberg%2C_U-17.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -59,18 +59,18 @@
     "lon": 98.487,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "泰國最高的山好像就在青麥",
-    "context": "清邁近郊泰國最高峰所在的國家公園"
+    "quote": "泰國最高的山好像就在清邁 ok 對好像是因他農山",
+    "context": "來賓提到清邁有泰國最高的山與因他儂國家公園"
   },
   {
     "name": "清邁內觀寺廟",
-    "name_en": "Vipassana Temple near Chiang Mai",
+    "name_en": "",
     "lat": 18.76,
     "lon": 98.93,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "我就去了青邁的一座廟裡面做內觀",
-    "context": "來賓在清邁寺廟靜修十天，人生轉折點"
+    "quote": "泰國在清邁的一個廟宇 然後它那個園區裡面有七座廟 然後從日出到黃昏都非常漂亮",
+    "context": "來賓在清邁寺廟內觀十天，園區有七座廟，是人生轉折點"
   },
   {
     "name": "拉賈斯坦邦",
@@ -79,8 +79,8 @@
     "lon": 75.787,
     "country": "印度",
     "region": "亞洲",
-    "quote": "我去 Rajasthan",
-    "context": "來賓2024年印度之旅的目的地",
+    "quote": "我去 Rajasthan 算是應該很基本的地方 Rajasthan 就是在新德里周邊的一塊一個邦這樣子",
+    "context": "來賓2024年與先生的印度之旅目的地",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Thar_Khuri.jpg/330px-Thar_Khuri.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

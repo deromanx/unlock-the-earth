@@ -6,7 +6,7 @@
     "lon": 105.865,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "四千美島他其實應該是說他是在湄公河下游就是很多沙洲所組成的一個區域",
+    "quote": "那四千美島它其實應該是說 它是在湄公河下游 就是很多沙洲所組成的一個區域",
     "context": "湄公河下游沙洲群島，泛舟與背包客放鬆天堂"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 105.9188,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "像我住的東德島他就是很多背包客會去的地方",
+    "quote": "像我住的東德島它就是很多背包客會去的地方 因為它的島的面積比較大",
     "context": "四千美島中背包客聚集、設施較豐富的島"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 105.9758,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "它有一個最大的孔跟瀑布",
+    "quote": "所以這是一個超大的瀑布 但好像因為這邊的漁獲量也很豐富 所以有些當地人會鋌而走險在這地方去捕魚",
     "context": "湄公河上巨大瀑布，當地人冒險捕魚"
   },
   {
@@ -36,18 +36,18 @@
     "lon": 104.753,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "沙灣那吉這城市它是說它是寮國第二大城",
+    "quote": "這裡的地方比較像是一個台灣早期或是其他亞洲華人社會復古的一個城市",
     "context": "法式與華人風格復古小城，作者最愛",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Savannakhet1.JPG/330px-Savannakhet1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "沙灣拿吉老戲院",
-    "name_en": "Old Cinema, Savannakhet",
+    "name_en": "",
     "lat": 16.5565,
     "lon": 104.7525,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "那個電影院其實一看下去就很有國外電影以前的怎麼講",
+    "quote": "然後再加上就是它附近有一個之前他們的電影院 就是早期的可能也是在法國殖民時期他們有建立一個電影院 然後那個電影院其實一看就很有",
     "context": "約1930年建的法殖民時期廢棄戲院，有天台與舊膠卷"
   },
   {
@@ -57,7 +57,7 @@
     "lon": 105.8,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "我下一站是有先去到一個叫巴瑟的城市",
+    "quote": "對巴色然後那個地方其實沒什麼特別它只是就是 你要前往永珍或是到其他地方的時候你必須先停留的一個城市",
     "context": "南部轉運城市，停留兩天",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Champasak_Palace.jpg/330px-Champasak_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -68,7 +68,7 @@
     "lon": 104.83,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "Take這個地方算是寮國很有名的環狀摩托車很適合玩的一個地方",
+    "quote": "因為 Thakhek 這個地方它是算是寮國很有名的環狀摩托車很適合玩的一個地方",
     "context": "以環線摩托車旅行聞名，作者為避開旅伴未前往"
   },
   {
@@ -78,8 +78,8 @@
     "lon": 102.6331,
     "country": "寮國",
     "region": "亞洲",
-    "quote": "我從沙灣那集飛到永鎮機票就3000多臺幣",
-    "context": "首都，作者為買手機搭機前往，物價高",
+    "quote": "我要到寮國不一樣耶就是到永珍的話吃一餐幾乎直逼台北 外食的話 會覺得怎麼花起來跟台北就是差不多價錢",
+    "context": "作者為買手機搭機前往，物價高",
     "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Vientiane_-_Patuxai_-_0003.jpg/330px-Vientiane_-_Patuxai_-_0003.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

@@ -6,7 +6,7 @@
     "lon": 115.1385,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "蒼古這個地段",
+    "quote": "喔對對對這個地區就是 digital nomad 最愛的地方 因為它很多就是酒吧 然後 party 的地方",
     "context": "數位游牧者聚集地，酒吧、咖啡廳與瑜伽中心林立"
   },
   {
@@ -16,7 +16,7 @@
     "lon": 115.1229,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "就是在海灘上的那種可以看夕陽的酒吧",
+    "quote": "它好像 Finns 然後它就是這個地區最有名的 海灘 beach club",
     "context": "倉古最有名的海灘俱樂部，可看夕陽"
   },
   {
@@ -26,7 +26,7 @@
     "lon": 115.2625,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "我會推薦大家可以去汙補",
+    "quote": "然後另外一個我會推薦大家可以去烏布 因為烏布它是一個滿有超滿藝術然後比較有靈性的小鎮",
     "context": "充滿藝術與靈性的小鎮，稻田與瑜伽中心聚集"
   },
   {
@@ -36,28 +36,28 @@
     "lon": 115.2582,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "有一間很有名的瑜伽中心就叫做Yoga Barn",
+    "quote": "它就是一個瑜珈 everything 你可以住在那邊你可以在那邊上課 然後你也可以在那邊吃飯",
     "context": "烏布知名瑜伽靜修中心，提供狂喜舞蹈等課程"
   },
   {
     "name": "氣金字塔",
-    "name_en": "Pyramid of Chi",
+    "name_en": "Pyramids of Chi",
     "lat": -8.5233,
     "lon": 115.2614,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "它叫做Pyramid of Qi",
+    "quote": "然後它就是聲音療癒課是有老師會在裡面敲那個銅鑼 那它因為那個空間它可能就是故意蓋的像是金字塔的形狀",
     "context": "烏布金字塔形聲音療癒中心，內有銅鑼演奏"
   },
   {
-    "name": "阿曼",
+    "name": "艾湄",
     "name_en": "Amed",
     "lat": -8.348,
     "lon": 115.66,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "我也是蠻推薦大家去這個地方叫做阿美",
-    "context": "峇裡島北方海灘小鎮，適合潛水與悠閒放鬆"
+    "quote": "我們也有去一個比較北方的一個海洋小鎮 然後它那個地方它有名的就是潛水跟它的海洋的生態",
+    "context": "峇里島北方海洋小鎮，以潛水與海洋生態聞名，氣氛悠閒"
   },
   {
     "name": "努沙群島",
@@ -66,8 +66,8 @@
     "lon": 115.544,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "它那個系列的島嶼叫做Nusa",
-    "context": "峇裡島離島，三島組成，主打海灘與海上活動"
+    "quote": "所以它那個系列的島嶼叫做 Nusa 就是 Nusa 群島然後它總共是三個島嶼組成的",
+    "context": "峇里島離島，三島組成，主打海灘與海上活動"
   },
   {
     "name": "吉利群島",
@@ -76,7 +76,18 @@
     "lon": 116.039,
     "country": "印尼",
     "region": "亞洲",
-    "quote": "Gilly群島",
+    "quote": "因為它是一個非常觀光的島 但是它特別是特別在它上面不能有車",
     "context": "禁行機動車的度假島，以馬車與腳踏車代步"
+  },
+  {
+    "name": "聖托里尼島",
+    "name_en": "Santorini",
+    "lat": 36.3932,
+    "lon": 25.4615,
+    "country": "希臘",
+    "region": "歐洲",
+    "context": "浪漫夢幻小島，飯店提供婚禮服務",
+    "quote": "讓我想到就是我之前有一次去希臘聖托里尼島旅行的時候這也是一個大家心中會覺得很浪漫的一個小島嘛對不對",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2011_Dimos_Thiras.png/330px-2011_Dimos_Thiras.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]

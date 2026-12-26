@@ -1,13 +1,13 @@
 [
   {
-    "name": "檸檬與旗幟酒吧",
+    "name": "羔羊與旗幟酒吧",
     "name_en": "The Lamb and Flag",
     "lat": 51.5128,
     "lon": -0.126,
     "country": "英國",
     "region": "歐洲",
-    "quote": "它就在科芬園 就非常方便",
-    "context": "倫敦科芬園老酒館，命名與宗教典故"
+    "quote": "不過它的吧台它的那個吧台的木頭還有那個家具 很多木頭家具都還是維持在當時候剛興建好那時候的樣子",
+    "context": "科芬園老酒館，約1628年，保留老木吧台，名稱有宗教典故"
   },
   {
     "name": "古老主教冠酒吧",
@@ -16,18 +16,18 @@
     "lon": -0.1068,
     "country": "英國",
     "region": "歐洲",
-    "quote": "另外一間是我剛才說的 另外一間很老的叫做Yeometer",
-    "context": "倫敦最古老酒館之一，名稱源自主教帽"
+    "quote": "然後 mitre 的話是以前的教宗 主教嘛主教戴的帽子的英文這樣子 所以這也是超有宗教性的",
+    "context": "倫敦極老酒館，名稱用古英文營造中古感，Mitre指主教帽"
   },
   {
-    "name": "科芬園",
+    "name": "柯芬園",
     "name_en": "Covent Garden",
     "lat": 51.5117,
     "lon": -0.124,
     "country": "英國",
     "region": "歐洲",
-    "quote": "因為它就在科芬園",
-    "context": "羔羊與旗幟酒吧所在的倫敦街區"
+    "quote": "尤其是那個 Lamb and Flag 大家去倫敦的時候也可以去一下因為它就在柯芬園 就非常方便可以到達",
+    "context": "羔羊與旗幟酒吧所在的倫敦街區，交通方便"
   },
   {
     "name": "溫布頓山",
@@ -36,7 +36,7 @@
     "lon": -0.2064,
     "country": "英國",
     "region": "歐洲",
-    "quote": "我住在文布頓 文布頓山",
+    "quote": "像我住在溫布頓溫布頓山 village 那邊在一個山上 那山上就會有一個不錯的 pub 叫 hands in hand",
     "context": "主持人居住地，山上有Hand in Hand酒吧"
   },
   {
@@ -46,18 +46,18 @@
     "lon": -0.22,
     "country": "英國",
     "region": "歐洲",
-    "quote": "叫Hands in Hand",
-    "context": "溫布頓山上以午餐聞名的酒吧"
+    "quote": "那山上就會有一個不錯的 pub 叫 hands in hand 那裡的食物午餐有時候都有新出的午餐或怎麼樣",
+    "context": "溫布頓山上環境優美的酒吧，常推出新午餐"
   },
   {
-    "name": "米爾安德",
+    "name": "麥爾安德",
     "name_en": "Mile End",
     "lat": 51.5251,
     "lon": -0.0332,
     "country": "英國",
     "region": "歐洲",
-    "quote": "是在倫敦的東北那邊 Miles End那邊",
-    "context": "主持人挑戰果凍鰻魚的地區"
+    "quote": "然後我確實也有去挑戰過 我有去吃 然後是在倫敦的東北那邊 Mile End 那邊",
+    "context": "主持人挑戰果凍鰻魚的倫敦東區，多家店有賣"
   },
   {
     "name": "泰晤士河",
@@ -66,18 +66,18 @@
     "lon": -0.1,
     "country": "英國",
     "region": "歐洲",
-    "quote": "就是倫敦的泰伍斯河 裡面的鰻魚",
-    "context": "工業革命時期鰻魚的來源"
+    "quote": "那時候倫敦這個工業城 哪裡找得到最多蛋白質的食物呢 就是倫敦的泰晤士河裡面的鰻魚",
+    "context": "工業革命時倫敦勞工的鰻魚蛋白質來源"
   },
   {
-    "name": "皇家滕布里奇韋爾斯",
+    "name": "皇家坦布里奇韋爾斯",
     "name_en": "Royal Tunbridge Wells",
     "lat": 51.132,
     "lon": 0.263,
     "country": "英國",
     "region": "歐洲",
-    "quote": "是去那個Royal Tombridge Wells 是一個倫敦外的一個鎮",
-    "context": "Wetherspoon由歌劇院改建的酒吧所在"
+    "quote": "它 Wetherspoon 的 pub 就是 它把過去的一個 opera house 是歌劇院的那個建築物把它改成 pub",
+    "context": "倫敦外觀光鎮，Wetherspoon由舊歌劇院改建"
   },
   {
     "name": "十字鑰匙酒吧",
@@ -86,17 +86,17 @@
     "lon": -0.084,
     "country": "英國",
     "region": "歐洲",
-    "quote": "倫敦像是cross key 是在我公司旁邊",
-    "context": "由舊銀行改建的Wetherspoon酒吧"
+    "quote": "以前是一個好像是上海銀行吧 是建築物 所以它裡面的裝潢就是像金庫銀行",
+    "context": "主持人公司旁，舊銀行改建、金庫風裝潢的Wetherspoon"
   },
   {
-    "name": "慕尼黑啤酒節",
-    "name_en": "Oktoberfest (Theresienwiese)",
+    "name": "慕尼黑啤酒節會場（特蕾西亞草坪）",
+    "name_en": "Theresienwiese (Oktoberfest grounds)",
     "lat": 48.1315,
     "lon": 11.5497,
     "country": "德國",
     "region": "歐洲",
-    "quote": "我之前有去那個Octoberfest",
-    "context": "主持人出差順道參加，一公斤啤酒杯"
+    "quote": "那 Oktoberfest 我印象很深刻的就是酒好重 因為那酒杯就很大 然後一次就一公斤",
+    "context": "主持人赴慕尼黑Expo Real出差順道參加，一公斤啤酒杯"
   }
 ]

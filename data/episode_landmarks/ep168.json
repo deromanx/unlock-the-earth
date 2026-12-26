@@ -6,7 +6,7 @@
     "lon": -8.611,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "我走的路線是葡萄牙的波多再到阿威羅然後里斯本",
+    "quote": "我最喜歡波多了歡迎 這三個城市中你要挑一個就是波多最好",
     "context": "旅程第一站，人情味濃、物價便宜、最喜歡的城市"
   },
   {
@@ -16,7 +16,7 @@
     "lon": -8.6538,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "阿威羅就是比較平",
+    "quote": "那如果大家去搜尋阿威羅的話其實會跑出來它有葡萄牙威尼斯之稱 葡萄牙威尼斯 因為它有彩虹房子",
     "context": "葡萄牙威尼斯，彩色房屋與運河，巴西家庭開珍奶店"
   },
   {
@@ -26,7 +26,7 @@
     "lon": -9.1393,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "我覺得就是觀光客變多了而且是多非常非常的多",
+    "quote": "所以我在大城市里斯本的時候 那個咖啡廳的景象是跟其他兩個城市很不一樣 就還蠻多人拿著筆電在工作的",
     "context": "大城市，黃色電車、升降車、數位游牧咖啡廳",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Lisboa_-_Portugal_%2852597836992%29.jpg/330px-Lisboa_-_Portugal_%2852597836992%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -37,7 +37,7 @@
     "lon": -8.62,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "因為波多是有那個杜羅河穿過的",
+    "quote": "一條河那條河很重要因為好喝的波多酒都在沿岸",
     "context": "流經波多，沿岸為波特酒產區",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Rio_Douro_-_Portugal_%2832615481975%29_%28cropped%29.jpg/330px-Rio_Douro_-_Portugal_%2832615481975%29_%28cropped%29.jpg"
   },
@@ -48,7 +48,7 @@
     "lon": -8.6094,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "什麼路易儀式大橋啊",
+    "quote": "它其實是連接波多的舊城區也就是很多 古城啊主教堂啊什麼的跟新城區",
     "context": "連接波多舊城區與蓋亞新城區的地標大橋",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Dom_Lu%C3%ADs_I_Bridge_%2836961760686%29.jpg/330px-Dom_Lu%C3%ADs_I_Bridge_%2836961760686%29.jpg"
   },
@@ -59,7 +59,7 @@
     "lon": -8.6167,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "新城區叫那個嘉雅新城",
+    "quote": "對但是其實波多酒很多的銷售區是在那裡 就如果你想要在城市買從酒莊運過來的酒 你要去的是那個加亞新城",
     "context": "橋對岸的酒莊區，可買波特酒"
   },
   {
@@ -69,7 +69,7 @@
     "lon": -9.2068,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "那家丹塔店是開在那個一間很大的修道院旁邊",
+    "quote": "但是我覺得那間修道院是真的有漂亮到 就它不是很一般 你不會只是一直看到一堆雕塑而已",
     "context": "蛋塔發源地旁的修道院，建築漂亮、需排隊"
   },
   {
@@ -79,7 +79,7 @@
     "lon": -9.2031,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "世界上第一間丹塔店在里斯本",
+    "quote": "在里斯本 也是你剛剛說的液態葡式蛋塔 但是那一家吃起來我覺得是我在葡萄牙吃最像肯德基",
     "context": "世界第一間葡式蛋塔店，口味像肯德基"
   },
   {
@@ -89,7 +89,7 @@
     "lon": -9.133,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "28號電車會經過那個主教堂前面",
+    "quote": "28 號電車會經過那個主教堂前面 然後在轉彎的時候就有點可以借位拍照",
     "context": "28號電車經過，是熱門借位拍照點"
   },
   {
@@ -99,18 +99,18 @@
     "lon": -9.1459,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "我最喜歡的是他們新的那個SOHO區在上城區",
+    "quote": "意外發現旁邊那一條就是樓梯的整個坡道上面都是小小隔間的酒吧 喔它是斜坡上然後一間一間一間酒吧上去",
     "context": "酒吧斜坡街、平價 Sangria、老少同樂的夜生活"
   },
   {
-    "name": "貝倫文化中心旁泰式涼亭",
+    "name": "貝倫泰式涼亭",
     "name_en": "Thai Pavilion, Belém",
     "lat": 38.6958,
     "lon": -9.206,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "那公園裡面有一個泰式的涼亭",
-    "context": "泰國贈送的涼亭，令作者想起泰國"
+    "quote": "它對面有一個很大的公園 那公園裡面有一個泰式的涼亭 超多白人在跟它拍照",
+    "context": "蛋塔店對面公園內，泰國公主贈送紀念葡泰交好"
   },
   {
     "name": "清邁",
@@ -119,7 +119,7 @@
     "lon": 98.9853,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "那時候我去青麥玩",
+    "quote": "然後那個時候我在清邁清邁有一種車子叫雙條車 然後我 其實雙條車的外面都會用那個很模糊的字寫價格",
     "context": "2019年搭雙條車的省錢經驗",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg/330px-0020-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -130,7 +130,7 @@
     "lon": 100.7501,
     "country": "泰國",
     "region": "亞洲",
-    "quote": "從曼谷市區到Swanapurk機場其實是80塊",
+    "quote": "然後 highway 其實要收一個過路費 那你從曼谷市區到 Suvarnabhumi 機場其實是 80 塊",
     "context": "計程車常見加價坑客問題"
   },
   {
@@ -140,7 +140,7 @@
     "lon": 2.1686,
     "country": "西班牙",
     "region": "歐洲",
-    "quote": "最後再飛到西班牙的巴塞隆納",
+    "quote": "我其實巴塞隆納會放在最後一個是因為大家都說巴塞很危險嘛 我很怕我第一站就先被偷了",
     "context": "行程終點，治安與觀光客多",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Evening_light_over_Barcelona.jpg/330px-Evening_light_over_Barcelona.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }

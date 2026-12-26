@@ -1,43 +1,53 @@
 [
   {
     "name": "雷克雅維克",
-    "name_en": "Reykjavik",
+    "name_en": "Reykjavík",
     "lat": 64.147,
     "lon": -21.942,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "我們一開始到雷克雅維克的時候就首都的時候",
+    "quote": "因為我們一開始到雷克雅維克的時候就首都的時候我們就有先去住首都附近的一個露營地",
     "context": "旅程起點，在此採買、逛二手店並開始露營",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Reykjav%C3%ADk%2C_view_from_Hallgr%C3%ADmskirkja_%282%29.jpg/330px-Reykjav%C3%ADk%2C_view_from_Hallgr%C3%ADmskirkja_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   {
     "name": "雷克雅維克二手店",
-    "name_en": "Reykjavik Second-hand Store",
+    "name_en": "",
     "lat": 64.135,
     "lon": -21.895,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "像雷克亞維克其實也有幾間蠻大的二手店",
-    "context": "在此購買二手吹風機、浴巾等裝備"
+    "quote": "然後我們去逛的那間二手店它佔地蠻大然後裡面它是像走廊這樣一條一條一條的 然後一條一條裡面它就有一格一格",
+    "context": "當地居民分格寄賣，買到二手吹風機、香腸圖案浴巾"
   },
   {
     "name": "冰島一號環島公路",
-    "name_en": "Ring Road (Route 1)",
+    "name_en": "Route 1 (Ring Road)",
     "lat": 64.0,
     "lon": -20.0,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "冰島的話它基本上就是一個一號環島公路",
-    "context": "順時針環島自駕的主要路線"
+    "quote": "因為冰島的話它基本上就是一個 1 號環島公路 可是它有很多 F-road F-road就是它沒有鋪柏油路",
+    "context": "順時針環島自駕的主要路線，另有未鋪柏油的 F-road"
   },
   {
-    "name": "冰島北部草皮屋頂露營區",
-    "name_en": "Turf-roofed Campsite Bistro (North Iceland)",
+    "name": "冰島草皮屋頂露營區",
+    "name_en": "",
     "lat": 65.7,
     "lon": -19.6,
     "country": "冰島",
     "region": "歐洲",
-    "quote": "草皮屋頂的建築",
-    "context": "喝羊肉湯、共享廚房慶生的傳統草皮屋"
+    "quote": "然後剛好我們有一天露營的那個營區然後它是有一個餐廳的 bistro 然後我就看它有賣羊肉湯評價很高",
+    "context": "營區餐廳喝 900 元羊肉湯，草皮屋共享廚房慶生"
+  },
+  {
+    "name": "冰島好市多",
+    "name_en": "Costco Iceland",
+    "lat": 64.074,
+    "lon": -21.919,
+    "country": "冰島",
+    "region": "歐洲",
+    "context": "冰島唯一一間好市多，接完 Joy 後採買肉品食材",
+    "quote": "然後所以我們就去接完 Joy 之後我們就先去好市多採買食材 然後冰島也就一間好市多所以如果有去的話"
   }
 ]

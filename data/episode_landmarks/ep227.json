@@ -6,7 +6,7 @@
     "lon": -9.1366,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "其實我書封的這一個叫做商業廣場這個地方",
+    "quote": "其實我書封的這一個叫做商業廣場這個地方也是我對葡萄牙 很美好的印象",
     "context": "作者新書封面拍攝地，代表葡萄牙美好印象"
   },
   {
@@ -16,8 +16,8 @@
     "lon": -9.1301,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "比方說我很喜歡他們的老城區 叫做阿爾法馬區",
-    "context": "里斯本老城區，適合散步、看夕陽",
+    "quote": "喔這邊散步起來很有情調 復古的風情然後會有一些咖啡店會有一些餐酒館會有一些古蹟還有一些觀景台",
+    "context": "里斯本老城區，有咖啡店、餐酒館、古蹟、觀景台，適合散步",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Lisbon_alfalma.jpg/330px-Lisbon_alfalma.jpg"
   },
   {
@@ -27,7 +27,7 @@
     "lon": -8.6104,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "在那個波多的盛本堵車站裡面可以看到非常大片的花磚壁畫",
+    "quote": "這種花磚在上面直接作畫在波多的聖本篤車站裡面可以看到非常大片的花磚壁畫 非常非常的美",
     "context": "波多車站內有大片花磚壁畫",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Esta%C3%A7%C3%A3o_Ferrovi%C3%A1ria_de_Porto_-_S%C3%A3o_Bento.JPG/330px-Esta%C3%A7%C3%A3o_Ferrovi%C3%A1ria_de_Porto_-_S%C3%A3o_Bento.JPG"
   },
@@ -38,7 +38,7 @@
     "lon": -8.6094,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "路易伊士大橋的橋上",
+    "quote": "就是那個看夕陽的那個鐵橋邊 路易士大橋的橋上",
     "context": "波多看夕陽的經典地點",
     "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Dom_Lu%C3%ADs_I_Bridge_%2836961760686%29.jpg/330px-Dom_Lu%C3%ADs_I_Bridge_%2836961760686%29.jpg"
   },
@@ -49,7 +49,7 @@
     "lon": -8.6118,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "你其實看著那個鬥羅河的風景 然後夕陽從那邊落下",
+    "quote": "然後夕陽從那邊落下再加上夕陽的光線會把那個由下往上那個陡坡上的老城映照著非常漂亮的金黃色",
     "context": "夕陽映照金黃老城，波多最迷人景色"
   },
   {
@@ -59,17 +59,17 @@
     "lon": -8.6117,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "叫做Coffee San Diego 就是他們很有名的店",
-    "context": "波多法蘭賽辛娜三明治名店"
+    "quote": "對然後我就跑去他們最經典的那間店叫做 Café Santiago 就是他們很有名的店 然後這間店還被選為世界上 50 種最佳三明治",
+    "context": "濕答答三明治經典名店，入選世界50種最佳三明治"
   },
   {
-    "name": "雷羅書店",
+    "name": "萊羅書店",
     "name_en": "Livraria Lello",
     "lat": 41.1469,
     "lon": -8.6149,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "波多還有一間書店 非常有名 叫做萊羅書店",
+    "quote": "世界上最美的書店之一 然後相傳 JK 羅琳在裡面寫哈利波特",
     "context": "相傳羅琳寫哈利波特處，需排隊"
   },
   {
@@ -79,7 +79,7 @@
     "lon": -9.1357,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "這一間叫做拉米羅",
+    "quote": "那其中葡萄牙里斯本有一間餐廳就是他特別去推薦的 一間當地的一間海鮮老店",
     "context": "波登推薦的海鮮老店，需提前訂位"
   },
   {
@@ -89,7 +89,7 @@
     "lon": -9.1706,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "就是電車博物館 因為我很喜歡里斯本的電車",
+    "quote": "原來那個廠房停滿了里斯本的電車各式各樣的車型 而且不同時代",
     "context": "作者包車體驗紅色電車與車庫展區",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Museucarris001.png/330px-Museucarris001.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
@@ -100,7 +100,28 @@
     "lon": -8.611,
     "country": "葡萄牙",
     "region": "歐洲",
-    "quote": "因為它的老城區 其實被世界文化遺產 把它選進去",
+    "quote": "然後因為它的老城區其實被世界文化遺產把它選進去 你就會覺得說 這整個城市都是一個可以放進博物館的那種氣氛",
     "context": "世界遺產老城，景點步行可達"
+  },
+  {
+    "name": "里斯本",
+    "name_en": "Lisbon",
+    "lat": 38.7223,
+    "lon": -9.1393,
+    "country": "葡萄牙",
+    "region": "歐洲",
+    "context": "本集主要城市，七丘之城、斑駁老公寓與花磚街景",
+    "quote": "里斯本有一種斑駁的華麗感 那個是我對這個城市非常著迷的一個原因",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Lisboa_-_Portugal_%2852597836992%29.jpg/330px-Lisboa_-_Portugal_%2852597836992%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "波多",
+    "name_en": "Porto",
+    "lat": 41.1579,
+    "lon": -8.6291,
+    "country": "葡萄牙",
+    "region": "歐洲",
+    "context": "葡萄牙第二大城，古蹟多、古老小鎮感",
+    "quote": "我覺得它的城市感給我感覺比較像是古蹟很多 古老的小鎮感那個感覺我覺得很不錯"
   }
 ]

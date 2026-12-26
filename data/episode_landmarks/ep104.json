@@ -6,17 +6,17 @@
     "lon": -7.981,
     "country": "摩洛哥",
     "region": "非洲",
-    "quote": "你在老城區裡面完全是大概千年以前的生活模式",
+    "quote": "那它在老城區裡面完全是大概千年以前的生活模式 但是老城區外 你可以看到瑪莎拉蒂在路上開",
     "context": "摩洛哥最愛的城市，古老與奢華並存的老城區與大夜市"
   },
   {
-    "name": "法斯舊城區",
-    "name_en": "Fes el-Bali Medina",
+    "name": "菲斯舊城區",
+    "name_en": "Fes el-Bali",
     "lat": 34.065,
     "lon": -4.973,
     "country": "摩洛哥",
     "region": "非洲",
-    "quote": "它這裡有9000條巷子的Medina",
+    "quote": "對而且它這個古城 真的是大到它裡面的 9000 條巷子你 google 沒有辦法定位",
     "context": "九千條巷弄的迷宮古城，購物與文化燈塔"
   },
   {
@@ -26,7 +26,7 @@
     "lon": -3.97,
     "country": "摩洛哥",
     "region": "非洲",
-    "quote": "我們從一塊地，就只有地和沙，建起了一個我們自己的奢華帳篷營區",
+    "quote": "然後我們從一塊地 就只有地和沙 建起了一個我們自己的奢華帳篷",
     "context": "橘色沙丘、騎駱駝、帳篷營區與柏柏爾遊牧體驗"
   },
   {
@@ -36,7 +36,7 @@
     "lon": -5.269,
     "country": "摩洛哥",
     "region": "非洲",
-    "quote": "真正真正藍的很美很美的藍城就是舍夫沙灣",
+    "quote": "The medina 就最上面的地方範圍不大 但是這範圍裡面從地板到天花板都是藍的",
     "context": "世界三大藍城之一，整座山城皆為藍色"
   },
   {
@@ -46,17 +46,17 @@
     "lon": -4.974,
     "country": "摩洛哥",
     "region": "非洲",
-    "quote": "當時全世界第一所大學就出現在摩洛哥的菲斯",
+    "quote": "那當時全世界第一所大學就出現在摩洛哥的菲斯 所以這個地方非常的重要 它是全世界第一所大學",
     "context": "世界最早大學，現為清真寺，僅能外觀"
   },
   {
-    "name": "法斯皮革染坊",
+    "name": "菲斯皮革染坊",
     "name_en": "Chouara Tannery",
     "lat": 34.0662,
     "lon": -4.9729,
     "country": "摩洛哥",
     "region": "非洲",
-    "quote": "第一大最知名看點就是皮革染坊",
+    "quote": "對 而且它用幾百年前的古法在染 所以你可以看到就是當地的工人直接浸泡在那些藥劑或染缸的那種裡面",
     "context": "古法染皮革，氣味強烈，需捂薄荷葉"
   },
   {
@@ -66,7 +66,7 @@
     "lon": -7.9948,
     "country": "摩洛哥",
     "region": "非洲",
-    "quote": "我想要在裡面喝一頓下午茶",
+    "quote": "然後我連續七天開車到他們門口 然後警衛跟我說 Today no, tomorrow inshallah",
     "context": "國王直營的奢華飯店，常因皇室入住而清場"
   },
   {
@@ -76,7 +76,7 @@
     "lon": -7.9889,
     "country": "摩洛哥",
     "region": "非洲",
-    "quote": "沒有任何一間旅行社敢訂他的房間",
+    "quote": "Royal 這個字放在裡面就是皇家的飯店 Royal Mansour 裡面沒有任何一間旅行社敢訂他的房間",
     "context": "皇室飯店，皇室入住時整個園區清空"
   },
   {
@@ -86,7 +86,7 @@
     "lon": -8.0033,
     "country": "摩洛哥",
     "region": "非洲",
-    "quote": "他的骨灰就灑在這邊的一個藍色的花園裡面",
+    "quote": "然後到他走了以後他的骨灰就灑在這邊的一個藍色的花園裡面 現在也是非常著名的一個參觀景點",
     "context": "YSL創辦人安息之地，時尚朝聖景點"
   },
   {
@@ -96,7 +96,18 @@
     "lon": -4.23,
     "country": "摩洛哥",
     "region": "非洲",
-    "quote": "沙漠裡還有化石區",
+    "quote": "他們還有那種一整片區域都是化石所以他會帶你去看然後很多人在那邊撿化石 很多人在撿化石",
     "context": "可撿化石、隕石，並有恐龍化石博物館"
+  },
+  {
+    "name": "瓦盧比利斯古城",
+    "name_en": "Volubilis",
+    "lat": 34.0739,
+    "lon": -5.5547,
+    "country": "摩洛哥",
+    "region": "非洲",
+    "context": "羅馬帝國遺跡，彷彿置身希臘，多數團不會去",
+    "quote": "對 Volubilis 是羅馬帝國的遺跡 保留到現在啊 對啊可以去看可是我跟你講",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Volubilis_Longshot_II.jpg/330px-Volubilis_Longshot_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 ]
